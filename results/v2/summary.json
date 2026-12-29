@@ -1,0 +1,5022 @@
+{
+  "version": "2.0",
+  "runtime_seconds": 67.5289805919997,
+  "config": {
+    "shift_minutes": 480.0,
+    "tasks_per_shift": 112,
+    "priority_share": 0.22,
+    "robot_speed_m_min": 39.0,
+    "service_minutes": [
+      6.5,
+      10.5
+    ],
+    "priority_sla_minutes": 60.0,
+    "routine_sla_minutes": 120.0,
+    "battery_drain_per_m": 0.035,
+    "battery_drain_per_service_min": 0.25,
+    "charge_rate_per_min": 1.1,
+    "dock_capacity": 2,
+    "operator_cost_per_hour": 48.0,
+    "robot_fixed_cost_per_shift": 145.0,
+    "energy_cost_per_charge_hour": 0.35,
+    "dynamic_density": 1.0,
+    "localization_quality": 1.0,
+    "escalation_multiplier": 1.0
+  },
+  "headline_design": {
+    "layouts": [
+      "warehouse",
+      "construction",
+      "industrial"
+    ],
+    "paired_shifts_per_layout": 36,
+    "tasks_per_shift": 112,
+    "scheduled_tasks_per_policy": 12096,
+    "fleet_size": 3
+  },
+  "headline_summary": {
+    "baseline": {
+      "shifts": 108,
+      "scheduled_tasks": 12096,
+      "completed_tasks": 11822,
+      "on_time_tasks": 9875,
+      "completion_rate": 0.9773478835978836,
+      "completion_rate_wilson95": [
+        0.9745408392862708,
+        0.9798518310014671
+      ],
+      "sla_rate": 0.8163855820105821,
+      "sla_rate_wilson95": [
+        0.8093858309640121,
+        0.8231844408044626
+      ],
+      "scheduled_tasks_shift_bootstrap95": [
+        112.0,
+        112.0
+      ],
+      "completed_tasks_shift_bootstrap95": [
+        108.93518518518519,
+        109.9074074074074
+      ],
+      "completed_by_shift_end": 101.58333333333333,
+      "completed_by_shift_end_shift_bootstrap95": [
+        100.24074074074075,
+        102.80555555555556
+      ],
+      "completion_rate_shift_bootstrap95": [
+        0.9726355820105821,
+        0.9813161375661376
+      ],
+      "sla_rate_shift_bootstrap95": [
+        0.8014219576719577,
+        0.8302744708994709
+      ],
+      "throughput_per_shift": 101.58333333333333,
+      "throughput_per_shift_shift_bootstrap95": [
+        100.30555555555556,
+        102.86111111111111
+      ],
+      "interventions": 12.481481481481481,
+      "interventions_shift_bootstrap95": [
+        11.796296296296296,
+        13.157407407407407
+      ],
+      "interventions_per_task": 0.11144179894179894,
+      "interventions_per_task_shift_bootstrap95": [
+        0.10565476190476189,
+        0.11780753968253967
+      ],
+      "interventions_per_operating_hour": 0.5200617283950617,
+      "interventions_per_operating_hour_shift_bootstrap95": [
+        0.49151234567901236,
+        0.5489969135802469
+      ],
+      "incidents": 38.2037037037037,
+      "incidents_shift_bootstrap95": [
+        36.96296296296296,
+        39.51851851851852
+      ],
+      "auto_recovery_rate": 0.7808549917495429,
+      "auto_recovery_rate_shift_bootstrap95": [
+        0.7685063482740494,
+        0.7928415280455449
+      ],
+      "collisions": 0.12962962962962962,
+      "collisions_shift_bootstrap95": [
+        0.07407407407407407,
+        0.19444444444444445
+      ],
+      "near_misses": 3.0462962962962963,
+      "near_misses_shift_bootstrap95": [
+        2.7314814814814814,
+        3.3703703703703702
+      ],
+      "traffic_conflicts": 8.25,
+      "traffic_conflicts_shift_bootstrap95": [
+        7.444444444444445,
+        8.99074074074074
+      ],
+      "traffic_delay_min": 7.705204874007479,
+      "traffic_delay_min_shift_bootstrap95": [
+        6.837915326251924,
+        8.49925328081114
+      ],
+      "charging_min": 182.81820220828337,
+      "charging_min_shift_bootstrap95": [
+        178.00900247872556,
+        187.88653709548032
+      ],
+      "failure_downtime_min": 21.07557324237821,
+      "failure_downtime_min_shift_bootstrap95": [
+        15.588376987314904,
+        27.093388858374514
+      ],
+      "intervention_downtime_min": 137.0213678000726,
+      "intervention_downtime_min_shift_bootstrap95": [
+        129.26839669557253,
+        145.08577573329782
+      ],
+      "downtime_min": 340.91514325073416,
+      "downtime_min_shift_bootstrap95": [
+        330.39238250633383,
+        351.6113211109122
+      ],
+      "operator_min": 150.38853947129817,
+      "operator_min_shift_bootstrap95": [
+        142.27305789231346,
+        158.5160662362623
+      ],
+      "operator_min_per_completed": 1.3738760161478771,
+      "operator_min_per_completed_shift_bootstrap95": [
+        1.3009279876408728,
+        1.4573954367691198
+      ],
+      "total_cost": 556.3274025589401,
+      "total_cost_shift_bootstrap95": [
+        549.891882934796,
+        563.1609574491338
+      ],
+      "cost_per_completed": 5.088061730550764,
+      "cost_per_completed_shift_bootstrap95": [
+        5.016389415684434,
+        5.168835936454381
+      ],
+      "robot_utilization": 0.9821795370773281,
+      "robot_utilization_shift_bootstrap95": [
+        0.9774175096496996,
+        0.9864188254610085
+      ],
+      "workload_ratio_including_overtime": 0.995908431429571,
+      "workload_ratio_including_overtime_shift_bootstrap95": [
+        0.9885514782437027,
+        1.003284408017224
+      ]
+    },
+    "adaptive": {
+      "shifts": 108,
+      "scheduled_tasks": 12096,
+      "completed_tasks": 11941,
+      "on_time_tasks": 11212,
+      "completion_rate": 0.9871858465608466,
+      "completion_rate_wilson95": [
+        0.9850211919000348,
+        0.9890411575986905
+      ],
+      "sla_rate": 0.9269179894179894,
+      "sla_rate_wilson95": [
+        0.9221429687602817,
+        0.9314219341434037
+      ],
+      "scheduled_tasks_shift_bootstrap95": [
+        112.0,
+        112.0
+      ],
+      "completed_tasks_shift_bootstrap95": [
+        110.22222222222223,
+        110.8425925925926
+      ],
+      "completed_by_shift_end": 106.96296296296296,
+      "completed_by_shift_end_shift_bootstrap95": [
+        106.11111111111111,
+        107.70370370370371
+      ],
+      "completion_rate_shift_bootstrap95": [
+        0.9841269841269842,
+        0.9896660052910052
+      ],
+      "sla_rate_shift_bootstrap95": [
+        0.914103835978836,
+        0.9382440476190476
+      ],
+      "throughput_per_shift": 106.96296296296296,
+      "throughput_per_shift_shift_bootstrap95": [
+        106.16666666666667,
+        107.75
+      ],
+      "interventions": 13.546296296296296,
+      "interventions_shift_bootstrap95": [
+        12.833333333333334,
+        14.296296296296296
+      ],
+      "interventions_per_task": 0.12094907407407407,
+      "interventions_per_task_shift_bootstrap95": [
+        0.11441798941798942,
+        0.12789351851851852
+      ],
+      "interventions_per_operating_hour": 0.564429012345679,
+      "interventions_per_operating_hour_shift_bootstrap95": [
+        0.5327932098765432,
+        0.595679012345679
+      ],
+      "incidents": 34.425925925925924,
+      "incidents_shift_bootstrap95": [
+        33.361111111111114,
+        35.629629629629626
+      ],
+      "auto_recovery_rate": 0.9028556592608865,
+      "auto_recovery_rate_shift_bootstrap95": [
+        0.8910658591971471,
+        0.9143773940733366
+      ],
+      "collisions": 0.0,
+      "collisions_shift_bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "near_misses": 1.5833333333333333,
+      "near_misses_shift_bootstrap95": [
+        1.3611111111111112,
+        1.8148148148148149
+      ],
+      "traffic_conflicts": 4.546296296296297,
+      "traffic_conflicts_shift_bootstrap95": [
+        4.037037037037037,
+        5.027777777777778
+      ],
+      "traffic_delay_min": 1.8384638390991919,
+      "traffic_delay_min_shift_bootstrap95": [
+        1.5946703528295554,
+        2.0732827479489515
+      ],
+      "charging_min": 241.08826517871,
+      "charging_min_shift_bootstrap95": [
+        232.89147524814885,
+        249.44165924625688
+      ],
+      "failure_downtime_min": 21.07557324237821,
+      "failure_downtime_min_shift_bootstrap95": [
+        15.588376987314904,
+        27.093388858374514
+      ],
+      "intervention_downtime_min": 108.31257061210329,
+      "intervention_downtime_min_shift_bootstrap95": [
+        101.84836826486325,
+        114.88757332149804
+      ],
+      "downtime_min": 370.4764090331915,
+      "downtime_min_shift_bootstrap95": [
+        357.0010201578225,
+        383.6597246284086
+      ],
+      "operator_min": 127.75953475474283,
+      "operator_min_shift_bootstrap95": [
+        120.24622171849495,
+        135.71383749918837
+      ],
+      "operator_min_per_completed": 1.1555171052267168,
+      "operator_min_per_completed_shift_bootstrap95": [
+        1.088267052957233,
+        1.2317360152725862
+      ],
+      "total_cost": 538.5552487244992,
+      "total_cost_shift_bootstrap95": [
+        532.3932938288204,
+        544.7956869893981
+      ],
+      "cost_per_completed": 4.873598902517459,
+      "cost_per_completed_shift_bootstrap95": [
+        4.810839397573837,
+        4.939506974802048
+      ],
+      "robot_utilization": 0.9754026412982684,
+      "robot_utilization_shift_bootstrap95": [
+        0.9700194042861122,
+        0.9803839865156552
+      ],
+      "workload_ratio_including_overtime": 0.9879774602793213,
+      "workload_ratio_including_overtime_shift_bootstrap95": [
+        0.9796214196819174,
+        0.9963733694800566
+      ]
+    }
+  },
+  "headline_by_layout": {
+    "warehouse": {
+      "baseline": {
+        "shifts": 36,
+        "scheduled_tasks": 4032,
+        "completed_tasks": 3931,
+        "on_time_tasks": 3286,
+        "completion_rate": 0.9749503968253967,
+        "completion_rate_wilson95": [
+          0.969655778910823,
+          0.979340865041005
+        ],
+        "sla_rate": 0.8149801587301587,
+        "sla_rate_wilson95": [
+          0.8026964081867836,
+          0.8266642904131234
+        ],
+        "scheduled_tasks_shift_bootstrap95": [
+          112.0,
+          112.0
+        ],
+        "completed_tasks_shift_bootstrap95": [
+          108.36111111111111,
+          109.94444444444444
+        ],
+        "completed_by_shift_end": 102.02777777777777,
+        "completed_by_shift_end_shift_bootstrap95": [
+          99.72222222222223,
+          104.27777777777777
+        ],
+        "completion_rate_shift_bootstrap95": [
+          0.9675099206349207,
+          0.9816468253968255
+        ],
+        "sla_rate_shift_bootstrap95": [
+          0.7874503968253967,
+          0.841765873015873
+        ],
+        "throughput_per_shift": 102.02777777777777,
+        "throughput_per_shift_shift_bootstrap95": [
+          99.72222222222223,
+          104.19444444444444
+        ],
+        "interventions": 12.166666666666666,
+        "interventions_shift_bootstrap95": [
+          11.055555555555555,
+          13.305555555555555
+        ],
+        "interventions_per_task": 0.10863095238095238,
+        "interventions_per_task_shift_bootstrap95": [
+          0.09846230158730158,
+          0.11904761904761904
+        ],
+        "interventions_per_operating_hour": 0.5069444444444444,
+        "interventions_per_operating_hour_shift_bootstrap95": [
+          0.4618055555555556,
+          0.5555555555555556
+        ],
+        "incidents": 35.75,
+        "incidents_shift_bootstrap95": [
+          33.94444444444444,
+          37.666666666666664
+        ],
+        "auto_recovery_rate": 0.7697380223544601,
+        "auto_recovery_rate_shift_bootstrap95": [
+          0.7482824411444193,
+          0.7899696674696615
+        ],
+        "collisions": 0.1111111111111111,
+        "collisions_shift_bootstrap95": [
+          0.027777777777777776,
+          0.2222222222222222
+        ],
+        "near_misses": 2.861111111111111,
+        "near_misses_shift_bootstrap95": [
+          2.3333333333333335,
+          3.4166666666666665
+        ],
+        "traffic_conflicts": 10.722222222222221,
+        "traffic_conflicts_shift_bootstrap95": [
+          9.472222222222221,
+          12.0
+        ],
+        "traffic_delay_min": 10.088226398881465,
+        "traffic_delay_min_shift_bootstrap95": [
+          8.681202038570085,
+          11.48878252349991
+        ],
+        "charging_min": 186.9917993443281,
+        "charging_min_shift_bootstrap95": [
+          178.45744202617513,
+          196.93859853246155
+        ],
+        "failure_downtime_min": 15.483367105697246,
+        "failure_downtime_min_shift_bootstrap95": [
+          7.305009253370378,
+          24.818762326702853
+        ],
+        "intervention_downtime_min": 136.60703619780017,
+        "intervention_downtime_min_shift_bootstrap95": [
+          123.54532055489557,
+          150.98378433913192
+        ],
+        "downtime_min": 339.0822026478255,
+        "downtime_min_shift_bootstrap95": [
+          320.52521204966405,
+          358.8178952224153
+        ],
+        "operator_min": 146.30390328447595,
+        "operator_min_shift_bootstrap95": [
+          132.65111541418906,
+          160.32797994482715
+        ],
+        "operator_min_per_completed": 1.3398474989165947,
+        "operator_min_per_completed_shift_bootstrap95": [
+          1.2178679533686763,
+          1.4968822026319917
+        ],
+        "total_cost": 553.0809646962086,
+        "total_cost_shift_bootstrap95": [
+          542.1736924566247,
+          564.626294984677
+        ],
+        "cost_per_completed": 5.07212965707204,
+        "cost_per_completed_shift_bootstrap95": [
+          4.949188175060787,
+          5.221295929469383
+        ],
+        "robot_utilization": 0.9792356167960511,
+        "robot_utilization_shift_bootstrap95": [
+          0.9703529558176354,
+          0.9865989827633415
+        ],
+        "workload_ratio_including_overtime": 0.9918944737797699,
+        "workload_ratio_including_overtime_shift_bootstrap95": [
+          0.9794247741265667,
+          1.0043205797362265
+        ]
+      },
+      "adaptive": {
+        "shifts": 36,
+        "scheduled_tasks": 4032,
+        "completed_tasks": 3985,
+        "on_time_tasks": 3753,
+        "completion_rate": 0.9883432539682541,
+        "completion_rate_wilson95": [
+          0.9845344763952985,
+          0.9912223862371555
+        ],
+        "sla_rate": 0.9308035714285714,
+        "sla_rate_wilson95": [
+          0.9225529647150953,
+          0.9382340695117063
+        ],
+        "scheduled_tasks_shift_bootstrap95": [
+          112.0,
+          112.0
+        ],
+        "completed_tasks_shift_bootstrap95": [
+          110.13888888888889,
+          111.13888888888889
+        ],
+        "completed_by_shift_end": 107.27777777777777,
+        "completed_by_shift_end_shift_bootstrap95": [
+          105.94444444444444,
+          108.38888888888889
+        ],
+        "completion_rate_shift_bootstrap95": [
+          0.9833829365079365,
+          0.9923115079365079
+        ],
+        "sla_rate_shift_bootstrap95": [
+          0.9107142857142857,
+          0.9481646825396824
+        ],
+        "throughput_per_shift": 107.27777777777777,
+        "throughput_per_shift_shift_bootstrap95": [
+          106.0,
+          108.44444444444444
+        ],
+        "interventions": 12.277777777777779,
+        "interventions_shift_bootstrap95": [
+          11.083333333333334,
+          13.61111111111111
+        ],
+        "interventions_per_task": 0.10962301587301587,
+        "interventions_per_task_shift_bootstrap95": [
+          0.09895833333333333,
+          0.12152777777777778
+        ],
+        "interventions_per_operating_hour": 0.5115740740740741,
+        "interventions_per_operating_hour_shift_bootstrap95": [
+          0.45949074074074076,
+          0.5671296296296297
+        ],
+        "incidents": 31.61111111111111,
+        "incidents_shift_bootstrap95": [
+          29.86111111111111,
+          33.388888888888886
+        ],
+        "auto_recovery_rate": 0.9040554373115215,
+        "auto_recovery_rate_shift_bootstrap95": [
+          0.8788783740227696,
+          0.9286030979688012
+        ],
+        "collisions": 0.0,
+        "collisions_shift_bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "near_misses": 1.5555555555555556,
+        "near_misses_shift_bootstrap95": [
+          1.1944444444444444,
+          1.9444444444444444
+        ],
+        "traffic_conflicts": 5.305555555555555,
+        "traffic_conflicts_shift_bootstrap95": [
+          4.527777777777778,
+          6.166666666666667
+        ],
+        "traffic_delay_min": 2.3290640203500335,
+        "traffic_delay_min_shift_bootstrap95": [
+          1.9580042380581162,
+          2.7481710250580385
+        ],
+        "charging_min": 233.73980848457802,
+        "charging_min_shift_bootstrap95": [
+          221.0399913977602,
+          246.4362020897881
+        ],
+        "failure_downtime_min": 15.483367105697246,
+        "failure_downtime_min_shift_bootstrap95": [
+          7.305009253370378,
+          24.818762326702853
+        ],
+        "intervention_downtime_min": 103.55449412830163,
+        "intervention_downtime_min_shift_bootstrap95": [
+          92.10997394110731,
+          115.33119151916964
+        ],
+        "downtime_min": 352.77766971857693,
+        "downtime_min_shift_bootstrap95": [
+          328.773304217019,
+          377.5486264748447
+        ],
+        "operator_min": 118.46088446143764,
+        "operator_min_shift_bootstrap95": [
+          104.91944450704011,
+          132.9115334760937
+        ],
+        "operator_min_per_completed": 1.070161064143477,
+        "operator_min_per_completed_shift_bootstrap95": [
+          0.9475789536719932,
+          1.2061433093125633
+        ],
+        "total_cost": 531.0986101707805,
+        "total_cost_shift_bootstrap95": [
+          520.490160016099,
+          542.3782973418723
+        ],
+        "cost_per_completed": 4.801879474851312,
+        "cost_per_completed_shift_bootstrap95": [
+          4.690188165221644,
+          4.936376908029471
+        ],
+        "robot_utilization": 0.9664250701075164,
+        "robot_utilization_shift_bootstrap95": [
+          0.9552916492262253,
+          0.9761383072679608
+        ],
+        "workload_ratio_including_overtime": 0.974843776205328,
+        "workload_ratio_including_overtime_shift_bootstrap95": [
+          0.9605865824742198,
+          0.9894634138533465
+        ]
+      }
+    },
+    "construction": {
+      "baseline": {
+        "shifts": 36,
+        "scheduled_tasks": 4032,
+        "completed_tasks": 3960,
+        "on_time_tasks": 3312,
+        "completion_rate": 0.9821428571428571,
+        "completion_rate_wilson95": [
+          0.977572469440575,
+          0.9857954030619596
+        ],
+        "sla_rate": 0.8214285714285715,
+        "sla_rate_wilson95": [
+          0.8093026244426412,
+          0.8329426238923817
+        ],
+        "scheduled_tasks_shift_bootstrap95": [
+          112.0,
+          112.0
+        ],
+        "completed_tasks_shift_bootstrap95": [
+          109.25,
+          110.63888888888889
+        ],
+        "completed_by_shift_end": 101.19444444444444,
+        "completed_by_shift_end_shift_bootstrap95": [
+          99.05555555555556,
+          103.16666666666667
+        ],
+        "completion_rate_shift_bootstrap95": [
+          0.9754464285714286,
+          0.9878472222222222
+        ],
+        "sla_rate_shift_bootstrap95": [
+          0.7976190476190477,
+          0.8447420634920635
+        ],
+        "throughput_per_shift": 101.19444444444444,
+        "throughput_per_shift_shift_bootstrap95": [
+          99.08333333333333,
+          103.13888888888889
+        ],
+        "interventions": 12.916666666666666,
+        "interventions_shift_bootstrap95": [
+          11.777777777777779,
+          14.055555555555555
+        ],
+        "interventions_per_task": 0.11532738095238096,
+        "interventions_per_task_shift_bootstrap95": [
+          0.10515873015873016,
+          0.1259920634920635
+        ],
+        "interventions_per_operating_hour": 0.5381944444444444,
+        "interventions_per_operating_hour_shift_bootstrap95": [
+          0.49074074074074076,
+          0.5902777777777778
+        ],
+        "incidents": 41.861111111111114,
+        "incidents_shift_bootstrap95": [
+          39.69444444444444,
+          43.97222222222222
+        ],
+        "auto_recovery_rate": 0.7896581640874449,
+        "auto_recovery_rate_shift_bootstrap95": [
+          0.7715778651124456,
+          0.8077385407932817
+        ],
+        "collisions": 0.1111111111111111,
+        "collisions_shift_bootstrap95": [
+          0.027777777777777776,
+          0.2222222222222222
+        ],
+        "near_misses": 3.611111111111111,
+        "near_misses_shift_bootstrap95": [
+          3.0555555555555554,
+          4.194444444444445
+        ],
+        "traffic_conflicts": 4.75,
+        "traffic_conflicts_shift_bootstrap95": [
+          3.9444444444444446,
+          5.583333333333333
+        ],
+        "traffic_delay_min": 4.118800397358921,
+        "traffic_delay_min_shift_bootstrap95": [
+          3.41051123737814,
+          4.886360058111901
+        ],
+        "charging_min": 175.86039850664196,
+        "charging_min_shift_bootstrap95": [
+          169.3479818575246,
+          183.3597412511106
+        ],
+        "failure_downtime_min": 30.625587319634956,
+        "failure_downtime_min_shift_bootstrap95": [
+          20.585349048181982,
+          40.95881574891095
+        ],
+        "intervention_downtime_min": 134.1058563850306,
+        "intervention_downtime_min_shift_bootstrap95": [
+          120.13221900024216,
+          148.307097376667
+        ],
+        "downtime_min": 340.5918422113075,
+        "downtime_min_shift_bootstrap95": [
+          324.66925970394715,
+          356.85683977975145
+        ],
+        "operator_min": 154.46004071282766,
+        "operator_min_shift_bootstrap95": [
+          141.08639201734803,
+          167.89650244395
+        ],
+        "operator_min_per_completed": 1.4041821882984333,
+        "operator_min_per_completed_shift_bootstrap95": [
+          1.2818854592952316,
+          1.5409285394188978
+        ],
+        "total_cost": 559.5710919838665,
+        "total_cost_shift_bootstrap95": [
+          548.6663055490111,
+          571.121393029991
+        ],
+        "cost_per_completed": 5.088897383410834,
+        "cost_per_completed_shift_bootstrap95": [
+          4.9852817523136235,
+          5.197090401171319
+        ],
+        "robot_utilization": 0.9825381129413872,
+        "robot_utilization_shift_bootstrap95": [
+          0.9742569978054725,
+          0.9896911007674467
+        ],
+        "workload_ratio_including_overtime": 0.9930492891370988,
+        "workload_ratio_including_overtime_shift_bootstrap95": [
+          0.9810817993385508,
+          1.0054286834490243
+        ]
+      },
+      "adaptive": {
+        "shifts": 36,
+        "scheduled_tasks": 4032,
+        "completed_tasks": 3990,
+        "on_time_tasks": 3748,
+        "completion_rate": 0.9895833333333334,
+        "completion_rate_wilson95": [
+          0.9859504966539936,
+          0.9922841640044444
+        ],
+        "sla_rate": 0.9295634920634921,
+        "sla_rate_wilson95": [
+          0.9212496303492348,
+          0.9370596058515832
+        ],
+        "scheduled_tasks_shift_bootstrap95": [
+          112.0,
+          112.0
+        ],
+        "completed_tasks_shift_bootstrap95": [
+          110.41666666666667,
+          111.22222222222223
+        ],
+        "completed_by_shift_end": 107.0,
+        "completed_by_shift_end_shift_bootstrap95": [
+          105.61111111111111,
+          108.19444444444444
+        ],
+        "completion_rate_shift_bootstrap95": [
+          0.9858630952380953,
+          0.9930555555555556
+        ],
+        "sla_rate_shift_bootstrap95": [
+          0.9079861111111112,
+          0.9476686507936508
+        ],
+        "throughput_per_shift": 107.0,
+        "throughput_per_shift_shift_bootstrap95": [
+          105.61111111111111,
+          108.19444444444444
+        ],
+        "interventions": 14.333333333333334,
+        "interventions_shift_bootstrap95": [
+          13.25,
+          15.472222222222221
+        ],
+        "interventions_per_task": 0.12797619047619047,
+        "interventions_per_task_shift_bootstrap95": [
+          0.11830357142857142,
+          0.13814484126984128
+        ],
+        "interventions_per_operating_hour": 0.5972222222222222,
+        "interventions_per_operating_hour_shift_bootstrap95": [
+          0.5520833333333334,
+          0.6469907407407408
+        ],
+        "incidents": 37.611111111111114,
+        "incidents_shift_bootstrap95": [
+          35.916666666666664,
+          39.25
+        ],
+        "auto_recovery_rate": 0.8957662650684094,
+        "auto_recovery_rate_shift_bootstrap95": [
+          0.8776236465955906,
+          0.913233888695708
+        ],
+        "collisions": 0.0,
+        "collisions_shift_bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "near_misses": 1.75,
+        "near_misses_shift_bootstrap95": [
+          1.3333333333333333,
+          2.2222222222222223
+        ],
+        "traffic_conflicts": 2.861111111111111,
+        "traffic_conflicts_shift_bootstrap95": [
+          2.2222222222222223,
+          3.5
+        ],
+        "traffic_delay_min": 1.0337351695425587,
+        "traffic_delay_min_shift_bootstrap95": [
+          0.7831084957485899,
+          1.282381964981023
+        ],
+        "charging_min": 244.87252410322097,
+        "charging_min_shift_bootstrap95": [
+          231.55716862028314,
+          258.98629860241033
+        ],
+        "failure_downtime_min": 30.625587319634956,
+        "failure_downtime_min_shift_bootstrap95": [
+          20.585349048181982,
+          40.95881574891095
+        ],
+        "intervention_downtime_min": 109.20019280300393,
+        "intervention_downtime_min_shift_bootstrap95": [
+          99.19376207519011,
+          119.55912709530298
+        ],
+        "downtime_min": 384.6983042258599,
+        "downtime_min_shift_bootstrap95": [
+          367.1667649292808,
+          401.8790285681364
+        ],
+        "operator_min": 135.4099193063031,
+        "operator_min_shift_bootstrap95": [
+          123.91914677175532,
+          147.58160249064883
+        ],
+        "operator_min_per_completed": 1.2217436328388251,
+        "operator_min_per_completed_shift_bootstrap95": [
+          1.1197910074890405,
+          1.332755459929331
+        ],
+        "total_cost": 544.6846657887678,
+        "total_cost_shift_bootstrap95": [
+          535.5271240724157,
+          554.9655133673527
+        ],
+        "cost_per_completed": 4.914918765410452,
+        "cost_per_completed_shift_bootstrap95": [
+          4.833193167081899,
+          5.007131853095526
+        ],
+        "robot_utilization": 0.9829870225873043,
+        "robot_utilization_shift_bootstrap95": [
+          0.9761587916571399,
+          0.9893581931492018
+        ],
+        "workload_ratio_including_overtime": 0.9954211873072533,
+        "workload_ratio_including_overtime_shift_bootstrap95": [
+          0.9837504245257611,
+          1.0075166925174015
+        ]
+      }
+    },
+    "industrial": {
+      "baseline": {
+        "shifts": 36,
+        "scheduled_tasks": 4032,
+        "completed_tasks": 3931,
+        "on_time_tasks": 3277,
+        "completion_rate": 0.9749503968253967,
+        "completion_rate_wilson95": [
+          0.969655778910823,
+          0.979340865041005
+        ],
+        "sla_rate": 0.8127480158730159,
+        "sla_rate_wilson95": [
+          0.8004109262898799,
+          0.824489735863256
+        ],
+        "scheduled_tasks_shift_bootstrap95": [
+          112.0,
+          112.0
+        ],
+        "completed_tasks_shift_bootstrap95": [
+          108.19444444444444,
+          109.97222222222223
+        ],
+        "completed_by_shift_end": 101.52777777777777,
+        "completed_by_shift_end_shift_bootstrap95": [
+          99.22222222222223,
+          103.69444444444444
+        ],
+        "completion_rate_shift_bootstrap95": [
+          0.9660218253968255,
+          0.9818948412698413
+        ],
+        "sla_rate_shift_bootstrap95": [
+          0.7862103174603174,
+          0.8375496031746033
+        ],
+        "throughput_per_shift": 101.52777777777777,
+        "throughput_per_shift_shift_bootstrap95": [
+          99.22222222222223,
+          103.66666666666667
+        ],
+        "interventions": 12.36111111111111,
+        "interventions_shift_bootstrap95": [
+          11.083333333333334,
+          13.61111111111111
+        ],
+        "interventions_per_task": 0.11036706349206349,
+        "interventions_per_task_shift_bootstrap95": [
+          0.09920634920634921,
+          0.12152777777777778
+        ],
+        "interventions_per_operating_hour": 0.5150462962962963,
+        "interventions_per_operating_hour_shift_bootstrap95": [
+          0.4652777777777778,
+          0.568287037037037
+        ],
+        "incidents": 37.0,
+        "incidents_shift_bootstrap95": [
+          34.75,
+          39.333333333333336
+        ],
+        "auto_recovery_rate": 0.7831687888067238,
+        "auto_recovery_rate_shift_bootstrap95": [
+          0.7601150277798969,
+          0.804012491472354
+        ],
+        "collisions": 0.16666666666666666,
+        "collisions_shift_bootstrap95": [
+          0.05555555555555555,
+          0.3055555555555556
+        ],
+        "near_misses": 2.6666666666666665,
+        "near_misses_shift_bootstrap95": [
+          2.0833333333333335,
+          3.3055555555555554
+        ],
+        "traffic_conflicts": 9.277777777777779,
+        "traffic_conflicts_shift_bootstrap95": [
+          8.25,
+          10.36111111111111
+        ],
+        "traffic_delay_min": 8.908587825782053,
+        "traffic_delay_min_shift_bootstrap95": [
+          7.755654451483565,
+          10.090482815101426
+        ],
+        "charging_min": 185.60240877388006,
+        "charging_min_shift_bootstrap95": [
+          177.21972706823317,
+          194.51915831457578
+        ],
+        "failure_downtime_min": 17.11776530180242,
+        "failure_downtime_min_shift_bootstrap95": [
+          8.56654793052925,
+          26.381432105545557
+        ],
+        "intervention_downtime_min": 140.35121081738703,
+        "intervention_downtime_min_shift_bootstrap95": [
+          125.80647779722628,
+          154.88272252463526
+        ],
+        "downtime_min": 343.07138489306953,
+        "downtime_min_shift_bootstrap95": [
+          322.45752305656765,
+          365.03477633843926
+        ],
+        "operator_min": 150.40167441659094,
+        "operator_min_shift_bootstrap95": [
+          135.44349637519534,
+          165.83340400657033
+        ],
+        "operator_min_per_completed": 1.3773747847868925,
+        "operator_min_per_completed_shift_bootstrap95": [
+          1.2396794284234116,
+          1.5451037640641545
+        ],
+        "total_cost": 556.330150996745,
+        "total_cost_shift_bootstrap95": [
+          543.7961463197631,
+          568.3597793245982
+        ],
+        "cost_per_completed": 5.103158151169418,
+        "cost_per_completed_shift_bootstrap95": [
+          4.972037203437749,
+          5.260458753071334
+        ],
+        "robot_utilization": 0.9847648814945461,
+        "robot_utilization_shift_bootstrap95": [
+          0.9762218703227113,
+          0.9917232777023446
+        ],
+        "workload_ratio_including_overtime": 1.0027815313718442,
+        "workload_ratio_including_overtime_shift_bootstrap95": [
+          0.9891398329118639,
+          1.016699878724903
+        ]
+      },
+      "adaptive": {
+        "shifts": 36,
+        "scheduled_tasks": 4032,
+        "completed_tasks": 3966,
+        "on_time_tasks": 3711,
+        "completion_rate": 0.9836309523809523,
+        "completion_rate_wilson95": [
+          0.9792288492652179,
+          0.9871123808684972
+        ],
+        "sla_rate": 0.9203869047619047,
+        "sla_rate_wilson95": [
+          0.9116257997722508,
+          0.9283477310362864
+        ],
+        "scheduled_tasks_shift_bootstrap95": [
+          112.0,
+          112.0
+        ],
+        "completed_tasks_shift_bootstrap95": [
+          109.44444444444444,
+          110.66666666666667
+        ],
+        "completed_by_shift_end": 106.61111111111111,
+        "completed_by_shift_end_shift_bootstrap95": [
+          105.0,
+          108.02777777777777
+        ],
+        "completion_rate_shift_bootstrap95": [
+          0.9771825396825398,
+          0.988095238095238
+        ],
+        "sla_rate_shift_bootstrap95": [
+          0.8948412698412699,
+          0.9424603174603176
+        ],
+        "throughput_per_shift": 106.61111111111111,
+        "throughput_per_shift_shift_bootstrap95": [
+          104.88888888888889,
+          108.0
+        ],
+        "interventions": 14.027777777777779,
+        "interventions_shift_bootstrap95": [
+          12.61111111111111,
+          15.444444444444445
+        ],
+        "interventions_per_task": 0.12524801587301587,
+        "interventions_per_task_shift_bootstrap95": [
+          0.11259920634920635,
+          0.13814484126984128
+        ],
+        "interventions_per_operating_hour": 0.5844907407407408,
+        "interventions_per_operating_hour_shift_bootstrap95": [
+          0.5277777777777778,
+          0.6423611111111112
+        ],
+        "incidents": 34.05555555555556,
+        "incidents_shift_bootstrap95": [
+          32.02777777777778,
+          36.02777777777778
+        ],
+        "auto_recovery_rate": 0.9087452754027284,
+        "auto_recovery_rate_shift_bootstrap95": [
+          0.8923257137279987,
+          0.9245921878682835
+        ],
+        "collisions": 0.0,
+        "collisions_shift_bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "near_misses": 1.4444444444444444,
+        "near_misses_shift_bootstrap95": [
+          1.0555555555555556,
+          1.8611111111111112
+        ],
+        "traffic_conflicts": 5.472222222222222,
+        "traffic_conflicts_shift_bootstrap95": [
+          4.5,
+          6.416666666666667
+        ],
+        "traffic_delay_min": 2.1525923274049834,
+        "traffic_delay_min_shift_bootstrap95": [
+          1.704607509002323,
+          2.623033340672281
+        ],
+        "charging_min": 244.65246294833094,
+        "charging_min_shift_bootstrap95": [
+          230.01339654941026,
+          260.04284723196605
+        ],
+        "failure_downtime_min": 17.11776530180242,
+        "failure_downtime_min_shift_bootstrap95": [
+          8.56654793052925,
+          26.381432105545557
+        ],
+        "intervention_downtime_min": 112.18302490500433,
+        "intervention_downtime_min_shift_bootstrap95": [
+          99.82567648247814,
+          124.19520810022547
+        ],
+        "downtime_min": 373.9532531551377,
+        "downtime_min_shift_bootstrap95": [
+          352.65320038250434,
+          398.46138242651045
+        ],
+        "operator_min": 129.40780049648777,
+        "operator_min_shift_bootstrap95": [
+          115.05972088508796,
+          144.49913777364938
+        ],
+        "operator_min_per_completed": 1.1746547700135046,
+        "operator_min_per_completed_shift_bootstrap95": [
+          1.0537954205098767,
+          1.3090181255879019
+        ],
+        "total_cost": 539.8824702139491,
+        "total_cost_shift_bootstrap95": [
+          528.3911153870523,
+          551.179959462737
+        ],
+        "cost_per_completed": 4.903998467290614,
+        "cost_per_completed_shift_bootstrap95": [
+          4.7927911171595206,
+          5.023854004684535
+        ],
+        "robot_utilization": 0.9767958311999845,
+        "robot_utilization_shift_bootstrap95": [
+          0.9671496874869062,
+          0.9846681716267344
+        ],
+        "workload_ratio_including_overtime": 0.9936674173253827,
+        "workload_ratio_including_overtime_shift_bootstrap95": [
+          0.9790080020038849,
+          1.0094069465867206
+        ]
+      }
+    }
+  },
+  "paired_deltas_adaptive_minus_baseline": {
+    "completion_rate": {
+      "mean_delta": 0.009837962962962958,
+      "bootstrap95": [
+        0.007275132275132275,
+        0.012400793650793648
+      ],
+      "paired_shifts": 108
+    },
+    "sla_rate": {
+      "mean_delta": 0.11053240740740741,
+      "bootstrap95": [
+        0.10110780423280424,
+        0.12020502645502645
+      ],
+      "paired_shifts": 108
+    },
+    "throughput_per_shift": {
+      "mean_delta": 5.37962962962963,
+      "bootstrap95": [
+        4.703703703703703,
+        6.101851851851852
+      ],
+      "paired_shifts": 108
+    },
+    "interventions_per_task": {
+      "mean_delta": 0.009507275132275131,
+      "bootstrap95": [
+        0.004546957671957671,
+        0.014467592592592593
+      ],
+      "paired_shifts": 108
+    },
+    "interventions_per_operating_hour": {
+      "mean_delta": 0.04436728395061728,
+      "bootstrap95": [
+        0.020447530864197528,
+        0.06674382716049382
+      ],
+      "paired_shifts": 108
+    },
+    "auto_recovery_rate": {
+      "mean_delta": 0.12200066751134352,
+      "bootstrap95": [
+        0.11097735638247243,
+        0.13261484751146335
+      ],
+      "paired_shifts": 108
+    },
+    "traffic_delay_min": {
+      "mean_delta": -5.866741034908288,
+      "bootstrap95": [
+        -6.634869572080782,
+        -5.120897288092343
+      ],
+      "paired_shifts": 108
+    },
+    "downtime_min": {
+      "mean_delta": 29.56126578245732,
+      "bootstrap95": [
+        20.141977950013516,
+        38.513521726970524
+      ],
+      "paired_shifts": 108
+    },
+    "operator_min_per_completed": {
+      "mean_delta": -0.22059682298597638,
+      "bootstrap95": [
+        -0.2774310494014843,
+        -0.16699279957145607
+      ],
+      "paired_shifts": 108
+    },
+    "cost_per_completed": {
+      "mean_delta": -0.2144628280333046,
+      "bootstrap95": [
+        -0.2655644411601181,
+        -0.1636879623036887
+      ],
+      "paired_shifts": 108
+    },
+    "collisions": {
+      "mean_delta": -0.12962962962962962,
+      "bootstrap95": [
+        -0.19444444444444445,
+        -0.07407407407407407
+      ],
+      "paired_shifts": 108
+    },
+    "near_misses": {
+      "mean_delta": -1.462962962962963,
+      "bootstrap95": [
+        -1.7314814814814814,
+        -1.2037037037037037
+      ],
+      "paired_shifts": 108
+    }
+  },
+  "fleet_summary": {
+    "baseline": {
+      "1": {
+        "shifts": 72,
+        "scheduled_tasks": 8064,
+        "completed_tasks": 2963,
+        "on_time_tasks": 1016,
+        "completion_rate": 0.36743551587301587,
+        "completion_rate_wilson95": [
+          0.356978527632365,
+          0.3780187438315615
+        ],
+        "sla_rate": 0.1259920634920635,
+        "sla_rate_wilson95": [
+          0.1189269533067627,
+          0.13341333737163022
+        ],
+        "scheduled_tasks_shift_bootstrap95": [
+          112.0,
+          112.0
+        ],
+        "completed_tasks_shift_bootstrap95": [
+          40.47222222222222,
+          41.833333333333336
+        ],
+        "completed_by_shift_end": 37.15277777777778,
+        "completed_by_shift_end_shift_bootstrap95": [
+          36.34722222222222,
+          37.94444444444444
+        ],
+        "completion_rate_shift_bootstrap95": [
+          0.361359126984127,
+          0.37351190476190477
+        ],
+        "sla_rate_shift_bootstrap95": [
+          0.11917162698412698,
+          0.13244047619047616
+        ],
+        "throughput_per_shift": 37.15277777777778,
+        "throughput_per_shift_shift_bootstrap95": [
+          36.388888888888886,
+          37.90277777777778
+        ],
+        "interventions": 10.652777777777779,
+        "interventions_shift_bootstrap95": [
+          9.875,
+          11.416666666666666
+        ],
+        "interventions_per_task": 0.0951140873015873,
+        "interventions_per_task_shift_bootstrap95": [
+          0.08779761904761904,
+          0.10230654761904762
+        ],
+        "interventions_per_operating_hour": 1.3315972222222223,
+        "interventions_per_operating_hour_shift_bootstrap95": [
+          1.2361111111111112,
+          1.4270833333333333
+        ],
+        "incidents": 35.583333333333336,
+        "incidents_shift_bootstrap95": [
+          34.125,
+          37.02777777777778
+        ],
+        "auto_recovery_rate": 0.8041596850342917,
+        "auto_recovery_rate_shift_bootstrap95": [
+          0.7892606837420109,
+          0.8183260720489912
+        ],
+        "collisions": 0.06944444444444445,
+        "collisions_shift_bootstrap95": [
+          0.013888888888888888,
+          0.1388888888888889
+        ],
+        "near_misses": 3.013888888888889,
+        "near_misses_shift_bootstrap95": [
+          2.625,
+          3.4305555555555554
+        ],
+        "traffic_conflicts": 0.0,
+        "traffic_conflicts_shift_bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "traffic_delay_min": 0.0,
+        "traffic_delay_min_shift_bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "charging_min": 279.89286776382994,
+        "charging_min_shift_bootstrap95": [
+          274.85937715248986,
+          285.6965746492897
+        ],
+        "failure_downtime_min": 2.6099394547859376,
+        "failure_downtime_min_shift_bootstrap95": [
+          0.0,
+          5.79994909799423
+        ],
+        "intervention_downtime_min": 116.8659704159191,
+        "intervention_downtime_min_shift_bootstrap95": [
+          108.15068865960552,
+          125.24972989039796
+        ],
+        "downtime_min": 399.3687776345349,
+        "downtime_min_shift_bootstrap95": [
+          390.57096240555467,
+          408.3801998497385
+        ],
+        "operator_min": 129.42218945262354,
+        "operator_min_shift_bootstrap95": [
+          120.47500348294751,
+          138.8795680605521
+        ],
+        "operator_min_per_completed": 3.1449198922001,
+        "operator_min_per_completed_shift_bootstrap95": [
+          2.931671638416779,
+          3.451398928521029
+        ],
+        "total_cost": 250.17045995738783,
+        "total_cost_shift_bootstrap95": [
+          242.38089808668408,
+          257.8047361336465
+        ],
+        "cost_per_completed": 6.138139581084635,
+        "cost_per_completed_shift_bootstrap95": [
+          5.892586704700404,
+          6.4089715569871295
+        ],
+        "robot_utilization": 1.0,
+        "robot_utilization_shift_bootstrap95": [
+          1.0,
+          1.0
+        ],
+        "workload_ratio_including_overtime": 3.1309608952952157,
+        "workload_ratio_including_overtime_shift_bootstrap95": [
+          3.107113573432026,
+          3.1553332156208374
+        ]
+      },
+      "2": {
+        "shifts": 72,
+        "scheduled_tasks": 8064,
+        "completed_tasks": 5876,
+        "on_time_tasks": 3099,
+        "completion_rate": 0.7286706349206349,
+        "completion_rate_wilson95": [
+          0.7188586482362715,
+          0.7382648610439151
+        ],
+        "sla_rate": 0.38430059523809523,
+        "sla_rate_wilson95": [
+          0.37374129192571004,
+          0.39497007783653815
+        ],
+        "scheduled_tasks_shift_bootstrap95": [
+          112.0,
+          112.0
+        ],
+        "completed_tasks_shift_bootstrap95": [
+          80.75,
+          82.44444444444444
+        ],
+        "completed_by_shift_end": 73.63888888888889,
+        "completed_by_shift_end_shift_bootstrap95": [
+          72.63888888888889,
+          74.68055555555556
+        ],
+        "completion_rate_shift_bootstrap95": [
+          0.7209821428571428,
+          0.7361111111111112
+        ],
+        "sla_rate_shift_bootstrap95": [
+          0.36768353174603174,
+          0.400421626984127
+        ],
+        "throughput_per_shift": 73.63888888888889,
+        "throughput_per_shift_shift_bootstrap95": [
+          72.59722222222223,
+          74.625
+        ],
+        "interventions": 10.819444444444445,
+        "interventions_shift_bootstrap95": [
+          9.98611111111111,
+          11.680555555555555
+        ],
+        "interventions_per_task": 0.09660218253968254,
+        "interventions_per_task_shift_bootstrap95": [
+          0.08891369047619048,
+          0.10491071428571429
+        ],
+        "interventions_per_operating_hour": 0.6762152777777778,
+        "interventions_per_operating_hour_shift_bootstrap95": [
+          0.6267361111111112,
+          0.7317708333333334
+        ],
+        "incidents": 35.888888888888886,
+        "incidents_shift_bootstrap95": [
+          34.40277777777778,
+          37.34722222222222
+        ],
+        "auto_recovery_rate": 0.7979086945848584,
+        "auto_recovery_rate_shift_bootstrap95": [
+          0.780896342052988,
+          0.8138642684465642
+        ],
+        "collisions": 0.05555555555555555,
+        "collisions_shift_bootstrap95": [
+          0.013888888888888888,
+          0.1111111111111111
+        ],
+        "near_misses": 3.125,
+        "near_misses_shift_bootstrap95": [
+          2.736111111111111,
+          3.5277777777777777
+        ],
+        "traffic_conflicts": 4.75,
+        "traffic_conflicts_shift_bootstrap95": [
+          4.166666666666667,
+          5.361111111111111
+        ],
+        "traffic_delay_min": 4.358921457441458,
+        "traffic_delay_min_shift_bootstrap95": [
+          3.8128892339829252,
+          4.94329619968567
+        ],
+        "charging_min": 228.0829994927863,
+        "charging_min_shift_bootstrap95": [
+          222.98474262932092,
+          233.4729469626083
+        ],
+        "failure_downtime_min": 6.1643284690628395,
+        "failure_downtime_min_shift_bootstrap95": [
+          2.2704510763801022,
+          10.823802701120123
+        ],
+        "intervention_downtime_min": 117.00738652740571,
+        "intervention_downtime_min_shift_bootstrap95": [
+          107.98461011374876,
+          126.18395260737965
+        ],
+        "downtime_min": 351.25471448925487,
+        "downtime_min_shift_bootstrap95": [
+          340.967568876498,
+          362.86437357166164
+        ],
+        "operator_min": 130.9702243353968,
+        "operator_min_shift_bootstrap95": [
+          121.34779017495121,
+          141.58012652181696
+        ],
+        "operator_min_per_completed": 1.604808739303705,
+        "operator_min_per_completed_shift_bootstrap95": [
+          1.4865145292442918,
+          1.7649824192066064
+        ],
+        "total_cost": 396.1066636320254,
+        "total_cost_shift_bootstrap95": [
+          387.6051442085876,
+          404.7964870258907
+        ],
+        "cost_per_completed": 4.873930370464286,
+        "cost_per_completed_shift_bootstrap95": [
+          4.741137955653054,
+          5.012003556103261
+        ],
+        "robot_utilization": 1.0,
+        "robot_utilization_shift_bootstrap95": [
+          1.0,
+          1.0
+        ],
+        "workload_ratio_including_overtime": 1.514894721862689,
+        "workload_ratio_including_overtime_shift_bootstrap95": [
+          1.5029995745155775,
+          1.5272380422130516
+        ]
+      },
+      "3": {
+        "shifts": 72,
+        "scheduled_tasks": 8064,
+        "completed_tasks": 7902,
+        "on_time_tasks": 6744,
+        "completion_rate": 0.9799107142857143,
+        "completion_rate_wilson95": [
+          0.9766121166078239,
+          0.9827522982047157
+        ],
+        "sla_rate": 0.8363095238095238,
+        "sla_rate_wilson95": [
+          0.8280742520236957,
+          0.844224531689898
+        ],
+        "scheduled_tasks_shift_bootstrap95": [
+          112.0,
+          112.0
+        ],
+        "completed_tasks_shift_bootstrap95": [
+          109.20833333333333,
+          110.20833333333333
+        ],
+        "completed_by_shift_end": 103.18055555555556,
+        "completed_by_shift_end_shift_bootstrap95": [
+          101.61111111111111,
+          104.61111111111111
+        ],
+        "completion_rate_shift_bootstrap95": [
+          0.9750744047619047,
+          0.9840029761904763
+        ],
+        "sla_rate_shift_bootstrap95": [
+          0.8152281746031745,
+          0.8551587301587301
+        ],
+        "throughput_per_shift": 103.18055555555556,
+        "throughput_per_shift_shift_bootstrap95": [
+          101.63888888888889,
+          104.61111111111111
+        ],
+        "interventions": 11.125,
+        "interventions_shift_bootstrap95": [
+          10.277777777777779,
+          11.972222222222221
+        ],
+        "interventions_per_task": 0.09933035714285714,
+        "interventions_per_task_shift_bootstrap95": [
+          0.09164186507936507,
+          0.10751488095238096
+        ],
+        "interventions_per_operating_hour": 0.4635416666666667,
+        "interventions_per_operating_hour_shift_bootstrap95": [
+          0.4288194444444444,
+          0.5005787037037037
+        ],
+        "incidents": 36.15277777777778,
+        "incidents_shift_bootstrap95": [
+          34.68055555555556,
+          37.638888888888886
+        ],
+        "auto_recovery_rate": 0.7922721724756981,
+        "auto_recovery_rate_shift_bootstrap95": [
+          0.7759566281312139,
+          0.8085316517226947
+        ],
+        "collisions": 0.05555555555555555,
+        "collisions_shift_bootstrap95": [
+          0.013888888888888888,
+          0.1111111111111111
+        ],
+        "near_misses": 3.2083333333333335,
+        "near_misses_shift_bootstrap95": [
+          2.8194444444444446,
+          3.611111111111111
+        ],
+        "traffic_conflicts": 8.555555555555555,
+        "traffic_conflicts_shift_bootstrap95": [
+          7.680555555555555,
+          9.430555555555555
+        ],
+        "traffic_delay_min": 7.9669935169980794,
+        "traffic_delay_min_shift_bootstrap95": [
+          6.973333627186138,
+          8.962275992895648
+        ],
+        "charging_min": 182.83331774202745,
+        "charging_min_shift_bootstrap95": [
+          177.27337078794542,
+          188.2188463885483
+        ],
+        "failure_downtime_min": 12.938293522258027,
+        "failure_downtime_min_shift_bootstrap95": [
+          7.405308079240872,
+          18.99603297750485
+        ],
+        "intervention_downtime_min": 120.47377419032672,
+        "intervention_downtime_min_shift_bootstrap95": [
+          110.85553508029396,
+          129.9958206489214
+        ],
+        "downtime_min": 316.24538545461223,
+        "downtime_min_shift_bootstrap95": [
+          304.4945869560164,
+          329.24622394831033
+        ],
+        "operator_min": 133.9207419998733,
+        "operator_min_shift_bootstrap95": [
+          123.97836395882842,
+          145.1754135551772
+        ],
+        "operator_min_per_completed": 1.220234551251693,
+        "operator_min_per_completed_shift_bootstrap95": [
+          1.1288373381916907,
+          1.3222652282761134
+        ],
+        "total_cost": 543.1532635977057,
+        "total_cost_shift_bootstrap95": [
+          534.8504422687096,
+          551.9183809932057
+        ],
+        "cost_per_completed": 4.953593505169855,
+        "cost_per_completed_shift_bootstrap95": [
+          4.867505170379454,
+          5.044137540691555
+        ],
+        "robot_utilization": 0.975078161831634,
+        "robot_utilization_shift_bootstrap95": [
+          0.9691096135760389,
+          0.9811330447469524
+        ],
+        "workload_ratio_including_overtime": 0.9824952988682507,
+        "workload_ratio_including_overtime_shift_bootstrap95": [
+          0.9739426367880905,
+          0.9915262770650687
+        ]
+      },
+      "4": {
+        "shifts": 72,
+        "scheduled_tasks": 8064,
+        "completed_tasks": 7936,
+        "on_time_tasks": 7674,
+        "completion_rate": 0.9841269841269842,
+        "completion_rate_wilson95": [
+          0.9811594966752754,
+          0.9866334427118445
+        ],
+        "sla_rate": 0.9516369047619047,
+        "sla_rate_wilson95": [
+          0.9467356707762637,
+          0.9561080498302656
+        ],
+        "scheduled_tasks_shift_bootstrap95": [
+          112.0,
+          112.0
+        ],
+        "completed_tasks_shift_bootstrap95": [
+          109.94444444444444,
+          110.5
+        ],
+        "completed_by_shift_end": 107.76388888888889,
+        "completed_by_shift_end_shift_bootstrap95": [
+          106.76388888888889,
+          108.68055555555556
+        ],
+        "completion_rate_shift_bootstrap95": [
+          0.9816468253968255,
+          0.9866071428571429
+        ],
+        "sla_rate_shift_bootstrap95": [
+          0.9435763888888888,
+          0.9596974206349207
+        ],
+        "throughput_per_shift": 107.76388888888889,
+        "throughput_per_shift_shift_bootstrap95": [
+          106.75,
+          108.625
+        ],
+        "interventions": 11.73611111111111,
+        "interventions_shift_bootstrap95": [
+          10.916666666666666,
+          12.583333333333334
+        ],
+        "interventions_per_task": 0.10478670634920635,
+        "interventions_per_task_shift_bootstrap95": [
+          0.09722222222222222,
+          0.11247519841269843
+        ],
+        "interventions_per_operating_hour": 0.3667534722222222,
+        "interventions_per_operating_hour_shift_bootstrap95": [
+          0.3407118055555556,
+          0.3936631944444444
+        ],
+        "incidents": 35.43055555555556,
+        "incidents_shift_bootstrap95": [
+          34.013888888888886,
+          36.90277777777778
+        ],
+        "auto_recovery_rate": 0.7696203591008413,
+        "auto_recovery_rate_shift_bootstrap95": [
+          0.7537128518205527,
+          0.7852067608430805
+        ],
+        "collisions": 0.05555555555555555,
+        "collisions_shift_bootstrap95": [
+          0.013888888888888888,
+          0.1111111111111111
+        ],
+        "near_misses": 2.9583333333333335,
+        "near_misses_shift_bootstrap95": [
+          2.5416666666666665,
+          3.388888888888889
+        ],
+        "traffic_conflicts": 8.291666666666666,
+        "traffic_conflicts_shift_bootstrap95": [
+          7.416666666666667,
+          9.291666666666666
+        ],
+        "traffic_delay_min": 7.492111189885932,
+        "traffic_delay_min_shift_bootstrap95": [
+          6.6233244077725955,
+          8.443664066806313
+        ],
+        "charging_min": 234.4803711712783,
+        "charging_min_shift_bootstrap95": [
+          227.21759758859702,
+          241.75922102400304
+        ],
+        "failure_downtime_min": 23.046562662448107,
+        "failure_downtime_min_shift_bootstrap95": [
+          16.124671713999174,
+          30.115063594525957
+        ],
+        "intervention_downtime_min": 125.92400435651355,
+        "intervention_downtime_min_shift_bootstrap95": [
+          116.60604045224574,
+          135.22146522942415
+        ],
+        "downtime_min": 383.45093819024,
+        "downtime_min_shift_bootstrap95": [
+          368.91414931689224,
+          398.7042484366044
+        ],
+        "operator_min": 142.02090897128582,
+        "operator_min_shift_bootstrap95": [
+          132.06822573900902,
+          153.32151699556414
+        ],
+        "operator_min_per_completed": 1.2884961499411012,
+        "operator_min_per_completed_shift_bootstrap95": [
+          1.1970592469913353,
+          1.3844053578307491
+        ],
+        "total_cost": 694.8398947084256,
+        "total_cost_shift_bootstrap95": [
+          686.690471063933,
+          703.5633427655745
+        ],
+        "cost_per_completed": 6.306285815621473,
+        "cost_per_completed_shift_bootstrap95": [
+          6.226086785043611,
+          6.394854302277225
+        ],
+        "robot_utilization": 0.7621775014185175,
+        "robot_utilization_shift_bootstrap95": [
+          0.7552584796697485,
+          0.7697608967970965
+        ],
+        "workload_ratio_including_overtime": 0.7621775014185175,
+        "workload_ratio_including_overtime_shift_bootstrap95": [
+          0.7551529189564263,
+          0.7694600610443116
+        ]
+      }
+    },
+    "adaptive": {
+      "1": {
+        "shifts": 72,
+        "scheduled_tasks": 8064,
+        "completed_tasks": 3127,
+        "on_time_tasks": 1065,
+        "completion_rate": 0.38777281746031744,
+        "completion_rate_wilson95": [
+          0.3771941333954386,
+          0.39845837425175823
+        ],
+        "sla_rate": 0.13206845238095238,
+        "sla_rate_wilson95": [
+          0.12485382249356926,
+          0.13963345948348377
+        ],
+        "scheduled_tasks_shift_bootstrap95": [
+          112.0,
+          112.0
+        ],
+        "completed_tasks_shift_bootstrap95": [
+          42.875,
+          44.0
+        ],
+        "completed_by_shift_end": 39.65277777777778,
+        "completed_by_shift_end_shift_bootstrap95": [
+          38.986111111111114,
+          40.333333333333336
+        ],
+        "completion_rate_shift_bootstrap95": [
+          0.3828125,
+          0.39285714285714285
+        ],
+        "sla_rate_shift_bootstrap95": [
+          0.12636408730158732,
+          0.13802083333333334
+        ],
+        "throughput_per_shift": 39.65277777777778,
+        "throughput_per_shift_shift_bootstrap95": [
+          39.0,
+          40.263888888888886
+        ],
+        "interventions": 11.291666666666666,
+        "interventions_shift_bootstrap95": [
+          10.569444444444445,
+          12.055555555555555
+        ],
+        "interventions_per_task": 0.10081845238095238,
+        "interventions_per_task_shift_bootstrap95": [
+          0.09375,
+          0.10751488095238096
+        ],
+        "interventions_per_operating_hour": 1.4114583333333333,
+        "interventions_per_operating_hour_shift_bootstrap95": [
+          1.3177083333333333,
+          1.5104166666666667
+        ],
+        "incidents": 28.51388888888889,
+        "incidents_shift_bootstrap95": [
+          27.194444444444443,
+          29.930555555555557
+        ],
+        "auto_recovery_rate": 0.9210783564297113,
+        "auto_recovery_rate_shift_bootstrap95": [
+          0.9091018143280825,
+          0.9319019244300453
+        ],
+        "collisions": 0.0,
+        "collisions_shift_bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "near_misses": 1.1527777777777777,
+        "near_misses_shift_bootstrap95": [
+          0.9027777777777778,
+          1.4166666666666667
+        ],
+        "traffic_conflicts": 0.0,
+        "traffic_conflicts_shift_bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "traffic_delay_min": 0.0,
+        "traffic_delay_min_shift_bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "charging_min": 261.1332264320207,
+        "charging_min_shift_bootstrap95": [
+          256.42086342493616,
+          266.3879256014272
+        ],
+        "failure_downtime_min": 2.6099394547859376,
+        "failure_downtime_min_shift_bootstrap95": [
+          0.0,
+          5.79994909799423
+        ],
+        "intervention_downtime_min": 91.05774165397557,
+        "intervention_downtime_min_shift_bootstrap95": [
+          84.71908220481885,
+          98.10171750848802
+        ],
+        "downtime_min": 354.80090754078225,
+        "downtime_min_shift_bootstrap95": [
+          347.1231244262326,
+          362.77502325034874
+        ],
+        "operator_min": 106.13887684321004,
+        "operator_min_shift_bootstrap95": [
+          98.87756306291676,
+          113.83835316102471
+        ],
+        "operator_min_per_completed": 2.443875642056643,
+        "operator_min_per_completed_shift_bootstrap95": [
+          2.2796293564600756,
+          2.660785189394617
+        ],
+        "total_cost": 231.43437862875484,
+        "total_cost_shift_bootstrap95": [
+          225.40615373964997,
+          237.8777977279306
+        ],
+        "cost_per_completed": 5.35724048158334,
+        "cost_per_completed_shift_bootstrap95": [
+          5.188193483210469,
+          5.5418127423596335
+        ],
+        "robot_utilization": 1.0,
+        "robot_utilization_shift_bootstrap95": [
+          1.0,
+          1.0
+        ],
+        "workload_ratio_including_overtime": 2.917911810407228,
+        "workload_ratio_including_overtime_shift_bootstrap95": [
+          2.8987081026491874,
+          2.9373410081358995
+        ]
+      },
+      "2": {
+        "shifts": 72,
+        "scheduled_tasks": 8064,
+        "completed_tasks": 6174,
+        "on_time_tasks": 3250,
+        "completion_rate": 0.765625,
+        "completion_rate_wilson95": [
+          0.7562542298116715,
+          0.774742818386897
+        ],
+        "sla_rate": 0.40302579365079366,
+        "sla_rate_wilson95": [
+          0.39236866827824746,
+          0.4137752665064022
+        ],
+        "scheduled_tasks_shift_bootstrap95": [
+          112.0,
+          112.0
+        ],
+        "completed_tasks_shift_bootstrap95": [
+          85.02777777777777,
+          86.47222222222223
+        ],
+        "completed_by_shift_end": 78.15277777777777,
+        "completed_by_shift_end_shift_bootstrap95": [
+          77.41666666666667,
+          78.91666666666667
+        ],
+        "completion_rate_shift_bootstrap95": [
+          0.7591765873015873,
+          0.7720734126984127
+        ],
+        "sla_rate_shift_bootstrap95": [
+          0.3865327380952381,
+          0.42038690476190477
+        ],
+        "throughput_per_shift": 78.15277777777777,
+        "throughput_per_shift_shift_bootstrap95": [
+          77.43055555555556,
+          78.86111111111111
+        ],
+        "interventions": 11.847222222222221,
+        "interventions_shift_bootstrap95": [
+          11.069444444444445,
+          12.652777777777779
+        ],
+        "interventions_per_task": 0.10577876984126984,
+        "interventions_per_task_shift_bootstrap95": [
+          0.09833829365079366,
+          0.11321924603174602
+        ],
+        "interventions_per_operating_hour": 0.7404513888888888,
+        "interventions_per_operating_hour_shift_bootstrap95": [
+          0.6883680555555556,
+          0.7925347222222222
+        ],
+        "incidents": 30.61111111111111,
+        "incidents_shift_bootstrap95": [
+          29.319444444444443,
+          32.013888888888886
+        ],
+        "auto_recovery_rate": 0.9215044262026524,
+        "auto_recovery_rate_shift_bootstrap95": [
+          0.9092445725558341,
+          0.9326958522769205
+        ],
+        "collisions": 0.0,
+        "collisions_shift_bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "near_misses": 1.4444444444444444,
+        "near_misses_shift_bootstrap95": [
+          1.1666666666666667,
+          1.75
+        ],
+        "traffic_conflicts": 2.0833333333333335,
+        "traffic_conflicts_shift_bootstrap95": [
+          1.6944444444444444,
+          2.5
+        ],
+        "traffic_delay_min": 0.8670314352153718,
+        "traffic_delay_min_shift_bootstrap95": [
+          0.6915173164087851,
+          1.058686479460607
+        ],
+        "charging_min": 225.26082046694756,
+        "charging_min_shift_bootstrap95": [
+          218.6906953833171,
+          232.34846515156883
+        ],
+        "failure_downtime_min": 6.1643284690628395,
+        "failure_downtime_min_shift_bootstrap95": [
+          2.2704510763801022,
+          10.823802701120123
+        ],
+        "intervention_downtime_min": 95.33261146895568,
+        "intervention_downtime_min_shift_bootstrap95": [
+          88.49061520421452,
+          102.76797955635388
+        ],
+        "downtime_min": 326.75776040496606,
+        "downtime_min_shift_bootstrap95": [
+          317.15744388660084,
+          337.3848965355581
+        ],
+        "operator_min": 111.36217905325982,
+        "operator_min_shift_bootstrap95": [
+          103.33715735864631,
+          119.91520803155842
+        ],
+        "operator_min_per_completed": 1.2986843038281028,
+        "operator_min_per_completed_shift_bootstrap95": [
+          1.206874681978218,
+          1.4052377139730885
+        ],
+        "total_cost": 380.40376469533174,
+        "total_cost_shift_bootstrap95": [
+          373.82284484819314,
+          387.2065232109883
+        ],
+        "cost_per_completed": 4.445674069266543,
+        "cost_per_completed_shift_bootstrap95": [
+          4.351089729908019,
+          4.539493561097995
+        ],
+        "robot_utilization": 1.0,
+        "robot_utilization_shift_bootstrap95": [
+          1.0,
+          1.0
+        ],
+        "workload_ratio_including_overtime": 1.4369845007620505,
+        "workload_ratio_including_overtime_shift_bootstrap95": [
+          1.4269674773778245,
+          1.4479522039200832
+        ]
+      },
+      "3": {
+        "shifts": 72,
+        "scheduled_tasks": 8064,
+        "completed_tasks": 7976,
+        "on_time_tasks": 7523,
+        "completion_rate": 0.9890873015873015,
+        "completion_rate_wilson95": [
+          0.986575488995625,
+          0.9911333616557073
+        ],
+        "sla_rate": 0.9329117063492064,
+        "sla_rate_wilson95": [
+          0.9272426879494579,
+          0.9381684676346703
+        ],
+        "scheduled_tasks_shift_bootstrap95": [
+          112.0,
+          112.0
+        ],
+        "completed_tasks_shift_bootstrap95": [
+          110.43055555555556,
+          111.09722222222223
+        ],
+        "completed_by_shift_end": 107.19444444444444,
+        "completed_by_shift_end_shift_bootstrap95": [
+          106.40277777777777,
+          108.0
+        ],
+        "completion_rate_shift_bootstrap95": [
+          0.9859871031746033,
+          0.9919394841269842
+        ],
+        "sla_rate_shift_bootstrap95": [
+          0.9175347222222222,
+          0.9453125
+        ],
+        "throughput_per_shift": 107.19444444444444,
+        "throughput_per_shift_shift_bootstrap95": [
+          106.33333333333333,
+          107.97222222222223
+        ],
+        "interventions": 12.25,
+        "interventions_shift_bootstrap95": [
+          11.458333333333334,
+          13.069444444444445
+        ],
+        "interventions_per_task": 0.109375,
+        "interventions_per_task_shift_bootstrap95": [
+          0.10205853174603174,
+          0.1165674603174603
+        ],
+        "interventions_per_operating_hour": 0.5104166666666666,
+        "interventions_per_operating_hour_shift_bootstrap95": [
+          0.47627314814814814,
+          0.5451388888888888
+        ],
+        "incidents": 32.18055555555556,
+        "incidents_shift_bootstrap95": [
+          30.76388888888889,
+          33.625
+        ],
+        "auto_recovery_rate": 0.9151471065213879,
+        "auto_recovery_rate_shift_bootstrap95": [
+          0.9028988886746263,
+          0.9270807506315817
+        ],
+        "collisions": 0.0,
+        "collisions_shift_bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "near_misses": 1.6388888888888888,
+        "near_misses_shift_bootstrap95": [
+          1.3472222222222223,
+          1.9444444444444444
+        ],
+        "traffic_conflicts": 5.041666666666667,
+        "traffic_conflicts_shift_bootstrap95": [
+          4.416666666666667,
+          5.666666666666667
+        ],
+        "traffic_delay_min": 1.9647765641756179,
+        "traffic_delay_min_shift_bootstrap95": [
+          1.703249102413598,
+          2.2395922106834787
+        ],
+        "charging_min": 245.41060489727695,
+        "charging_min_shift_bootstrap95": [
+          236.59557754823476,
+          254.27920116697675
+        ],
+        "failure_downtime_min": 13.59723050944092,
+        "failure_downtime_min_shift_bootstrap95": [
+          8.014545712985056,
+          19.585325185246333
+        ],
+        "intervention_downtime_min": 97.72000684168039,
+        "intervention_downtime_min_shift_bootstrap95": [
+          90.70526146760362,
+          104.87297961025887
+        ],
+        "downtime_min": 356.72784224839825,
+        "downtime_min_shift_bootstrap95": [
+          345.0320002667155,
+          369.5508992833678
+        ],
+        "operator_min": 115.6215089382338,
+        "operator_min_shift_bootstrap95": [
+          107.57259922324059,
+          124.72577648558584
+        ],
+        "operator_min_per_completed": 1.043724754708229,
+        "operator_min_per_completed_shift_bootstrap95": [
+          0.9721119200017636,
+          1.1204130623327015
+        ],
+        "total_cost": 528.8804074458271,
+        "total_cost_shift_bootstrap95": [
+          522.0813894819147,
+          535.6190351251238
+        ],
+        "cost_per_completed": 4.7758058619526995,
+        "cost_per_completed_shift_bootstrap95": [
+          4.711112429276498,
+          4.842664816827662
+        ],
+        "robot_utilization": 0.9747677770277114,
+        "robot_utilization_shift_bootstrap95": [
+          0.9695513184257538,
+          0.9799276326187125
+        ],
+        "workload_ratio_including_overtime": 0.9819112903097353,
+        "workload_ratio_including_overtime_shift_bootstrap95": [
+          0.9744925804484663,
+          0.9904096766870752
+        ]
+      },
+      "4": {
+        "shifts": 72,
+        "scheduled_tasks": 8064,
+        "completed_tasks": 8008,
+        "on_time_tasks": 7970,
+        "completion_rate": 0.9930555555555556,
+        "completion_rate_wilson95": [
+          0.9909935754973502,
+          0.9946480041653518
+        ],
+        "sla_rate": 0.9883432539682541,
+        "sla_rate_wilson95": [
+          0.985757082819042,
+          0.9904643811426584
+        ],
+        "scheduled_tasks_shift_bootstrap95": [
+          112.0,
+          112.0
+        ],
+        "completed_tasks_shift_bootstrap95": [
+          111.01388888888889,
+          111.41666666666667
+        ],
+        "completed_by_shift_end": 110.79166666666667,
+        "completed_by_shift_end_shift_bootstrap95": [
+          110.38888888888889,
+          111.13888888888889
+        ],
+        "completion_rate_shift_bootstrap95": [
+          0.9911954365079365,
+          0.9947916666666666
+        ],
+        "sla_rate_shift_bootstrap95": [
+          0.9851190476190477,
+          0.9914434523809523
+        ],
+        "throughput_per_shift": 110.79166666666667,
+        "throughput_per_shift_shift_bootstrap95": [
+          110.38888888888889,
+          111.125
+        ],
+        "interventions": 12.902777777777779,
+        "interventions_shift_bootstrap95": [
+          12.069444444444445,
+          13.73611111111111
+        ],
+        "interventions_per_task": 0.11520337301587301,
+        "interventions_per_task_shift_bootstrap95": [
+          0.10751488095238096,
+          0.12301587301587302
+        ],
+        "interventions_per_operating_hour": 0.4032118055555556,
+        "interventions_per_operating_hour_shift_bootstrap95": [
+          0.3754340277777778,
+          0.4309895833333333
+        ],
+        "incidents": 33.458333333333336,
+        "incidents_shift_bootstrap95": [
+          32.09722222222222,
+          34.861111111111114
+        ],
+        "auto_recovery_rate": 0.9052666614039855,
+        "auto_recovery_rate_shift_bootstrap95": [
+          0.8918905203972055,
+          0.9177982807248672
+        ],
+        "collisions": 0.0,
+        "collisions_shift_bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "near_misses": 1.5694444444444444,
+        "near_misses_shift_bootstrap95": [
+          1.2916666666666667,
+          1.8472222222222223
+        ],
+        "traffic_conflicts": 6.958333333333333,
+        "traffic_conflicts_shift_bootstrap95": [
+          6.125,
+          7.777777777777778
+        ],
+        "traffic_delay_min": 3.075258456477553,
+        "traffic_delay_min_shift_bootstrap95": [
+          2.69016411638832,
+          3.458792613376315
+        ],
+        "charging_min": 196.83489075983866,
+        "charging_min_shift_bootstrap95": [
+          190.28067178641606,
+          203.24839387520717
+        ],
+        "failure_downtime_min": 23.046562662448107,
+        "failure_downtime_min_shift_bootstrap95": [
+          16.124671713999174,
+          30.115063594525957
+        ],
+        "intervention_downtime_min": 103.78401461840699,
+        "intervention_downtime_min_shift_bootstrap95": [
+          96.25861363157355,
+          111.42551216799217
+        ],
+        "downtime_min": 323.6654680406938,
+        "downtime_min_shift_bootstrap95": [
+          313.09124843806535,
+          335.1706164652549
+        ],
+        "operator_min": 122.73356287734049,
+        "operator_min_shift_bootstrap95": [
+          114.2904136198621,
+          132.13637421225494
+        ],
+        "operator_min_per_completed": 1.1034985673287356,
+        "operator_min_per_completed_shift_bootstrap95": [
+          1.0272157580492227,
+          1.1845057149621367
+        ],
+        "total_cost": 679.2549534437383,
+        "total_cost_shift_bootstrap95": [
+          672.0509107604979,
+          686.4191543426696
+        ],
+        "cost_per_completed": 6.108193211362105,
+        "cost_per_completed_shift_bootstrap95": [
+          6.042891416119646,
+          6.18102643309594
+        ],
+        "robot_utilization": 0.717330049073526,
+        "robot_utilization_shift_bootstrap95": [
+          0.7119716245321461,
+          0.7227124373849471
+        ],
+        "workload_ratio_including_overtime": 0.717330049073526,
+        "workload_ratio_including_overtime_shift_bootstrap95": [
+          0.7117252573960919,
+          0.722614862267679
+        ]
+      }
+    }
+  },
+  "sensitivity_summary": {
+    "escalation_multiplier": {
+      "0.6": {
+        "baseline": {
+          "shifts": 54,
+          "scheduled_tasks": 6048,
+          "completed_tasks": 5965,
+          "on_time_tasks": 5128,
+          "completion_rate": 0.986276455026455,
+          "completion_rate_wilson95": [
+            0.9830204375763365,
+            0.9889151360775226
+          ],
+          "sla_rate": 0.8478835978835979,
+          "sla_rate_wilson95": [
+            0.8386119175682152,
+            0.8567136339338997
+          ],
+          "scheduled_tasks_shift_bootstrap95": [
+            112.0,
+            112.0
+          ],
+          "completed_tasks_shift_bootstrap95": [
+            109.62962962962963,
+            111.05555555555556
+          ],
+          "completed_by_shift_end": 103.98148148148148,
+          "completed_by_shift_end_shift_bootstrap95": [
+            102.11111111111111,
+            105.64814814814815
+          ],
+          "completion_rate_shift_bootstrap95": [
+            0.9788359788359787,
+            0.9915674603174602
+          ],
+          "sla_rate_shift_bootstrap95": [
+            0.8237433862433862,
+            0.8703703703703703
+          ],
+          "throughput_per_shift": 103.98148148148148,
+          "throughput_per_shift_shift_bootstrap95": [
+            102.22222222222223,
+            105.70370370370371
+          ],
+          "interventions": 18.833333333333332,
+          "interventions_shift_bootstrap95": [
+            17.62962962962963,
+            20.01851851851852
+          ],
+          "interventions_per_task": 0.16815476190476192,
+          "interventions_per_task_shift_bootstrap95": [
+            0.15773809523809523,
+            0.17890211640211642
+          ],
+          "interventions_per_operating_hour": 0.7847222222222222,
+          "interventions_per_operating_hour_shift_bootstrap95": [
+            0.7361111111111112,
+            0.8325617283950618
+          ],
+          "incidents": 38.870370370370374,
+          "incidents_shift_bootstrap95": [
+            37.111111111111114,
+            40.72222222222222
+          ],
+          "auto_recovery_rate": 0.8441432950125849,
+          "auto_recovery_rate_shift_bootstrap95": [
+            0.8279531557079743,
+            0.8602475983585899
+          ],
+          "collisions": 0.018518518518518517,
+          "collisions_shift_bootstrap95": [
+            0.0,
+            0.05555555555555555
+          ],
+          "near_misses": 3.7962962962962963,
+          "near_misses_shift_bootstrap95": [
+            3.314814814814815,
+            4.296296296296297
+          ],
+          "traffic_conflicts": 7.981481481481482,
+          "traffic_conflicts_shift_bootstrap95": [
+            7.203703703703703,
+            8.75925925925926
+          ],
+          "traffic_delay_min": 7.226917801319007,
+          "traffic_delay_min_shift_bootstrap95": [
+            6.4220873421434765,
+            8.024394090742154
+          ],
+          "charging_min": 184.82147883833562,
+          "charging_min_shift_bootstrap95": [
+            177.67369178122607,
+            192.8356891351341
+          ],
+          "failure_downtime_min": 15.672727254820229,
+          "failure_downtime_min_shift_bootstrap95": [
+            8.50478304806852,
+            24.0883655685815
+          ],
+          "intervention_downtime_min": 158.25868807346166,
+          "intervention_downtime_min_shift_bootstrap95": [
+            147.55164895771,
+            169.43546789079298
+          ],
+          "downtime_min": 358.7528941666175,
+          "downtime_min_shift_bootstrap95": [
+            343.06148322165376,
+            373.84868146153724
+          ],
+          "operator_min": 196.52920527130206,
+          "operator_min_shift_bootstrap95": [
+            182.52098716166964,
+            209.57275274702624
+          ],
+          "operator_min_per_completed": 1.7791411709388618,
+          "operator_min_per_completed_shift_bootstrap95": [
+            1.6569726999970427,
+            1.9209679131656292
+          ],
+          "total_cost": 593.2483466272206,
+          "total_cost_shift_bootstrap95": [
+            582.1684926431922,
+            603.8840612539055
+          ],
+          "cost_per_completed": 5.378202254497772,
+          "cost_per_completed_shift_bootstrap95": [
+            5.263001237912495,
+            5.506163351956324
+          ],
+          "robot_utilization": 0.9775518514903008,
+          "robot_utilization_shift_bootstrap95": [
+            0.9705755537487032,
+            0.9840534708754882
+          ],
+          "workload_ratio_including_overtime": 0.9863894996858936,
+          "workload_ratio_including_overtime_shift_bootstrap95": [
+            0.9764038843360443,
+            0.9961992574562264
+          ]
+        },
+        "adaptive": {
+          "shifts": 54,
+          "scheduled_tasks": 6048,
+          "completed_tasks": 5991,
+          "on_time_tasks": 5636,
+          "completion_rate": 0.9905753968253969,
+          "completion_rate_wilson95": [
+            0.9878098328745315,
+            0.9927181667959888
+          ],
+          "sla_rate": 0.9318783068783069,
+          "sla_rate_wilson95": [
+            0.9252504018696524,
+            0.9379579348810718
+          ],
+          "scheduled_tasks_shift_bootstrap95": [
+            112.0,
+            112.0
+          ],
+          "completed_tasks_shift_bootstrap95": [
+            110.5925925925926,
+            111.24074074074075
+          ],
+          "completed_by_shift_end": 107.75925925925925,
+          "completed_by_shift_end_shift_bootstrap95": [
+            106.68518518518519,
+            108.77777777777777
+          ],
+          "completion_rate_shift_bootstrap95": [
+            0.9874338624338624,
+            0.9932208994708994
+          ],
+          "sla_rate_shift_bootstrap95": [
+            0.9097222222222222,
+            0.9503968253968254
+          ],
+          "throughput_per_shift": 107.75925925925925,
+          "throughput_per_shift_shift_bootstrap95": [
+            106.66666666666667,
+            108.75925925925925
+          ],
+          "interventions": 21.24074074074074,
+          "interventions_shift_bootstrap95": [
+            20.01851851851852,
+            22.48148148148148
+          ],
+          "interventions_per_task": 0.1896494708994709,
+          "interventions_per_task_shift_bootstrap95": [
+            0.17890211640211642,
+            0.20105820105820107
+          ],
+          "interventions_per_operating_hour": 0.8850308641975309,
+          "interventions_per_operating_hour_shift_bootstrap95": [
+            0.8333333333333334,
+            0.9344135802469137
+          ],
+          "incidents": 35.01851851851852,
+          "incidents_shift_bootstrap95": [
+            33.48148148148148,
+            36.55555555555556
+          ],
+          "auto_recovery_rate": 0.9360754560204512,
+          "auto_recovery_rate_shift_bootstrap95": [
+            0.9225715605067241,
+            0.9493645615113069
+          ],
+          "collisions": 0.018518518518518517,
+          "collisions_shift_bootstrap95": [
+            0.0,
+            0.05555555555555555
+          ],
+          "near_misses": 1.8148148148148149,
+          "near_misses_shift_bootstrap95": [
+            1.462962962962963,
+            2.185185185185185
+          ],
+          "traffic_conflicts": 4.87037037037037,
+          "traffic_conflicts_shift_bootstrap95": [
+            4.148148148148148,
+            5.611111111111111
+          ],
+          "traffic_delay_min": 2.0536053759685333,
+          "traffic_delay_min_shift_bootstrap95": [
+            1.7162475781015962,
+            2.385717062113318
+          ],
+          "charging_min": 234.42683479183233,
+          "charging_min_shift_bootstrap95": [
+            225.5567490116067,
+            244.06812955461984
+          ],
+          "failure_downtime_min": 15.672727254820229,
+          "failure_downtime_min_shift_bootstrap95": [
+            8.50478304806852,
+            24.0883655685815
+          ],
+          "intervention_downtime_min": 126.60827241584981,
+          "intervention_downtime_min_shift_bootstrap95": [
+            118.8734082636265,
+            134.44430769797697
+          ],
+          "downtime_min": 376.7078344625024,
+          "downtime_min_shift_bootstrap95": [
+            364.2080946592801,
+            389.3040757313509
+          ],
+          "operator_min": 181.29361733324328,
+          "operator_min_shift_bootstrap95": [
+            169.50071164318948,
+            192.44527382306714
+          ],
+          "operator_min_per_completed": 1.6340936965440054,
+          "operator_min_per_completed_shift_bootstrap95": [
+            1.5320689632279292,
+            1.7432844896846593
+          ],
+          "total_cost": 581.3672130888741,
+          "total_cost_shift_bootstrap95": [
+            572.4452658019914,
+            589.9983505215768
+          ],
+          "cost_per_completed": 5.2420375594943085,
+          "cost_per_completed_shift_bootstrap95": [
+            5.155153265875386,
+            5.333359728394787
+          ],
+          "robot_utilization": 0.969350639620898,
+          "robot_utilization_shift_bootstrap95": [
+            0.9627253892061075,
+            0.9759380879690165
+          ],
+          "workload_ratio_including_overtime": 0.9728262977642925,
+          "workload_ratio_including_overtime_shift_bootstrap95": [
+            0.9651353213168704,
+            0.9811626346523187
+          ]
+        }
+      },
+      "1.0": {
+        "baseline": {
+          "shifts": 54,
+          "scheduled_tasks": 6048,
+          "completed_tasks": 5944,
+          "on_time_tasks": 5090,
+          "completion_rate": 0.9828042328042328,
+          "completion_rate_wilson95": [
+            0.9792081807898748,
+            0.9857873564659118
+          ],
+          "sla_rate": 0.8416005291005291,
+          "sla_rate_wilson95": [
+            0.832182276215916,
+            0.8505851141849249
+          ],
+          "scheduled_tasks_shift_bootstrap95": [
+            112.0,
+            112.0
+          ],
+          "completed_tasks_shift_bootstrap95": [
+            109.55555555555556,
+            110.53703703703704
+          ],
+          "completed_by_shift_end": 103.37037037037037,
+          "completed_by_shift_end_shift_bootstrap95": [
+            101.68518518518519,
+            104.96296296296296
+          ],
+          "completion_rate_shift_bootstrap95": [
+            0.9781746031746031,
+            0.9869378306878306
+          ],
+          "sla_rate_shift_bootstrap95": [
+            0.816468253968254,
+            0.8644179894179894
+          ],
+          "throughput_per_shift": 103.37037037037037,
+          "throughput_per_shift_shift_bootstrap95": [
+            101.79629629629629,
+            104.96296296296296
+          ],
+          "interventions": 11.648148148148149,
+          "interventions_shift_bootstrap95": [
+            10.74074074074074,
+            12.555555555555555
+          ],
+          "interventions_per_task": 0.10400132275132275,
+          "interventions_per_task_shift_bootstrap95": [
+            0.09507275132275132,
+            0.11309523809523808
+          ],
+          "interventions_per_operating_hour": 0.4853395061728395,
+          "interventions_per_operating_hour_shift_bootstrap95": [
+            0.44598765432098764,
+            0.5231481481481481
+          ],
+          "incidents": 38.51851851851852,
+          "incidents_shift_bootstrap95": [
+            36.72222222222222,
+            40.333333333333336
+          ],
+          "auto_recovery_rate": 0.7931273534927227,
+          "auto_recovery_rate_shift_bootstrap95": [
+            0.7751912288451719,
+            0.8120538153981086
+          ],
+          "collisions": 0.09259259259259259,
+          "collisions_shift_bootstrap95": [
+            0.018518518518518517,
+            0.18518518518518517
+          ],
+          "near_misses": 3.759259259259259,
+          "near_misses_shift_bootstrap95": [
+            3.259259259259259,
+            4.2407407407407405
+          ],
+          "traffic_conflicts": 8.962962962962964,
+          "traffic_conflicts_shift_bootstrap95": [
+            8.018518518518519,
+            9.944444444444445
+          ],
+          "traffic_delay_min": 8.125400332244412,
+          "traffic_delay_min_shift_bootstrap95": [
+            7.1667310019620905,
+            9.090924117295158
+          ],
+          "charging_min": 184.69086639158382,
+          "charging_min_shift_bootstrap95": [
+            177.45927739115317,
+            192.82310110868653
+          ],
+          "failure_downtime_min": 15.672727254820229,
+          "failure_downtime_min_shift_bootstrap95": [
+            8.50478304806852,
+            24.0883655685815
+          ],
+          "intervention_downtime_min": 121.72717954176352,
+          "intervention_downtime_min_shift_bootstrap95": [
+            112.5761051642715,
+            131.46445809353614
+          ],
+          "downtime_min": 322.0907731881676,
+          "downtime_min_shift_bootstrap95": [
+            306.52499943512447,
+            337.04238417294226
+          ],
+          "operator_min": 140.06773364218947,
+          "operator_min_shift_bootstrap95": [
+            127.5950926961964,
+            151.77155380158905
+          ],
+          "operator_min_per_completed": 1.2724861400871854,
+          "operator_min_per_completed_shift_bootstrap95": [
+            1.1685591182407098,
+            1.3915122029347868
+          ],
+          "total_cost": 548.084953843038,
+          "total_cost_shift_bootstrap95": [
+            538.7693356081327,
+            557.2860445297473
+          ],
+          "cost_per_completed": 4.98367793758971,
+          "cost_per_completed_shift_bootstrap95": [
+            4.883929784057273,
+            5.085796377128518
+          ],
+          "robot_utilization": 0.9793919582738975,
+          "robot_utilization_shift_bootstrap95": [
+            0.9722902616596643,
+            0.9857467083503784
+          ],
+          "workload_ratio_including_overtime": 0.991526402620199,
+          "workload_ratio_including_overtime_shift_bootstrap95": [
+            0.9807861970199452,
+            1.0024121234370442
+          ]
+        },
+        "adaptive": {
+          "shifts": 54,
+          "scheduled_tasks": 6048,
+          "completed_tasks": 5979,
+          "on_time_tasks": 5573,
+          "completion_rate": 0.9885912698412698,
+          "completion_rate_wilson95": [
+            0.9855875554639303,
+            0.9909747091219773
+          ],
+          "sla_rate": 0.9214616402116401,
+          "sla_rate_wilson95": [
+            0.9144111122030192,
+            0.9279771153534877
+          ],
+          "scheduled_tasks_shift_bootstrap95": [
+            112.0,
+            112.0
+          ],
+          "completed_tasks_shift_bootstrap95": [
+            110.33333333333333,
+            111.05555555555556
+          ],
+          "completed_by_shift_end": 107.46296296296296,
+          "completed_by_shift_end_shift_bootstrap95": [
+            106.31481481481481,
+            108.48148148148148
+          ],
+          "completion_rate_shift_bootstrap95": [
+            0.9851190476190476,
+            0.9915674603174602
+          ],
+          "sla_rate_shift_bootstrap95": [
+            0.9007936507936508,
+            0.9403108465608466
+          ],
+          "throughput_per_shift": 107.46296296296296,
+          "throughput_per_shift_shift_bootstrap95": [
+            106.33333333333333,
+            108.46296296296296
+          ],
+          "interventions": 12.833333333333334,
+          "interventions_shift_bootstrap95": [
+            11.925925925925926,
+            13.777777777777779
+          ],
+          "interventions_per_task": 0.11458333333333333,
+          "interventions_per_task_shift_bootstrap95": [
+            0.10631613756613757,
+            0.12268518518518519
+          ],
+          "interventions_per_operating_hour": 0.5347222222222222,
+          "interventions_per_operating_hour_shift_bootstrap95": [
+            0.49459876543209874,
+            0.5725308641975309
+          ],
+          "incidents": 34.666666666666664,
+          "incidents_shift_bootstrap95": [
+            33.074074074074076,
+            36.2962962962963
+          ],
+          "auto_recovery_rate": 0.9175475587213242,
+          "auto_recovery_rate_shift_bootstrap95": [
+            0.9041517350189259,
+            0.9308310031432421
+          ],
+          "collisions": 0.018518518518518517,
+          "collisions_shift_bootstrap95": [
+            0.0,
+            0.05555555555555555
+          ],
+          "near_misses": 1.8148148148148149,
+          "near_misses_shift_bootstrap95": [
+            1.4814814814814814,
+            2.185185185185185
+          ],
+          "traffic_conflicts": 4.703703703703703,
+          "traffic_conflicts_shift_bootstrap95": [
+            3.9814814814814814,
+            5.444444444444445
+          ],
+          "traffic_delay_min": 1.902048646110542,
+          "traffic_delay_min_shift_bootstrap95": [
+            1.5712214980143853,
+            2.248632114036621
+          ],
+          "charging_min": 240.32226507295658,
+          "charging_min_shift_bootstrap95": [
+            231.49984700568487,
+            249.37577247481016
+          ],
+          "failure_downtime_min": 15.672727254820229,
+          "failure_downtime_min_shift_bootstrap95": [
+            8.50478304806852,
+            24.0883655685815
+          ],
+          "intervention_downtime_min": 104.61970806222664,
+          "intervention_downtime_min_shift_bootstrap95": [
+            96.71210676774106,
+            112.63307475059445
+          ],
+          "downtime_min": 360.61470039000346,
+          "downtime_min_shift_bootstrap95": [
+            345.51551250194876,
+            375.06316034717753
+          ],
+          "operator_min": 123.196748272474,
+          "operator_min_shift_bootstrap95": [
+            112.9592156085687,
+            132.75065513730394
+          ],
+          "operator_min_per_completed": 1.1126650621698604,
+          "operator_min_per_completed_shift_bootstrap95": [
+            1.0278557925645104,
+            1.2077077484996892
+          ],
+          "total_cost": 534.9067426917853,
+          "total_cost_shift_bootstrap95": [
+            527.457117140065,
+            542.1435304233211
+          ],
+          "cost_per_completed": 4.833365222853779,
+          "cost_per_completed_shift_bootstrap95": [
+            4.755641475011972,
+            4.913103011340015
+          ],
+          "robot_utilization": 0.9784214020646039,
+          "robot_utilization_shift_bootstrap95": [
+            0.9727681102460722,
+            0.9843636229324739
+          ],
+          "workload_ratio_including_overtime": 0.9877274261305916,
+          "workload_ratio_including_overtime_shift_bootstrap95": [
+            0.9788522137974387,
+            0.996699754847951
+          ]
+        }
+      },
+      "1.6": {
+        "baseline": {
+          "shifts": 54,
+          "scheduled_tasks": 6048,
+          "completed_tasks": 5948,
+          "on_time_tasks": 5122,
+          "completion_rate": 0.9834656084656084,
+          "completion_rate_wilson95": [
+            0.9799313428606451,
+            0.9863861060900125
+          ],
+          "sla_rate": 0.8468915343915343,
+          "sla_rate_wilson95": [
+            0.8375963615083779,
+            0.8557463224514306
+          ],
+          "scheduled_tasks_shift_bootstrap95": [
+            112.0,
+            112.0
+          ],
+          "completed_tasks_shift_bootstrap95": [
+            109.48148148148148,
+            110.68518518518519
+          ],
+          "completed_by_shift_end": 103.68518518518519,
+          "completed_by_shift_end_shift_bootstrap95": [
+            101.85185185185185,
+            105.29629629629629
+          ],
+          "completion_rate_shift_bootstrap95": [
+            0.9775132275132274,
+            0.9882605820105821
+          ],
+          "sla_rate_shift_bootstrap95": [
+            0.8229166666666666,
+            0.8687169312169312
+          ],
+          "throughput_per_shift": 103.68518518518519,
+          "throughput_per_shift_shift_bootstrap95": [
+            101.96296296296296,
+            105.35185185185185
+          ],
+          "interventions": 9.351851851851851,
+          "interventions_shift_bootstrap95": [
+            8.481481481481481,
+            10.25925925925926
+          ],
+          "interventions_per_task": 0.08349867724867725,
+          "interventions_per_task_shift_bootstrap95": [
+            0.07556216931216932,
+            0.09143518518518519
+          ],
+          "interventions_per_operating_hour": 0.3896604938271605,
+          "interventions_per_operating_hour_shift_bootstrap95": [
+            0.3549382716049383,
+            0.4243827160493827
+          ],
+          "incidents": 39.05555555555556,
+          "incidents_shift_bootstrap95": [
+            37.2037037037037,
+            40.907407407407405
+          ],
+          "auto_recovery_rate": 0.7736846824112583,
+          "auto_recovery_rate_shift_bootstrap95": [
+            0.7564100521704634,
+            0.7919579923819355
+          ],
+          "collisions": 0.09259259259259259,
+          "collisions_shift_bootstrap95": [
+            0.018518518518518517,
+            0.18518518518518517
+          ],
+          "near_misses": 3.6666666666666665,
+          "near_misses_shift_bootstrap95": [
+            3.2037037037037037,
+            4.12962962962963
+          ],
+          "traffic_conflicts": 8.38888888888889,
+          "traffic_conflicts_shift_bootstrap95": [
+            7.518518518518518,
+            9.277777777777779
+          ],
+          "traffic_delay_min": 7.862380997534949,
+          "traffic_delay_min_shift_bootstrap95": [
+            6.9215947882494895,
+            8.847300433924861
+          ],
+          "charging_min": 177.29696611488612,
+          "charging_min_shift_bootstrap95": [
+            171.11743225387886,
+            183.85223961755617
+          ],
+          "failure_downtime_min": 15.672727254820229,
+          "failure_downtime_min_shift_bootstrap95": [
+            8.50478304806852,
+            24.0883655685815
+          ],
+          "intervention_downtime_min": 97.05440320133619,
+          "intervention_downtime_min_shift_bootstrap95": [
+            88.11615771023526,
+            106.32543812624812
+          ],
+          "downtime_min": 290.0240965710425,
+          "downtime_min_shift_bootstrap95": [
+            276.78004815260414,
+            303.1087586818572
+          ],
+          "operator_min": 119.27568445309572,
+          "operator_min_shift_bootstrap95": [
+            107.48551554885385,
+            130.70912026801332
+          ],
+          "operator_min_per_completed": 1.0828659987335523,
+          "operator_min_per_completed_shift_bootstrap95": [
+            0.9827263575721731,
+            1.1939677049503894
+          ],
+          "total_cost": 531.4238927630447,
+          "total_cost_shift_bootstrap95": [
+            522.1941565954845,
+            540.0869604513326
+          ],
+          "cost_per_completed": 4.830269026210168,
+          "cost_per_completed_shift_bootstrap95": [
+            4.733856479874654,
+            4.935724471166771
+          ],
+          "robot_utilization": 0.977195133229232,
+          "robot_utilization_shift_bootstrap95": [
+            0.9698922632278355,
+            0.9839876123508923
+          ],
+          "workload_ratio_including_overtime": 0.9862021600740322,
+          "workload_ratio_including_overtime_shift_bootstrap95": [
+            0.9762446405248545,
+            0.9959394833220878
+          ]
+        },
+        "adaptive": {
+          "shifts": 54,
+          "scheduled_tasks": 6048,
+          "completed_tasks": 5971,
+          "on_time_tasks": 5530,
+          "completion_rate": 0.9872685185185185,
+          "completion_rate_wilson95": [
+            0.9841177077749174,
+            0.9898007334212481
+          ],
+          "sla_rate": 0.9143518518518519,
+          "sla_rate_wilson95": [
+            0.9070334332411907,
+            0.9211442435954535
+          ],
+          "scheduled_tasks_shift_bootstrap95": [
+            112.0,
+            112.0
+          ],
+          "completed_tasks_shift_bootstrap95": [
+            110.12962962962963,
+            110.96296296296296
+          ],
+          "completed_by_shift_end": 107.05555555555556,
+          "completed_by_shift_end_shift_bootstrap95": [
+            105.87037037037037,
+            108.11111111111111
+          ],
+          "completion_rate_shift_bootstrap95": [
+            0.9833002645502645,
+            0.9907407407407407
+          ],
+          "sla_rate_shift_bootstrap95": [
+            0.8916997354497355,
+            0.933862433862434
+          ],
+          "throughput_per_shift": 107.05555555555556,
+          "throughput_per_shift_shift_bootstrap95": [
+            105.85185185185185,
+            108.12962962962963
+          ],
+          "interventions": 7.351851851851852,
+          "interventions_shift_bootstrap95": [
+            6.592592592592593,
+            8.148148148148149
+          ],
+          "interventions_per_task": 0.06564153439153439,
+          "interventions_per_task_shift_bootstrap95": [
+            0.05836640211640212,
+            0.07291666666666667
+          ],
+          "interventions_per_operating_hour": 0.3063271604938272,
+          "interventions_per_operating_hour_shift_bootstrap95": [
+            0.27237654320987653,
+            0.3387345679012346
+          ],
+          "incidents": 34.592592592592595,
+          "incidents_shift_bootstrap95": [
+            33.03703703703704,
+            36.2962962962963
+          ],
+          "auto_recovery_rate": 0.8910593443247933,
+          "auto_recovery_rate_shift_bootstrap95": [
+            0.8763025584703885,
+            0.9062770811313748
+          ],
+          "collisions": 0.037037037037037035,
+          "collisions_shift_bootstrap95": [
+            0.0,
+            0.09259259259259259
+          ],
+          "near_misses": 1.7037037037037037,
+          "near_misses_shift_bootstrap95": [
+            1.3888888888888888,
+            2.037037037037037
+          ],
+          "traffic_conflicts": 4.444444444444445,
+          "traffic_conflicts_shift_bootstrap95": [
+            3.6666666666666665,
+            5.2407407407407405
+          ],
+          "traffic_delay_min": 1.9159149080664564,
+          "traffic_delay_min_shift_bootstrap95": [
+            1.5614618345199855,
+            2.262841591224657
+          ],
+          "charging_min": 234.69668641889206,
+          "charging_min_shift_bootstrap95": [
+            225.03949970471282,
+            244.4751716585711
+          ],
+          "failure_downtime_min": 15.672727254820229,
+          "failure_downtime_min_shift_bootstrap95": [
+            8.50478304806852,
+            24.0883655685815
+          ],
+          "intervention_downtime_min": 74.1148203954207,
+          "intervention_downtime_min_shift_bootstrap95": [
+            66.03554581534723,
+            82.75472117041045
+          ],
+          "downtime_min": 324.4842340691329,
+          "downtime_min_shift_bootstrap95": [
+            310.96976008024825,
+            337.64334506888235
+          ],
+          "operator_min": 81.00339376996483,
+          "operator_min_shift_bootstrap95": [
+            71.20688618846572,
+            90.35830209647031
+          ],
+          "operator_min_per_completed": 0.7325713052383355,
+          "operator_min_per_completed_shift_bootstrap95": [
+            0.6485655086248696,
+            0.8241657553346728
+          ],
+          "total_cost": 501.1286842395272,
+          "total_cost_shift_bootstrap95": [
+            493.9434987869213,
+            508.25596334695484
+          ],
+          "cost_per_completed": 4.534634027312688,
+          "cost_per_completed_shift_bootstrap95": [
+            4.455800818121368,
+            4.610780525269414
+          ],
+          "robot_utilization": 0.9801373886547483,
+          "robot_utilization_shift_bootstrap95": [
+            0.9737218417213069,
+            0.9860090859994719
+          ],
+          "workload_ratio_including_overtime": 0.988353462103089,
+          "workload_ratio_including_overtime_shift_bootstrap95": [
+            0.9795229081297401,
+            0.9973398352993399
+          ]
+        }
+      }
+    },
+    "dynamic_density": {
+      "0.6": {
+        "baseline": {
+          "shifts": 54,
+          "scheduled_tasks": 6048,
+          "completed_tasks": 5948,
+          "on_time_tasks": 5150,
+          "completion_rate": 0.9834656084656084,
+          "completion_rate_wilson95": [
+            0.9799313428606451,
+            0.9863861060900125
+          ],
+          "sla_rate": 0.851521164021164,
+          "sla_rate_wilson95": [
+            0.8423367746495911,
+            0.8602592911743139
+          ],
+          "scheduled_tasks_shift_bootstrap95": [
+            112.0,
+            112.0
+          ],
+          "completed_tasks_shift_bootstrap95": [
+            109.66666666666667,
+            110.5925925925926
+          ],
+          "completed_by_shift_end": 104.11111111111111,
+          "completed_by_shift_end_shift_bootstrap95": [
+            102.29629629629629,
+            105.79629629629629
+          ],
+          "completion_rate_shift_bootstrap95": [
+            0.9791666666666666,
+            0.9874338624338624
+          ],
+          "sla_rate_shift_bootstrap95": [
+            0.8265542328042328,
+            0.8754960317460317
+          ],
+          "throughput_per_shift": 104.11111111111111,
+          "throughput_per_shift_shift_bootstrap95": [
+            102.4074074074074,
+            105.81481481481481
+          ],
+          "interventions": 11.592592592592593,
+          "interventions_shift_bootstrap95": [
+            10.685185185185185,
+            12.537037037037036
+          ],
+          "interventions_per_task": 0.103505291005291,
+          "interventions_per_task_shift_bootstrap95": [
+            0.09457671957671956,
+            0.11259920634920635
+          ],
+          "interventions_per_operating_hour": 0.48302469135802467,
+          "interventions_per_operating_hour_shift_bootstrap95": [
+            0.4436728395061728,
+            0.5223765432098765
+          ],
+          "incidents": 34.2037037037037,
+          "incidents_shift_bootstrap95": [
+            32.611111111111114,
+            35.870370370370374
+          ],
+          "auto_recovery_rate": 0.7691706549985448,
+          "auto_recovery_rate_shift_bootstrap95": [
+            0.7483837174154151,
+            0.7901592800459925
+          ],
+          "collisions": 0.09259259259259259,
+          "collisions_shift_bootstrap95": [
+            0.018518518518518517,
+            0.18518518518518517
+          ],
+          "near_misses": 2.888888888888889,
+          "near_misses_shift_bootstrap95": [
+            2.4814814814814814,
+            3.314814814814815
+          ],
+          "traffic_conflicts": 8.796296296296296,
+          "traffic_conflicts_shift_bootstrap95": [
+            7.944444444444445,
+            9.61111111111111
+          ],
+          "traffic_delay_min": 8.237264614863664,
+          "traffic_delay_min_shift_bootstrap95": [
+            7.355145650526847,
+            9.08479933280206
+          ],
+          "charging_min": 181.81450469353166,
+          "charging_min_shift_bootstrap95": [
+            174.746413859208,
+            189.82281728003443
+          ],
+          "failure_downtime_min": 15.672727254820229,
+          "failure_downtime_min_shift_bootstrap95": [
+            8.50478304806852,
+            24.0883655685815
+          ],
+          "intervention_downtime_min": 121.90188158844812,
+          "intervention_downtime_min_shift_bootstrap95": [
+            112.15802031119057,
+            132.4024391062425
+          ],
+          "downtime_min": 319.38911353680004,
+          "downtime_min_shift_bootstrap95": [
+            303.16243015269765,
+            335.3837577104506
+          ],
+          "operator_min": 138.88864711284617,
+          "operator_min_shift_bootstrap95": [
+            125.95939536071063,
+            151.1347783637532
+          ],
+          "operator_min_per_completed": 1.260925848031892,
+          "operator_min_per_completed_shift_bootstrap95": [
+            1.1516949083591528,
+            1.3805956669593746
+          ],
+          "total_cost": 547.1410250461284,
+          "total_cost_shift_bootstrap95": [
+            537.573126302214,
+            556.6943028651459
+          ],
+          "cost_per_completed": 4.971131567278499,
+          "cost_per_completed_shift_bootstrap95": [
+            4.870648901594615,
+            5.074072967461454
+          ],
+          "robot_utilization": 0.9727447100367477,
+          "robot_utilization_shift_bootstrap95": [
+            0.964953313100198,
+            0.9800944463692154
+          ],
+          "workload_ratio_including_overtime": 0.982910261763098,
+          "workload_ratio_including_overtime_shift_bootstrap95": [
+            0.9717684568085095,
+            0.9943201252030293
+          ]
+        },
+        "adaptive": {
+          "shifts": 54,
+          "scheduled_tasks": 6048,
+          "completed_tasks": 5982,
+          "on_time_tasks": 5617,
+          "completion_rate": 0.9890873015873015,
+          "completion_rate_wilson95": [
+            0.9861409965246241,
+            0.9914127018324367
+          ],
+          "sla_rate": 0.9287367724867726,
+          "sla_rate_wilson95": [
+            0.9219772999949661,
+            0.9349519562051211
+          ],
+          "scheduled_tasks_shift_bootstrap95": [
+            112.0,
+            112.0
+          ],
+          "completed_tasks_shift_bootstrap95": [
+            110.38888888888889,
+            111.0925925925926
+          ],
+          "completed_by_shift_end": 107.68518518518519,
+          "completed_by_shift_end_shift_bootstrap95": [
+            106.5,
+            108.68518518518519
+          ],
+          "completion_rate_shift_bootstrap95": [
+            0.9856150793650793,
+            0.9918981481481481
+          ],
+          "sla_rate_shift_bootstrap95": [
+            0.9085648148148148,
+            0.9462632275132274
+          ],
+          "throughput_per_shift": 107.68518518518519,
+          "throughput_per_shift_shift_bootstrap95": [
+            106.5925925925926,
+            108.68518518518519
+          ],
+          "interventions": 12.518518518518519,
+          "interventions_shift_bootstrap95": [
+            11.555555555555555,
+            13.5
+          ],
+          "interventions_per_task": 0.11177248677248677,
+          "interventions_per_task_shift_bootstrap95": [
+            0.10333994708994709,
+            0.12037037037037036
+          ],
+          "interventions_per_operating_hour": 0.5216049382716049,
+          "interventions_per_operating_hour_shift_bootstrap95": [
+            0.48070987654320985,
+            0.5617283950617283
+          ],
+          "incidents": 31.444444444444443,
+          "incidents_shift_bootstrap95": [
+            29.925925925925927,
+            33.03703703703704
+          ],
+          "auto_recovery_rate": 0.9109836297508417,
+          "auto_recovery_rate_shift_bootstrap95": [
+            0.8960152743819405,
+            0.925627941508022
+          ],
+          "collisions": 0.018518518518518517,
+          "collisions_shift_bootstrap95": [
+            0.0,
+            0.05555555555555555
+          ],
+          "near_misses": 1.5185185185185186,
+          "near_misses_shift_bootstrap95": [
+            1.1851851851851851,
+            1.8703703703703705
+          ],
+          "traffic_conflicts": 4.351851851851852,
+          "traffic_conflicts_shift_bootstrap95": [
+            3.7777777777777777,
+            4.981481481481482
+          ],
+          "traffic_delay_min": 1.7490441103380807,
+          "traffic_delay_min_shift_bootstrap95": [
+            1.4804079463015754,
+            2.0389458507529232
+          ],
+          "charging_min": 234.2383086984973,
+          "charging_min_shift_bootstrap95": [
+            224.82346870934308,
+            244.67484444179988
+          ],
+          "failure_downtime_min": 15.672727254820229,
+          "failure_downtime_min_shift_bootstrap95": [
+            8.50478304806852,
+            24.0883655685815
+          ],
+          "intervention_downtime_min": 102.60903101682696,
+          "intervention_downtime_min_shift_bootstrap95": [
+            94.39097474860289,
+            110.98527117306973
+          ],
+          "downtime_min": 352.52006697014446,
+          "downtime_min_shift_bootstrap95": [
+            337.2727510927815,
+            367.14070732887046
+          ],
+          "operator_min": 119.85331499931223,
+          "operator_min_shift_bootstrap95": [
+            109.34008568111238,
+            129.93371535443387
+          ],
+          "operator_min_per_completed": 1.081925611829298,
+          "operator_min_per_completed_shift_bootstrap95": [
+            0.9933242037943848,
+            1.1793626902437784
+          ],
+          "total_cost": 532.2089185633579,
+          "total_cost_shift_bootstrap95": [
+            524.2246985511554,
+            539.8788214569228
+          ],
+          "cost_per_completed": 4.806651901996197,
+          "cost_per_completed_shift_bootstrap95": [
+            4.728430011897397,
+            4.887948278541952
+          ],
+          "robot_utilization": 0.9714267675855884,
+          "robot_utilization_shift_bootstrap95": [
+            0.9642898614867721,
+            0.9780925718405313
+          ],
+          "workload_ratio_including_overtime": 0.9772880492039514,
+          "workload_ratio_including_overtime_shift_bootstrap95": [
+            0.9681181836192287,
+            0.9862096846403965
+          ]
+        }
+      },
+      "1.0": {
+        "baseline": {
+          "shifts": 54,
+          "scheduled_tasks": 6048,
+          "completed_tasks": 5944,
+          "on_time_tasks": 5090,
+          "completion_rate": 0.9828042328042328,
+          "completion_rate_wilson95": [
+            0.9792081807898748,
+            0.9857873564659118
+          ],
+          "sla_rate": 0.8416005291005291,
+          "sla_rate_wilson95": [
+            0.832182276215916,
+            0.8505851141849249
+          ],
+          "scheduled_tasks_shift_bootstrap95": [
+            112.0,
+            112.0
+          ],
+          "completed_tasks_shift_bootstrap95": [
+            109.55555555555556,
+            110.53703703703704
+          ],
+          "completed_by_shift_end": 103.37037037037037,
+          "completed_by_shift_end_shift_bootstrap95": [
+            101.68518518518519,
+            104.96296296296296
+          ],
+          "completion_rate_shift_bootstrap95": [
+            0.9781746031746031,
+            0.9869378306878306
+          ],
+          "sla_rate_shift_bootstrap95": [
+            0.816468253968254,
+            0.8644179894179894
+          ],
+          "throughput_per_shift": 103.37037037037037,
+          "throughput_per_shift_shift_bootstrap95": [
+            101.79629629629629,
+            104.96296296296296
+          ],
+          "interventions": 11.648148148148149,
+          "interventions_shift_bootstrap95": [
+            10.74074074074074,
+            12.555555555555555
+          ],
+          "interventions_per_task": 0.10400132275132275,
+          "interventions_per_task_shift_bootstrap95": [
+            0.09507275132275132,
+            0.11309523809523808
+          ],
+          "interventions_per_operating_hour": 0.4853395061728395,
+          "interventions_per_operating_hour_shift_bootstrap95": [
+            0.44598765432098764,
+            0.5231481481481481
+          ],
+          "incidents": 38.51851851851852,
+          "incidents_shift_bootstrap95": [
+            36.72222222222222,
+            40.333333333333336
+          ],
+          "auto_recovery_rate": 0.7931273534927227,
+          "auto_recovery_rate_shift_bootstrap95": [
+            0.7751912288451719,
+            0.8120538153981086
+          ],
+          "collisions": 0.09259259259259259,
+          "collisions_shift_bootstrap95": [
+            0.018518518518518517,
+            0.18518518518518517
+          ],
+          "near_misses": 3.759259259259259,
+          "near_misses_shift_bootstrap95": [
+            3.259259259259259,
+            4.2407407407407405
+          ],
+          "traffic_conflicts": 8.962962962962964,
+          "traffic_conflicts_shift_bootstrap95": [
+            8.018518518518519,
+            9.944444444444445
+          ],
+          "traffic_delay_min": 8.125400332244412,
+          "traffic_delay_min_shift_bootstrap95": [
+            7.1667310019620905,
+            9.090924117295158
+          ],
+          "charging_min": 184.69086639158382,
+          "charging_min_shift_bootstrap95": [
+            177.45927739115317,
+            192.82310110868653
+          ],
+          "failure_downtime_min": 15.672727254820229,
+          "failure_downtime_min_shift_bootstrap95": [
+            8.50478304806852,
+            24.0883655685815
+          ],
+          "intervention_downtime_min": 121.72717954176352,
+          "intervention_downtime_min_shift_bootstrap95": [
+            112.5761051642715,
+            131.46445809353614
+          ],
+          "downtime_min": 322.0907731881676,
+          "downtime_min_shift_bootstrap95": [
+            306.52499943512447,
+            337.04238417294226
+          ],
+          "operator_min": 140.06773364218947,
+          "operator_min_shift_bootstrap95": [
+            127.5950926961964,
+            151.77155380158905
+          ],
+          "operator_min_per_completed": 1.2724861400871854,
+          "operator_min_per_completed_shift_bootstrap95": [
+            1.1685591182407098,
+            1.3915122029347868
+          ],
+          "total_cost": 548.084953843038,
+          "total_cost_shift_bootstrap95": [
+            538.7693356081327,
+            557.2860445297473
+          ],
+          "cost_per_completed": 4.98367793758971,
+          "cost_per_completed_shift_bootstrap95": [
+            4.883929784057273,
+            5.085796377128518
+          ],
+          "robot_utilization": 0.9793919582738975,
+          "robot_utilization_shift_bootstrap95": [
+            0.9722902616596643,
+            0.9857467083503784
+          ],
+          "workload_ratio_including_overtime": 0.991526402620199,
+          "workload_ratio_including_overtime_shift_bootstrap95": [
+            0.9807861970199452,
+            1.0024121234370442
+          ]
+        },
+        "adaptive": {
+          "shifts": 54,
+          "scheduled_tasks": 6048,
+          "completed_tasks": 5979,
+          "on_time_tasks": 5573,
+          "completion_rate": 0.9885912698412698,
+          "completion_rate_wilson95": [
+            0.9855875554639303,
+            0.9909747091219773
+          ],
+          "sla_rate": 0.9214616402116401,
+          "sla_rate_wilson95": [
+            0.9144111122030192,
+            0.9279771153534877
+          ],
+          "scheduled_tasks_shift_bootstrap95": [
+            112.0,
+            112.0
+          ],
+          "completed_tasks_shift_bootstrap95": [
+            110.33333333333333,
+            111.05555555555556
+          ],
+          "completed_by_shift_end": 107.46296296296296,
+          "completed_by_shift_end_shift_bootstrap95": [
+            106.31481481481481,
+            108.48148148148148
+          ],
+          "completion_rate_shift_bootstrap95": [
+            0.9851190476190476,
+            0.9915674603174602
+          ],
+          "sla_rate_shift_bootstrap95": [
+            0.9007936507936508,
+            0.9403108465608466
+          ],
+          "throughput_per_shift": 107.46296296296296,
+          "throughput_per_shift_shift_bootstrap95": [
+            106.33333333333333,
+            108.46296296296296
+          ],
+          "interventions": 12.833333333333334,
+          "interventions_shift_bootstrap95": [
+            11.925925925925926,
+            13.777777777777779
+          ],
+          "interventions_per_task": 0.11458333333333333,
+          "interventions_per_task_shift_bootstrap95": [
+            0.10631613756613757,
+            0.12268518518518519
+          ],
+          "interventions_per_operating_hour": 0.5347222222222222,
+          "interventions_per_operating_hour_shift_bootstrap95": [
+            0.49459876543209874,
+            0.5725308641975309
+          ],
+          "incidents": 34.666666666666664,
+          "incidents_shift_bootstrap95": [
+            33.074074074074076,
+            36.2962962962963
+          ],
+          "auto_recovery_rate": 0.9175475587213242,
+          "auto_recovery_rate_shift_bootstrap95": [
+            0.9041517350189259,
+            0.9308310031432421
+          ],
+          "collisions": 0.018518518518518517,
+          "collisions_shift_bootstrap95": [
+            0.0,
+            0.05555555555555555
+          ],
+          "near_misses": 1.8148148148148149,
+          "near_misses_shift_bootstrap95": [
+            1.4814814814814814,
+            2.185185185185185
+          ],
+          "traffic_conflicts": 4.703703703703703,
+          "traffic_conflicts_shift_bootstrap95": [
+            3.9814814814814814,
+            5.444444444444445
+          ],
+          "traffic_delay_min": 1.902048646110542,
+          "traffic_delay_min_shift_bootstrap95": [
+            1.5712214980143853,
+            2.248632114036621
+          ],
+          "charging_min": 240.32226507295658,
+          "charging_min_shift_bootstrap95": [
+            231.49984700568487,
+            249.37577247481016
+          ],
+          "failure_downtime_min": 15.672727254820229,
+          "failure_downtime_min_shift_bootstrap95": [
+            8.50478304806852,
+            24.0883655685815
+          ],
+          "intervention_downtime_min": 104.61970806222664,
+          "intervention_downtime_min_shift_bootstrap95": [
+            96.71210676774106,
+            112.63307475059445
+          ],
+          "downtime_min": 360.61470039000346,
+          "downtime_min_shift_bootstrap95": [
+            345.51551250194876,
+            375.06316034717753
+          ],
+          "operator_min": 123.196748272474,
+          "operator_min_shift_bootstrap95": [
+            112.9592156085687,
+            132.75065513730394
+          ],
+          "operator_min_per_completed": 1.1126650621698604,
+          "operator_min_per_completed_shift_bootstrap95": [
+            1.0278557925645104,
+            1.2077077484996892
+          ],
+          "total_cost": 534.9067426917853,
+          "total_cost_shift_bootstrap95": [
+            527.457117140065,
+            542.1435304233211
+          ],
+          "cost_per_completed": 4.833365222853779,
+          "cost_per_completed_shift_bootstrap95": [
+            4.755641475011972,
+            4.913103011340015
+          ],
+          "robot_utilization": 0.9784214020646039,
+          "robot_utilization_shift_bootstrap95": [
+            0.9727681102460722,
+            0.9843636229324739
+          ],
+          "workload_ratio_including_overtime": 0.9877274261305916,
+          "workload_ratio_including_overtime_shift_bootstrap95": [
+            0.9788522137974387,
+            0.996699754847951
+          ]
+        }
+      },
+      "1.5": {
+        "baseline": {
+          "shifts": 54,
+          "scheduled_tasks": 6048,
+          "completed_tasks": 5936,
+          "on_time_tasks": 4992,
+          "completion_rate": 0.9814814814814815,
+          "completion_rate_wilson95": [
+            0.9777655027890003,
+            0.9845862110770446
+          ],
+          "sla_rate": 0.8253968253968254,
+          "sla_rate_wilson95": [
+            0.8156235575973606,
+            0.834756996279142
+          ],
+          "scheduled_tasks_shift_bootstrap95": [
+            112.0,
+            112.0
+          ],
+          "completed_tasks_shift_bootstrap95": [
+            109.35185185185185,
+            110.42592592592592
+          ],
+          "completed_by_shift_end": 102.62962962962963,
+          "completed_by_shift_end_shift_bootstrap95": [
+            100.88888888888889,
+            104.27777777777777
+          ],
+          "completion_rate_shift_bootstrap95": [
+            0.9763558201058201,
+            0.9859457671957672
+          ],
+          "sla_rate_shift_bootstrap95": [
+            0.7996031746031746,
+            0.8490410052910052
+          ],
+          "throughput_per_shift": 102.62962962962963,
+          "throughput_per_shift_shift_bootstrap95": [
+            100.94444444444444,
+            104.35185185185185
+          ],
+          "interventions": 11.87037037037037,
+          "interventions_shift_bootstrap95": [
+            10.981481481481481,
+            12.75925925925926
+          ],
+          "interventions_per_task": 0.10598544973544974,
+          "interventions_per_task_shift_bootstrap95": [
+            0.09755291005291006,
+            0.11474867724867724
+          ],
+          "interventions_per_operating_hour": 0.49459876543209874,
+          "interventions_per_operating_hour_shift_bootstrap95": [
+            0.45679012345679015,
+            0.5316358024691358
+          ],
+          "incidents": 43.94444444444444,
+          "incidents_shift_bootstrap95": [
+            42.074074074074076,
+            45.925925925925924
+          ],
+          "auto_recovery_rate": 0.8130415083495741,
+          "auto_recovery_rate_shift_bootstrap95": [
+            0.7966182722803631,
+            0.8296872369957549
+          ],
+          "collisions": 0.12962962962962962,
+          "collisions_shift_bootstrap95": [
+            0.037037037037037035,
+            0.24074074074074073
+          ],
+          "near_misses": 4.407407407407407,
+          "near_misses_shift_bootstrap95": [
+            3.9444444444444446,
+            4.888888888888889
+          ],
+          "traffic_conflicts": 8.907407407407407,
+          "traffic_conflicts_shift_bootstrap95": [
+            7.944444444444445,
+            9.962962962962964
+          ],
+          "traffic_delay_min": 8.409760514558046,
+          "traffic_delay_min_shift_bootstrap95": [
+            7.371765604082719,
+            9.493626285286997
+          ],
+          "charging_min": 181.29679608769092,
+          "charging_min_shift_bootstrap95": [
+            174.28488236911076,
+            188.9245331711269
+          ],
+          "failure_downtime_min": 15.672727254820229,
+          "failure_downtime_min_shift_bootstrap95": [
+            8.50478304806852,
+            24.0883655685815
+          ],
+          "intervention_downtime_min": 124.25924014881957,
+          "intervention_downtime_min_shift_bootstrap95": [
+            114.83472777380891,
+            133.97093112623702
+          ],
+          "downtime_min": 321.22876349133077,
+          "downtime_min_shift_bootstrap95": [
+            306.4727824416458,
+            335.22623236140583
+          ],
+          "operator_min": 143.26747349859582,
+          "operator_min_shift_bootstrap95": [
+            130.48469553176642,
+            155.33752937609685
+          ],
+          "operator_min_per_completed": 1.3033092265707842,
+          "operator_min_per_completed_shift_bootstrap95": [
+            1.1936387997662132,
+            1.4248554704110232
+          ],
+          "total_cost": 550.6300909963088,
+          "total_cost_shift_bootstrap95": [
+            541.0687194067806,
+            559.9369516854798
+          ],
+          "cost_per_completed": 5.014477358407041,
+          "cost_per_completed_shift_bootstrap95": [
+            4.9103465614782715,
+            5.122848677611807
+          ],
+          "robot_utilization": 0.9834284946222113,
+          "robot_utilization_shift_bootstrap95": [
+            0.9774601791016609,
+            0.9886562756461243
+          ],
+          "workload_ratio_including_overtime": 0.9993541408911665,
+          "workload_ratio_including_overtime_shift_bootstrap95": [
+            0.9889583121435116,
+            1.010338967571534
+          ]
+        },
+        "adaptive": {
+          "shifts": 54,
+          "scheduled_tasks": 6048,
+          "completed_tasks": 5982,
+          "on_time_tasks": 5525,
+          "completion_rate": 0.9890873015873015,
+          "completion_rate_wilson95": [
+            0.9861409965246241,
+            0.9914127018324367
+          ],
+          "sla_rate": 0.9135251322751323,
+          "sla_rate_wilson95": [
+            0.9061765368274105,
+            0.9203487503906452
+          ],
+          "scheduled_tasks_shift_bootstrap95": [
+            112.0,
+            112.0
+          ],
+          "completed_tasks_shift_bootstrap95": [
+            110.4074074074074,
+            111.0925925925926
+          ],
+          "completed_by_shift_end": 107.14814814814815,
+          "completed_by_shift_end_shift_bootstrap95": [
+            105.92592592592592,
+            108.20370370370371
+          ],
+          "completion_rate_shift_bootstrap95": [
+            0.9857804232804233,
+            0.9918981481481481
+          ],
+          "sla_rate_shift_bootstrap95": [
+            0.8888888888888888,
+            0.9343584656084657
+          ],
+          "throughput_per_shift": 107.14814814814815,
+          "throughput_per_shift_shift_bootstrap95": [
+            105.94444444444444,
+            108.22222222222223
+          ],
+          "interventions": 13.074074074074074,
+          "interventions_shift_bootstrap95": [
+            12.12962962962963,
+            14.018518518518519
+          ],
+          "interventions_per_task": 0.11673280423280423,
+          "interventions_per_task_shift_bootstrap95": [
+            0.10863095238095238,
+            0.12483465608465609
+          ],
+          "interventions_per_operating_hour": 0.5447530864197531,
+          "interventions_per_operating_hour_shift_bootstrap95": [
+            0.5054012345679012,
+            0.5817901234567902
+          ],
+          "incidents": 38.574074074074076,
+          "incidents_shift_bootstrap95": [
+            36.907407407407405,
+            40.388888888888886
+          ],
+          "auto_recovery_rate": 0.925747851114317,
+          "auto_recovery_rate_shift_bootstrap95": [
+            0.9141470340340135,
+            0.9372216043720548
+          ],
+          "collisions": 0.0,
+          "collisions_shift_bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "near_misses": 2.1666666666666665,
+          "near_misses_shift_bootstrap95": [
+            1.8148148148148149,
+            2.537037037037037
+          ],
+          "traffic_conflicts": 4.277777777777778,
+          "traffic_conflicts_shift_bootstrap95": [
+            3.7222222222222223,
+            4.87037037037037
+          ],
+          "traffic_delay_min": 1.8363970151267115,
+          "traffic_delay_min_shift_bootstrap95": [
+            1.558726261980086,
+            2.1295215038749546
+          ],
+          "charging_min": 229.75514490822712,
+          "charging_min_shift_bootstrap95": [
+            219.71089884899575,
+            239.89622762601408
+          ],
+          "failure_downtime_min": 15.672727254820229,
+          "failure_downtime_min_shift_bootstrap95": [
+            8.50478304806852,
+            24.0883655685815
+          ],
+          "intervention_downtime_min": 105.25752377478683,
+          "intervention_downtime_min_shift_bootstrap95": [
+            97.40238674230126,
+            112.90259349738415
+          ],
+          "downtime_min": 350.6853959378342,
+          "downtime_min_shift_bootstrap95": [
+            337.77992928874977,
+            362.8213944597576
+          ],
+          "operator_min": 125.25640102969302,
+          "operator_min_shift_bootstrap95": [
+            115.36406453286264,
+            134.9213004921382
+          ],
+          "operator_min_per_completed": 1.1306997083924144,
+          "operator_min_per_completed_shift_bootstrap95": [
+            1.0439398050690147,
+            1.2246136232241027
+          ],
+          "total_cost": 536.5115867770975,
+          "total_cost_shift_bootstrap95": [
+            528.9245173435088,
+            543.7117264150161
+          ],
+          "cost_per_completed": 4.845288530985452,
+          "cost_per_completed_shift_bootstrap95": [
+            4.767729406161404,
+            4.924670213782981
+          ],
+          "robot_utilization": 0.9794595921096184,
+          "robot_utilization_shift_bootstrap95": [
+            0.9726429615927148,
+            0.986209481923382
+          ],
+          "workload_ratio_including_overtime": 0.9867795609544627,
+          "workload_ratio_including_overtime_shift_bootstrap95": [
+            0.9779717107274668,
+            0.9958219512498403
+          ]
+        }
+      }
+    },
+    "localization_quality": {
+      "0.6": {
+        "baseline": {
+          "shifts": 54,
+          "scheduled_tasks": 6048,
+          "completed_tasks": 5948,
+          "on_time_tasks": 5134,
+          "completion_rate": 0.9834656084656084,
+          "completion_rate_wilson95": [
+            0.9799313428606451,
+            0.9863861060900125
+          ],
+          "sla_rate": 0.8488756613756614,
+          "sla_rate_wilson95": [
+            0.8396276072555707,
+            0.8576808117888505
+          ],
+          "scheduled_tasks_shift_bootstrap95": [
+            112.0,
+            112.0
+          ],
+          "completed_tasks_shift_bootstrap95": [
+            109.66666666666667,
+            110.5925925925926
+          ],
+          "completed_by_shift_end": 104.22222222222223,
+          "completed_by_shift_end_shift_bootstrap95": [
+            102.51851851851852,
+            105.77777777777777
+          ],
+          "completion_rate_shift_bootstrap95": [
+            0.9791666666666666,
+            0.9874338624338624
+          ],
+          "sla_rate_shift_bootstrap95": [
+            0.8239087301587302,
+            0.871031746031746
+          ],
+          "throughput_per_shift": 104.22222222222223,
+          "throughput_per_shift_shift_bootstrap95": [
+            102.61111111111111,
+            105.81481481481481
+          ],
+          "interventions": 11.074074074074074,
+          "interventions_shift_bootstrap95": [
+            10.185185185185185,
+            11.944444444444445
+          ],
+          "interventions_per_task": 0.09887566137566138,
+          "interventions_per_task_shift_bootstrap95": [
+            0.09060846560846561,
+            0.10747354497354498
+          ],
+          "interventions_per_operating_hour": 0.46141975308641975,
+          "interventions_per_operating_hour_shift_bootstrap95": [
+            0.4243827160493827,
+            0.49691358024691357
+          ],
+          "incidents": 35.05555555555556,
+          "incidents_shift_bootstrap95": [
+            33.31481481481482,
+            36.833333333333336
+          ],
+          "auto_recovery_rate": 0.7888633767712458,
+          "auto_recovery_rate_shift_bootstrap95": [
+            0.7697402862689318,
+            0.8093643324191839
+          ],
+          "collisions": 0.05555555555555555,
+          "collisions_shift_bootstrap95": [
+            0.0,
+            0.12962962962962962
+          ],
+          "near_misses": 3.2222222222222223,
+          "near_misses_shift_bootstrap95": [
+            2.7962962962962963,
+            3.6666666666666665
+          ],
+          "traffic_conflicts": 8.796296296296296,
+          "traffic_conflicts_shift_bootstrap95": [
+            7.796296296296297,
+            9.74074074074074
+          ],
+          "traffic_delay_min": 8.18785955875063,
+          "traffic_delay_min_shift_bootstrap95": [
+            7.182752193861848,
+            9.199545554788491
+          ],
+          "charging_min": 186.19134230249816,
+          "charging_min_shift_bootstrap95": [
+            179.08296909397328,
+            193.41137024471738
+          ],
+          "failure_downtime_min": 15.672727254820229,
+          "failure_downtime_min_shift_bootstrap95": [
+            8.50478304806852,
+            24.0883655685815
+          ],
+          "intervention_downtime_min": 117.18781461595906,
+          "intervention_downtime_min_shift_bootstrap95": [
+            107.70571374179671,
+            127.02208050000223
+          ],
+          "downtime_min": 319.0518841732774,
+          "downtime_min_shift_bootstrap95": [
+            304.7099345147665,
+            332.8225101523321
+          ],
+          "operator_min": 132.5575653781016,
+          "operator_min_shift_bootstrap95": [
+            120.77583494504071,
+            144.1620837354205
+          ],
+          "operator_min_per_completed": 1.2034479708166588,
+          "operator_min_per_completed_shift_bootstrap95": [
+            1.1003785085591549,
+            1.3132167964541122
+          ],
+          "total_cost": 542.0821495001732,
+          "total_cost_shift_bootstrap95": [
+            533.1581211816034,
+            551.1884102375025
+          ],
+          "cost_per_completed": 4.924997100072823,
+          "cost_per_completed_shift_bootstrap95": [
+            4.826803830798996,
+            5.022415208514929
+          ],
+          "robot_utilization": 0.9738747828519793,
+          "robot_utilization_shift_bootstrap95": [
+            0.9657695571582003,
+            0.9813048859658048
+          ],
+          "workload_ratio_including_overtime": 0.9807529331336495,
+          "workload_ratio_including_overtime_shift_bootstrap95": [
+            0.9706167198574742,
+            0.9907311673196026
+          ]
+        },
+        "adaptive": {
+          "shifts": 54,
+          "scheduled_tasks": 6048,
+          "completed_tasks": 5987,
+          "on_time_tasks": 5657,
+          "completion_rate": 0.9899140211640213,
+          "completion_rate_wilson95": [
+            0.9870664523147991,
+            0.9921396356608502
+          ],
+          "sla_rate": 0.9353505291005291,
+          "sla_rate_wilson95": [
+            0.9288725602054558,
+            0.9412758129433408
+          ],
+          "scheduled_tasks_shift_bootstrap95": [
+            112.0,
+            112.0
+          ],
+          "completed_tasks_shift_bootstrap95": [
+            110.53703703703704,
+            111.16666666666667
+          ],
+          "completed_by_shift_end": 107.85185185185185,
+          "completed_by_shift_end_shift_bootstrap95": [
+            106.68518518518519,
+            108.88888888888889
+          ],
+          "completion_rate_shift_bootstrap95": [
+            0.9869378306878306,
+            0.9925595238095238
+          ],
+          "sla_rate_shift_bootstrap95": [
+            0.9173280423280423,
+            0.951223544973545
+          ],
+          "throughput_per_shift": 107.85185185185185,
+          "throughput_per_shift_shift_bootstrap95": [
+            106.74074074074075,
+            108.87037037037037
+          ],
+          "interventions": 12.074074074074074,
+          "interventions_shift_bootstrap95": [
+            11.166666666666666,
+            13.0
+          ],
+          "interventions_per_task": 0.1078042328042328,
+          "interventions_per_task_shift_bootstrap95": [
+            0.09937169312169312,
+            0.11590608465608465
+          ],
+          "interventions_per_operating_hour": 0.5030864197530864,
+          "interventions_per_operating_hour_shift_bootstrap95": [
+            0.4637345679012346,
+            0.5424382716049383
+          ],
+          "incidents": 30.90740740740741,
+          "incidents_shift_bootstrap95": [
+            29.5,
+            32.351851851851855
+          ],
+          "auto_recovery_rate": 0.9103304098643554,
+          "auto_recovery_rate_shift_bootstrap95": [
+            0.8943333982296958,
+            0.9270252019197515
+          ],
+          "collisions": 0.018518518518518517,
+          "collisions_shift_bootstrap95": [
+            0.0,
+            0.05555555555555555
+          ],
+          "near_misses": 1.5555555555555556,
+          "near_misses_shift_bootstrap95": [
+            1.2592592592592593,
+            1.8703703703703705
+          ],
+          "traffic_conflicts": 4.018518518518518,
+          "traffic_conflicts_shift_bootstrap95": [
+            3.4074074074074074,
+            4.62962962962963
+          ],
+          "traffic_delay_min": 1.7023261474597136,
+          "traffic_delay_min_shift_bootstrap95": [
+            1.405322158128391,
+            2.0068517730792443
+          ],
+          "charging_min": 232.3883209386278,
+          "charging_min_shift_bootstrap95": [
+            223.58799947699356,
+            241.50844431131543
+          ],
+          "failure_downtime_min": 15.672727254820229,
+          "failure_downtime_min_shift_bootstrap95": [
+            8.50478304806852,
+            24.0883655685815
+          ],
+          "intervention_downtime_min": 98.48176982143123,
+          "intervention_downtime_min_shift_bootstrap95": [
+            90.59948855566107,
+            106.65375960569052
+          ],
+          "downtime_min": 346.54281801487923,
+          "downtime_min_shift_bootstrap95": [
+            333.78408849257863,
+            359.670182534194
+          ],
+          "operator_min": 115.99933025200755,
+          "operator_min_shift_bootstrap95": [
+            105.7262564381268,
+            125.53862677487633
+          ],
+          "operator_min_per_completed": 1.0462608708215146,
+          "operator_min_per_completed_shift_bootstrap95": [
+            0.9581589769561881,
+            1.138080672886876
+          ],
+          "total_cost": 529.1260478605396,
+          "total_cost_shift_bootstrap95": [
+            521.4614633716384,
+            536.6505902174961
+          ],
+          "cost_per_completed": 4.774397410520714,
+          "cost_per_completed_shift_bootstrap95": [
+            4.69592840819615,
+            4.852322176460144
+          ],
+          "robot_utilization": 0.966370707064142,
+          "robot_utilization_shift_bootstrap95": [
+            0.9592493478739486,
+            0.9736154062415111
+          ],
+          "workload_ratio_including_overtime": 0.9706133305119434,
+          "workload_ratio_including_overtime_shift_bootstrap95": [
+            0.9616089799175492,
+            0.9797319719990225
+          ]
+        }
+      },
+      "1.0": {
+        "baseline": {
+          "shifts": 54,
+          "scheduled_tasks": 6048,
+          "completed_tasks": 5944,
+          "on_time_tasks": 5090,
+          "completion_rate": 0.9828042328042328,
+          "completion_rate_wilson95": [
+            0.9792081807898748,
+            0.9857873564659118
+          ],
+          "sla_rate": 0.8416005291005291,
+          "sla_rate_wilson95": [
+            0.832182276215916,
+            0.8505851141849249
+          ],
+          "scheduled_tasks_shift_bootstrap95": [
+            112.0,
+            112.0
+          ],
+          "completed_tasks_shift_bootstrap95": [
+            109.55555555555556,
+            110.53703703703704
+          ],
+          "completed_by_shift_end": 103.37037037037037,
+          "completed_by_shift_end_shift_bootstrap95": [
+            101.68518518518519,
+            104.96296296296296
+          ],
+          "completion_rate_shift_bootstrap95": [
+            0.9781746031746031,
+            0.9869378306878306
+          ],
+          "sla_rate_shift_bootstrap95": [
+            0.816468253968254,
+            0.8644179894179894
+          ],
+          "throughput_per_shift": 103.37037037037037,
+          "throughput_per_shift_shift_bootstrap95": [
+            101.79629629629629,
+            104.96296296296296
+          ],
+          "interventions": 11.648148148148149,
+          "interventions_shift_bootstrap95": [
+            10.74074074074074,
+            12.555555555555555
+          ],
+          "interventions_per_task": 0.10400132275132275,
+          "interventions_per_task_shift_bootstrap95": [
+            0.09507275132275132,
+            0.11309523809523808
+          ],
+          "interventions_per_operating_hour": 0.4853395061728395,
+          "interventions_per_operating_hour_shift_bootstrap95": [
+            0.44598765432098764,
+            0.5231481481481481
+          ],
+          "incidents": 38.51851851851852,
+          "incidents_shift_bootstrap95": [
+            36.72222222222222,
+            40.333333333333336
+          ],
+          "auto_recovery_rate": 0.7931273534927227,
+          "auto_recovery_rate_shift_bootstrap95": [
+            0.7751912288451719,
+            0.8120538153981086
+          ],
+          "collisions": 0.09259259259259259,
+          "collisions_shift_bootstrap95": [
+            0.018518518518518517,
+            0.18518518518518517
+          ],
+          "near_misses": 3.759259259259259,
+          "near_misses_shift_bootstrap95": [
+            3.259259259259259,
+            4.2407407407407405
+          ],
+          "traffic_conflicts": 8.962962962962964,
+          "traffic_conflicts_shift_bootstrap95": [
+            8.018518518518519,
+            9.944444444444445
+          ],
+          "traffic_delay_min": 8.125400332244412,
+          "traffic_delay_min_shift_bootstrap95": [
+            7.1667310019620905,
+            9.090924117295158
+          ],
+          "charging_min": 184.69086639158382,
+          "charging_min_shift_bootstrap95": [
+            177.45927739115317,
+            192.82310110868653
+          ],
+          "failure_downtime_min": 15.672727254820229,
+          "failure_downtime_min_shift_bootstrap95": [
+            8.50478304806852,
+            24.0883655685815
+          ],
+          "intervention_downtime_min": 121.72717954176352,
+          "intervention_downtime_min_shift_bootstrap95": [
+            112.5761051642715,
+            131.46445809353614
+          ],
+          "downtime_min": 322.0907731881676,
+          "downtime_min_shift_bootstrap95": [
+            306.52499943512447,
+            337.04238417294226
+          ],
+          "operator_min": 140.06773364218947,
+          "operator_min_shift_bootstrap95": [
+            127.5950926961964,
+            151.77155380158905
+          ],
+          "operator_min_per_completed": 1.2724861400871854,
+          "operator_min_per_completed_shift_bootstrap95": [
+            1.1685591182407098,
+            1.3915122029347868
+          ],
+          "total_cost": 548.084953843038,
+          "total_cost_shift_bootstrap95": [
+            538.7693356081327,
+            557.2860445297473
+          ],
+          "cost_per_completed": 4.98367793758971,
+          "cost_per_completed_shift_bootstrap95": [
+            4.883929784057273,
+            5.085796377128518
+          ],
+          "robot_utilization": 0.9793919582738975,
+          "robot_utilization_shift_bootstrap95": [
+            0.9722902616596643,
+            0.9857467083503784
+          ],
+          "workload_ratio_including_overtime": 0.991526402620199,
+          "workload_ratio_including_overtime_shift_bootstrap95": [
+            0.9807861970199452,
+            1.0024121234370442
+          ]
+        },
+        "adaptive": {
+          "shifts": 54,
+          "scheduled_tasks": 6048,
+          "completed_tasks": 5979,
+          "on_time_tasks": 5573,
+          "completion_rate": 0.9885912698412698,
+          "completion_rate_wilson95": [
+            0.9855875554639303,
+            0.9909747091219773
+          ],
+          "sla_rate": 0.9214616402116401,
+          "sla_rate_wilson95": [
+            0.9144111122030192,
+            0.9279771153534877
+          ],
+          "scheduled_tasks_shift_bootstrap95": [
+            112.0,
+            112.0
+          ],
+          "completed_tasks_shift_bootstrap95": [
+            110.33333333333333,
+            111.05555555555556
+          ],
+          "completed_by_shift_end": 107.46296296296296,
+          "completed_by_shift_end_shift_bootstrap95": [
+            106.31481481481481,
+            108.48148148148148
+          ],
+          "completion_rate_shift_bootstrap95": [
+            0.9851190476190476,
+            0.9915674603174602
+          ],
+          "sla_rate_shift_bootstrap95": [
+            0.9007936507936508,
+            0.9403108465608466
+          ],
+          "throughput_per_shift": 107.46296296296296,
+          "throughput_per_shift_shift_bootstrap95": [
+            106.33333333333333,
+            108.46296296296296
+          ],
+          "interventions": 12.833333333333334,
+          "interventions_shift_bootstrap95": [
+            11.925925925925926,
+            13.777777777777779
+          ],
+          "interventions_per_task": 0.11458333333333333,
+          "interventions_per_task_shift_bootstrap95": [
+            0.10631613756613757,
+            0.12268518518518519
+          ],
+          "interventions_per_operating_hour": 0.5347222222222222,
+          "interventions_per_operating_hour_shift_bootstrap95": [
+            0.49459876543209874,
+            0.5725308641975309
+          ],
+          "incidents": 34.666666666666664,
+          "incidents_shift_bootstrap95": [
+            33.074074074074076,
+            36.2962962962963
+          ],
+          "auto_recovery_rate": 0.9175475587213242,
+          "auto_recovery_rate_shift_bootstrap95": [
+            0.9041517350189259,
+            0.9308310031432421
+          ],
+          "collisions": 0.018518518518518517,
+          "collisions_shift_bootstrap95": [
+            0.0,
+            0.05555555555555555
+          ],
+          "near_misses": 1.8148148148148149,
+          "near_misses_shift_bootstrap95": [
+            1.4814814814814814,
+            2.185185185185185
+          ],
+          "traffic_conflicts": 4.703703703703703,
+          "traffic_conflicts_shift_bootstrap95": [
+            3.9814814814814814,
+            5.444444444444445
+          ],
+          "traffic_delay_min": 1.902048646110542,
+          "traffic_delay_min_shift_bootstrap95": [
+            1.5712214980143853,
+            2.248632114036621
+          ],
+          "charging_min": 240.32226507295658,
+          "charging_min_shift_bootstrap95": [
+            231.49984700568487,
+            249.37577247481016
+          ],
+          "failure_downtime_min": 15.672727254820229,
+          "failure_downtime_min_shift_bootstrap95": [
+            8.50478304806852,
+            24.0883655685815
+          ],
+          "intervention_downtime_min": 104.61970806222664,
+          "intervention_downtime_min_shift_bootstrap95": [
+            96.71210676774106,
+            112.63307475059445
+          ],
+          "downtime_min": 360.61470039000346,
+          "downtime_min_shift_bootstrap95": [
+            345.51551250194876,
+            375.06316034717753
+          ],
+          "operator_min": 123.196748272474,
+          "operator_min_shift_bootstrap95": [
+            112.9592156085687,
+            132.75065513730394
+          ],
+          "operator_min_per_completed": 1.1126650621698604,
+          "operator_min_per_completed_shift_bootstrap95": [
+            1.0278557925645104,
+            1.2077077484996892
+          ],
+          "total_cost": 534.9067426917853,
+          "total_cost_shift_bootstrap95": [
+            527.457117140065,
+            542.1435304233211
+          ],
+          "cost_per_completed": 4.833365222853779,
+          "cost_per_completed_shift_bootstrap95": [
+            4.755641475011972,
+            4.913103011340015
+          ],
+          "robot_utilization": 0.9784214020646039,
+          "robot_utilization_shift_bootstrap95": [
+            0.9727681102460722,
+            0.9843636229324739
+          ],
+          "workload_ratio_including_overtime": 0.9877274261305916,
+          "workload_ratio_including_overtime_shift_bootstrap95": [
+            0.9788522137974387,
+            0.996699754847951
+          ]
+        }
+      },
+      "1.6": {
+        "baseline": {
+          "shifts": 54,
+          "scheduled_tasks": 6048,
+          "completed_tasks": 5924,
+          "on_time_tasks": 4908,
+          "completion_rate": 0.9794973544973545,
+          "completion_rate_wilson95": [
+            0.9756096886670975,
+            0.9827762901143344
+          ],
+          "sla_rate": 0.8115079365079365,
+          "sla_rate_wilson95": [
+            0.8014545678754729,
+            0.8211658404087402
+          ],
+          "scheduled_tasks_shift_bootstrap95": [
+            112.0,
+            112.0
+          ],
+          "completed_tasks_shift_bootstrap95": [
+            109.03703703703704,
+            110.31481481481481
+          ],
+          "completed_by_shift_end": 101.77777777777777,
+          "completed_by_shift_end_shift_bootstrap95": [
+            100.11111111111111,
+            103.38888888888889
+          ],
+          "completion_rate_shift_bootstrap95": [
+            0.9735449735449735,
+            0.9849537037037037
+          ],
+          "sla_rate_shift_bootstrap95": [
+            0.7837301587301587,
+            0.8371362433862435
+          ],
+          "throughput_per_shift": 101.77777777777777,
+          "throughput_per_shift_shift_bootstrap95": [
+            100.18518518518519,
+            103.4074074074074
+          ],
+          "interventions": 12.351851851851851,
+          "interventions_shift_bootstrap95": [
+            11.38888888888889,
+            13.277777777777779
+          ],
+          "interventions_per_task": 0.11028439153439154,
+          "interventions_per_task_shift_bootstrap95": [
+            0.1013558201058201,
+            0.11921296296296297
+          ],
+          "interventions_per_operating_hour": 0.5146604938271605,
+          "interventions_per_operating_hour_shift_bootstrap95": [
+            0.47530864197530864,
+            0.5540123456790124
+          ],
+          "incidents": 43.611111111111114,
+          "incidents_shift_bootstrap95": [
+            41.74074074074074,
+            45.629629629629626
+          ],
+          "auto_recovery_rate": 0.8007188447090722,
+          "auto_recovery_rate_shift_bootstrap95": [
+            0.7846909776283489,
+            0.8175009198239759
+          ],
+          "collisions": 0.12962962962962962,
+          "collisions_shift_bootstrap95": [
+            0.037037037037037035,
+            0.24074074074074073
+          ],
+          "near_misses": 4.425925925925926,
+          "near_misses_shift_bootstrap95": [
+            3.9074074074074074,
+            4.981481481481482
+          ],
+          "traffic_conflicts": 9.277777777777779,
+          "traffic_conflicts_shift_bootstrap95": [
+            8.296296296296296,
+            10.351851851851851
+          ],
+          "traffic_delay_min": 8.639852058067305,
+          "traffic_delay_min_shift_bootstrap95": [
+            7.653297015159449,
+            9.668794224054468
+          ],
+          "charging_min": 182.432914208277,
+          "charging_min_shift_bootstrap95": [
+            175.07273428293345,
+            189.81276698269963
+          ],
+          "failure_downtime_min": 15.672727254820229,
+          "failure_downtime_min_shift_bootstrap95": [
+            8.50478304806852,
+            24.0883655685815
+          ],
+          "intervention_downtime_min": 128.48569941487025,
+          "intervention_downtime_min_shift_bootstrap95": [
+            119.033185481432,
+            138.52286857207676
+          ],
+          "downtime_min": 326.59134087796747,
+          "downtime_min_shift_bootstrap95": [
+            312.4069308070578,
+            340.71721399118695
+          ],
+          "operator_min": 149.7227763571708,
+          "operator_min_shift_bootstrap95": [
+            137.00326871736084,
+            162.01344385193116
+          ],
+          "operator_min_per_completed": 1.364792357070767,
+          "operator_min_per_completed_shift_bootstrap95": [
+            1.2503356828477548,
+            1.492113169008762
+          ],
+          "total_cost": 555.8028792379295,
+          "total_cost_shift_bootstrap95": [
+            546.0384542400458,
+            565.2859881849838
+          ],
+          "cost_per_completed": 5.072493291166994,
+          "cost_per_completed_shift_bootstrap95": [
+            4.965827941033084,
+            5.182704313187262
+          ],
+          "robot_utilization": 0.9870632731945791,
+          "robot_utilization_shift_bootstrap95": [
+            0.9809402138843752,
+            0.9922488577033239
+          ],
+          "workload_ratio_including_overtime": 1.0087570791533582,
+          "workload_ratio_including_overtime_shift_bootstrap95": [
+            0.9972028883370863,
+            1.019722533498832
+          ]
+        },
+        "adaptive": {
+          "shifts": 54,
+          "scheduled_tasks": 6048,
+          "completed_tasks": 5973,
+          "on_time_tasks": 5457,
+          "completion_rate": 0.9875992063492064,
+          "completion_rate_wilson95": [
+            0.9844844011248242,
+            0.9900949959187768
+          ],
+          "sla_rate": 0.902281746031746,
+          "sla_rate_wilson95": [
+            0.8945409754249228,
+            0.9095118129803269
+          ],
+          "scheduled_tasks_shift_bootstrap95": [
+            112.0,
+            112.0
+          ],
+          "completed_tasks_shift_bootstrap95": [
+            110.24074074074075,
+            110.96296296296296
+          ],
+          "completed_by_shift_end": 106.55555555555556,
+          "completed_by_shift_end_shift_bootstrap95": [
+            105.27777777777777,
+            107.66666666666667
+          ],
+          "completion_rate_shift_bootstrap95": [
+            0.984292328042328,
+            0.9907407407407407
+          ],
+          "sla_rate_shift_bootstrap95": [
+            0.875,
+            0.9260912698412698
+          ],
+          "throughput_per_shift": 106.55555555555556,
+          "throughput_per_shift_shift_bootstrap95": [
+            105.33333333333333,
+            107.74074074074075
+          ],
+          "interventions": 14.74074074074074,
+          "interventions_shift_bootstrap95": [
+            13.61111111111111,
+            15.87037037037037
+          ],
+          "interventions_per_task": 0.13161375661375663,
+          "interventions_per_task_shift_bootstrap95": [
+            0.12169312169312169,
+            0.1410383597883598
+          ],
+          "interventions_per_operating_hour": 0.6141975308641975,
+          "interventions_per_operating_hour_shift_bootstrap95": [
+            0.5686728395061729,
+            0.6589506172839507
+          ],
+          "incidents": 39.51851851851852,
+          "incidents_shift_bootstrap95": [
+            37.7962962962963,
+            41.407407407407405
+          ],
+          "auto_recovery_rate": 0.9198508108161809,
+          "auto_recovery_rate_shift_bootstrap95": [
+            0.9074609881066612,
+            0.9321924856990201
+          ],
+          "collisions": 0.018518518518518517,
+          "collisions_shift_bootstrap95": [
+            0.0,
+            0.05555555555555555
+          ],
+          "near_misses": 2.240740740740741,
+          "near_misses_shift_bootstrap95": [
+            1.9074074074074074,
+            2.611111111111111
+          ],
+          "traffic_conflicts": 4.611111111111111,
+          "traffic_conflicts_shift_bootstrap95": [
+            3.8333333333333335,
+            5.444444444444445
+          ],
+          "traffic_delay_min": 1.904831268795386,
+          "traffic_delay_min_shift_bootstrap95": [
+            1.5784192773532397,
+            2.266458229168886
+          ],
+          "charging_min": 239.6523752966499,
+          "charging_min_shift_bootstrap95": [
+            227.52152491236754,
+            253.12476989058692
+          ],
+          "failure_downtime_min": 15.672727254820229,
+          "failure_downtime_min_shift_bootstrap95": [
+            8.50478304806852,
+            24.0883655685815
+          ],
+          "intervention_downtime_min": 116.00420049195338,
+          "intervention_downtime_min_shift_bootstrap95": [
+            107.42702254640913,
+            124.5206699375771
+          ],
+          "downtime_min": 371.32930304342347,
+          "downtime_min_shift_bootstrap95": [
+            353.5581799296456,
+            388.45565481140045
+          ],
+          "operator_min": 140.5378900293882,
+          "operator_min_shift_bootstrap95": [
+            128.4921201037983,
+            152.14009101254047
+          ],
+          "operator_min_per_completed": 1.2705585236207873,
+          "operator_min_per_completed_shift_bootstrap95": [
+            1.1652410447515495,
+            1.3823391799653786
+          ],
+          "total_cost": 548.7710513725488,
+          "total_cost_shift_bootstrap95": [
+            539.3933727701692,
+            557.3497930532119
+          ],
+          "cost_per_completed": 4.963544338261596,
+          "cost_per_completed_shift_bootstrap95": [
+            4.875274903126127,
+            5.051961773134917
+          ],
+          "robot_utilization": 0.9841290459193041,
+          "robot_utilization_shift_bootstrap95": [
+            0.9776800682459628,
+            0.9894910567452665
+          ],
+          "workload_ratio_including_overtime": 1.0030542213258489,
+          "workload_ratio_including_overtime_shift_bootstrap95": [
+            0.9916051532202285,
+            1.014672876734875
+          ]
+        }
+      }
+    }
+  },
+  "failure_pareto": {
+    "baseline": [
+      {
+        "cause": "temporary_blockage",
+        "incidents": 693,
+        "interventions": 499,
+        "recovered": 425,
+        "operator_min": 5951.269636606005,
+        "delay_min": 7015.9477638693925,
+        "collisions": 0,
+        "near_misses": 0,
+        "operator_min_share": 0.36641321659759435
+      },
+      {
+        "cause": "stale_map_unreachable",
+        "incidents": 263,
+        "interventions": 232,
+        "recovered": 136,
+        "operator_min": 2723.27514824322,
+        "delay_min": 3424.8201219728867,
+        "collisions": 0,
+        "near_misses": 0,
+        "operator_min_share": 0.16766909713019773
+      },
+      {
+        "cause": "localization_drift",
+        "incidents": 875,
+        "interventions": 159,
+        "recovered": 716,
+        "operator_min": 2119.4260937710565,
+        "delay_min": 4729.169690516495,
+        "collisions": 6,
+        "near_misses": 111,
+        "operator_min_share": 0.1304907657994156
+      },
+      {
+        "cause": "connectivity_loss",
+        "incidents": 507,
+        "interventions": 181,
+        "recovered": 434,
+        "operator_min": 1966.4937002703925,
+        "delay_min": 3289.467987454509,
+        "collisions": 0,
+        "near_misses": 0,
+        "operator_min_share": 0.12107488420670981
+      },
+      {
+        "cause": "robot_failure",
+        "incidents": 132,
+        "interventions": 132,
+        "recovered": 0,
+        "operator_min": 1584.0,
+        "delay_min": 1205.2869748752205,
+        "collisions": 0,
+        "near_misses": 0,
+        "operator_min_share": 0.09752516194537428
+      },
+      {
+        "cause": "dynamic_obstacle",
+        "incidents": 1245,
+        "interventions": 74,
+        "recovered": 1171,
+        "operator_min": 988.1293748305735,
+        "delay_min": 3217.525763523844,
+        "collisions": 5,
+        "near_misses": 161,
+        "operator_min_share": 0.060838053853114346
+      },
+      {
+        "cause": "sensor_dropout",
+        "incidents": 411,
+        "interventions": 71,
+        "recovered": 340,
+        "operator_min": 909.3683091789552,
+        "delay_min": 1771.8708301370627,
+        "collisions": 3,
+        "near_misses": 57,
+        "operator_min_share": 0.05598882046759394
+      }
+    ],
+    "adaptive": [
+      {
+        "cause": "temporary_blockage",
+        "incidents": 626,
+        "interventions": 430,
+        "recovered": 597,
+        "operator_min": 3631.0723347658877,
+        "delay_min": 4329.415221948473,
+        "collisions": 0,
+        "near_misses": 0,
+        "operator_min_share": 0.2631587552448649
+      },
+      {
+        "cause": "stale_map_unreachable",
+        "incidents": 263,
+        "interventions": 246,
+        "recovered": 164,
+        "operator_min": 2704.648428688525,
+        "delay_min": 2990.799356332969,
+        "collisions": 0,
+        "near_misses": 0,
+        "operator_min_share": 0.19601700221004878
+      },
+      {
+        "cause": "localization_drift",
+        "incidents": 875,
+        "interventions": 281,
+        "recovered": 826,
+        "operator_min": 2565.0183914320264,
+        "delay_min": 4185.502962443181,
+        "collisions": 0,
+        "near_misses": 70,
+        "operator_min_share": 0.18589743878317933
+      },
+      {
+        "cause": "connectivity_loss",
+        "incidents": 507,
+        "interventions": 253,
+        "recovered": 486,
+        "operator_min": 2126.8870531750204,
+        "delay_min": 2759.1003441155567,
+        "collisions": 0,
+        "near_misses": 0,
+        "operator_min_share": 0.15414425763458225
+      },
+      {
+        "cause": "robot_failure",
+        "incidents": 121,
+        "interventions": 121,
+        "recovered": 0,
+        "operator_min": 1452.0,
+        "delay_min": 997.9929673768577,
+        "collisions": 0,
+        "near_misses": 0,
+        "operator_min_share": 0.10523241549253796
+      },
+      {
+        "cause": "sensor_dropout",
+        "incidents": 411,
+        "interventions": 78,
+        "recovered": 379,
+        "operator_min": 797.0194948799657,
+        "delay_min": 1593.5466966955469,
+        "collisions": 0,
+        "near_misses": 32,
+        "operator_min_share": 0.057763282810510526
+      },
+      {
+        "cause": "dynamic_obstacle",
+        "incidents": 915,
+        "interventions": 54,
+        "recovered": 897,
+        "operator_min": 521.3840505708029,
+        "delay_min": 2140.291216840276,
+        "collisions": 0,
+        "near_misses": 69,
+        "operator_min_share": 0.03778684782427628
+      }
+    ]
+  },
+  "sample_shift_metrics": {
+    "scheduled_tasks": 112.0,
+    "completed_tasks": 111.0,
+    "completed_by_shift_end": 110.0,
+    "completion_rate": 0.9910714285714286,
+    "sla_rate": 0.9642857142857143,
+    "throughput_per_shift": 110.0,
+    "interventions": 18.0,
+    "interventions_per_task": 0.16071428571428573,
+    "interventions_per_operating_hour": 0.75,
+    "incidents": 37.0,
+    "auto_recovery_rate": 0.8378378378378378,
+    "collisions": 0.0,
+    "near_misses": 1.0,
+    "traffic_conflicts": 0.0,
+    "traffic_delay_min": 0.0,
+    "charging_min": 191.92270190963654,
+    "failure_downtime_min": 82.5194235684809,
+    "intervention_downtime_min": 132.87929550938605,
+    "downtime_min": 407.3214209875035,
+    "operator_min": 179.95150295001946,
+    "operator_min_per_completed": 1.6211847112614366,
+    "total_cost": 580.0807514544884,
+    "cost_per_completed": 5.225952715806202,
+    "robot_utilization": 0.9497319704300171,
+    "workload_ratio_including_overtime": 0.9497319704300171
+  }
+}

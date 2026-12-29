@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Autonomous Site Inspection Simulator v2 Dashboard</title>
+<style>
+body{font-family:Inter,Arial,sans-serif;margin:0;background:#f1f5f9;color:#1e293b}
+main{max-width:1180px;margin:auto;padding:32px}
+h1,h2{color:#17365d} .card{background:white;border-radius:16px;padding:24px;margin:20px 0;box-shadow:0 8px 28px #0f172a14}
+table{width:100%;border-collapse:collapse}th,td{padding:11px;border-bottom:1px solid #e2e8f0;text-align:left}
+img{width:100%;border-radius:12px} .note{color:#64748b;line-height:1.55}
+</style></head><body><main>
+<h1>Autonomous Site Inspection Deployment Simulator v2</h1>
+<p class="note">Monte Carlo fleet operations across warehouse, construction, and industrial layouts.
+Headline experiment: 108 paired shifts, 112 scheduled inspection tasks per shift, fleet of three,
+12,096 scheduled tasks per policy. Spatial routes come from A* paths on occupancy grids; incident
+rates are explicit stochastic assumptions, not field measurements.</p>
+<section class="card"><h2>Policy comparison</h2>
+<table><tr><th>Metric</th><th>Baseline FIFO</th><th>Adaptive deployment</th></tr><tr><td>Completion rate</td><td>97.7%</td><td>98.7%</td></tr><tr><td>On-time SLA rate</td><td>81.6%</td><td>92.7%</td></tr><tr><td>Throughput per shift</td><td>101.6</td><td>107.0</td></tr><tr><td>Interventions per task</td><td>0.111</td><td>0.121</td></tr><tr><td>Operator minutes per completed</td><td>1.37</td><td>1.16</td></tr><tr><td>Cost per completed inspection</td><td>$5.09</td><td>$4.87</td></tr><tr><td>Traffic delay per shift</td><td>7.7 min</td><td>1.8 min</td></tr><tr><td>Downtime per shift</td><td>340.9 min</td><td>370.5 min</td></tr></table>
+<p class="note">Paired completion delta: +0.98 percentage points;
+SLA delta: +11.05 points;
+cost delta: $-0.21 per completed inspection.</p>
+<img src="media/v2/policy-comparison.png" alt="Policy comparison charts"></section>
+<section class="card"><h2>Site layouts</h2><img src="media/v2/layouts.png" alt="Three site layouts">
+<p class="note">Teal points are inspection checkpoints, orange squares are charging docks,
+pale yellow cells are narrow passages, and red cells are exclusion zones.</p></section>
+<section class="card"><h2>Fleet-size sensitivity</h2>
+<img src="media/v2/fleet-sensitivity.png" alt="Fleet size sensitivity charts"></section>
+<section class="card"><h2>Operational sensitivity</h2>
+<img src="media/v2/operational-sensitivity.png" alt="Operational sensitivity charts"></section>
+<section class="card"><h2>Failure Pareto</h2>
+<table><tr><th>Cause</th><th>Incidents</th><th>Interventions</th><th>Operator min</th><th>Share</th></tr>
+<tr><td>Temporary Blockage</td><td>626</td><td>430</td><td>3,631</td><td>26.3%</td></tr><tr><td>Stale Map Unreachable</td><td>263</td><td>246</td><td>2,705</td><td>19.6%</td></tr><tr><td>Localization Drift</td><td>875</td><td>281</td><td>2,565</td><td>18.6%</td></tr><tr><td>Connectivity Loss</td><td>507</td><td>253</td><td>2,127</td><td>15.4%</td></tr><tr><td>Robot Failure</td><td>121</td><td>121</td><td>1,452</td><td>10.5%</td></tr><tr><td>Sensor Dropout</td><td>411</td><td>78</td><td>797</td><td>5.8%</td></tr><tr><td>Dynamic Obstacle</td><td>915</td><td>54</td><td>521</td><td>3.8%</td></tr></table><img src="media/v2/failure-pareto.png" alt="Failure Pareto chart"></section>
+<section class="card"><h2>Sample fleet shift</h2>
+<img src="media/v2/sample-fleet-shift.gif" alt="Animated sample fleet shift"></section>
+</main></body></html>

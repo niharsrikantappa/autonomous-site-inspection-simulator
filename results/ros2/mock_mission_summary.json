@@ -1,0 +1,50 @@
+{
+  "engine": "ros2-mock-nav2",
+  "checkpoints": [
+    {
+      "name": "CP1 north-west",
+      "x": -1.5,
+      "y": 1.0,
+      "success": true,
+      "attempts": 1,
+      "time_s": 3.2
+    },
+    {
+      "name": "CP2 north-east",
+      "x": 1.5,
+      "y": 1.0,
+      "success": false,
+      "attempts": 3,
+      "time_s": 3.0
+    },
+    {
+      "name": "CP3 south-east",
+      "x": 1.5,
+      "y": -1.5,
+      "success": true,
+      "attempts": 1,
+      "time_s": 7.8
+    },
+    {
+      "name": "CP4 south-west",
+      "x": -1.5,
+      "y": -1.5,
+      "success": true,
+      "attempts": 1,
+      "time_s": 6.0
+    },
+    {
+      "name": "CP5 return centre",
+      "x": 0.0,
+      "y": 0.0,
+      "success": true,
+      "attempts": 1,
+      "time_s": 4.2
+    }
+  ],
+  "interventions": 1,
+  "mission_success": false,
+  "completion_time_s": 24.3,
+  "checkpoints_completed": 4,
+  "note": "Mission runner is real ROS 2; NavigateToPose server is a mock (Nav2/Gazebo unavailable on build VM)."
+}

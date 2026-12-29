@@ -1,0 +1,21 @@
+scenario,seed,engine,mission_success,checkpoints_completed,checkpoints_total,interventions,collisions,near_misses,completion_time_s,recovery_attempts,recovery_successes,distance_travelled_m,planned_distance_m,path_efficiency,replans,failure_modes
+normal,1000,python-grid-sim,True,5,5,0,0,0,92.5,0,0,42.02,46.87,1.0,5,
+normal,1017,python-grid-sim,True,5,5,0,0,0,93.7,0,0,42.51,46.87,1.0,5,
+normal,1034,python-grid-sim,True,5,5,0,0,0,93.1,0,0,42.24,46.87,1.0,5,
+normal,1051,python-grid-sim,True,5,5,0,0,0,92.9,0,0,42.24,46.87,1.0,5,
+blocked_corridor,1131,python-grid-sim,False,1,5,4,0,0,362.7,22,0,13.75,46.87,,3,CP2 centre-north inspection: unreachable after retries -> operator intervention;CP3 centre-south inspection: unreachable after retries -> operator intervention;CP4 east-north inspection: unreachable after retries -> operator intervention;CP5 east-south inspection: unreachable after retries -> operator intervention
+blocked_corridor,1148,python-grid-sim,True,5,5,0,0,0,167.6,4,2,50.87,46.87,0.921,8,CP2 centre-north inspection: no progress for 12 s -> back-off/wait/replan recovery
+blocked_corridor,1165,python-grid-sim,True,5,5,0,0,0,167.0,4,2,50.54,46.87,0.927,8,CP2 centre-north inspection: no progress for 12 s -> back-off/wait/replan recovery
+blocked_corridor,1182,python-grid-sim,True,5,5,0,0,0,167.9,4,2,50.87,46.87,0.921,8,CP2 centre-north inspection: no progress for 12 s -> back-off/wait/replan recovery
+moving_obstacle,1262,python-grid-sim,True,5,5,0,0,0,98.7,0,0,41.96,46.87,1.0,5,
+moving_obstacle,1279,python-grid-sim,True,5,5,0,0,0,103.6,0,0,42.18,46.87,1.0,5,
+moving_obstacle,1296,python-grid-sim,True,5,5,0,0,0,98.8,0,0,42.29,46.87,1.0,5,
+moving_obstacle,1313,python-grid-sim,True,5,5,0,0,0,100.2,0,0,42.18,46.87,1.0,5,
+poor_localization,1393,python-grid-sim,True,5,5,0,0,0,104.2,2,2,42.79,46.87,1.0,7,CP1 west-north inspection: localization error 0.86 m -> stop-and-relocalize recovery
+poor_localization,1410,python-grid-sim,True,5,5,0,0,0,102.3,2,2,41.74,46.87,1.0,7,CP1 west-north inspection: localization error 0.87 m -> stop-and-relocalize recovery
+poor_localization,1427,python-grid-sim,True,5,5,0,0,0,109.3,3,3,43.01,46.87,1.0,8,CP1 west-north inspection: localization error 0.83 m -> stop-and-relocalize recovery
+poor_localization,1444,python-grid-sim,True,5,5,0,0,0,113.9,4,4,43.28,46.87,1.0,9,CP1 west-north inspection: localization error 0.85 m -> stop-and-relocalize recovery
+unreachable_checkpoint,1524,python-grid-sim,False,4,5,1,0,0,144.1,3,0,44.6,46.87,,7,CP4 east-north inspection: unreachable after retries -> operator intervention
+unreachable_checkpoint,1541,python-grid-sim,False,4,5,1,0,0,144.2,3,0,44.66,46.87,,7,CP4 east-north inspection: unreachable after retries -> operator intervention
+unreachable_checkpoint,1558,python-grid-sim,False,4,5,1,0,0,143.4,3,0,44.38,46.87,,7,CP4 east-north inspection: unreachable after retries -> operator intervention
+unreachable_checkpoint,1575,python-grid-sim,False,4,5,1,0,0,143.8,3,0,44.49,46.87,,7,CP4 east-north inspection: unreachable after retries -> operator intervention

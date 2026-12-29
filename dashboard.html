@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Autonomous Site Inspection — Metrics Dashboard</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:2rem;max-width:1100px;color:#1a1a1a}
+table{border-collapse:collapse;margin:1rem 0;font-size:.85rem}
+th,td{border:1px solid #ccc;padding:.35rem .6rem;text-align:left}
+th{background:#eef3f8} .kpi{display:inline-block;margin:.5rem 1.5rem .5rem 0}
+.kpi b{font-size:1.6rem;display:block} img{max-width:100%}
+.note{background:#fff8e1;border:1px solid #e6c860;padding:.8rem;border-radius:6px}
+</style></head><body>
+<h1>Autonomous Site Inspection Deployment Simulator</h1>
+<p>Five-checkpoint inspection mission &middot; 20-run test matrix &middot;
+engine: <b>python-grid-sim</b> (see README for what is/isn't ROS 2/Nav2/Gazebo)</p>
+<div>
+<span class="kpi"><b>75%</b>mission success</span>
+<span class="kpi"><b>92%</b>checkpoint completion</span>
+<span class="kpi"><b>0.4</b>interventions / mission</span>
+<span class="kpi"><b>0</b>collisions (20 runs)</span>
+<span class="kpi"><b>0</b>near misses</span>
+</div>
+<h2>Results by scenario</h2>
+<table><tr><th>scenario</th><th>runs</th><th>mission_success_rate</th><th>checkpoint_completion_rate</th><th>interventions_per_mission</th><th>collisions_total</th><th>mean_completion_time_s</th><th>recovery_success_rate</th></tr><tr><td>normal</td><td>4</td><td>1.0</td><td>1.0</td><td>0</td><td>0</td><td>93.0</td><td>None</td></tr><tr><td>blocked_corridor</td><td>4</td><td>0.75</td><td>0.8</td><td>1</td><td>0</td><td>216.3</td><td>0.176</td></tr><tr><td>moving_obstacle</td><td>4</td><td>1.0</td><td>1.0</td><td>0</td><td>0</td><td>100.3</td><td>None</td></tr><tr><td>poor_localization</td><td>4</td><td>1.0</td><td>1.0</td><td>0</td><td>0</td><td>107.4</td><td>1.0</td></tr><tr><td>unreachable_checkpoint</td><td>4</td><td>0.0</td><td>0.8</td><td>1</td><td>0</td><td>143.9</td><td>0.0</td></tr></table>
+<img src="media/metrics_by_scenario.png" alt="Metrics by scenario">
+<h2>Site map and normal-mission trajectory</h2>
+<img src="media/mission_map.png" alt="Mission map">
+<h2>Demo animations</h2>
+<p><img src="media/demo_moving_obstacle.gif" alt="Moving obstacle demo"></p>
+<p><img src="media/demo_blocked_corridor.gif" alt="Blocked corridor demo"></p>
+<p><img src="media/demo_poor_localization.gif" alt="Poor localization demo"></p>
+<h2>Costmap-inflation tuning experiment</h2>
+<p>Inflation 0 cells is fastest but collides under localization error;
+1 cell is safe; 2 cells makes doorways impassable. This is the classic
+Nav2 inflation-radius trade-off, measured rather than asserted.</p>
+<table><tr><th>inflation_cells</th><th>scenario</th><th>runs</th><th>mission_successes</th><th>checkpoints_completed</th><th>collisions</th><th>interventions</th><th>mean_time_s</th></tr><tr><td>0</td><td>normal</td><td>4</td><td>2</td><td>20</td><td>2</td><td>0</td><td>87.4</td></tr><tr><td>0</td><td>poor_localization</td><td>4</td><td>0</td><td>16</td><td>16</td><td>0</td><td>97.6</td></tr><tr><td>0</td><td>blocked_corridor</td><td>4</td><td>0</td><td>13</td><td>2</td><td>7</td><td>184.4</td></tr><tr><td>1</td><td>normal</td><td>4</td><td>4</td><td>20</td><td>0</td><td>0</td><td>93.0</td></tr><tr><td>1</td><td>poor_localization</td><td>4</td><td>4</td><td>20</td><td>0</td><td>0</td><td>107.4</td></tr><tr><td>1</td><td>blocked_corridor</td><td>4</td><td>3</td><td>16</td><td>0</td><td>4</td><td>216.3</td></tr><tr><td>2</td><td>normal</td><td>4</td><td>0</td><td>4</td><td>0</td><td>16</td><td>382.1</td></tr><tr><td>2</td><td>poor_localization</td><td>4</td><td>0</td><td>4</td><td>0</td><td>16</td><td>395.7</td></tr><tr><td>2</td><td>blocked_corridor</td><td>4</td><td>0</td><td>4</td><td>0</td><td>16</td><td>382.1</td></tr></table>
+<h2>Full 20-run test matrix</h2>
+<table><tr><th>scenario</th><th>seed</th><th>mission_success</th><th>checkpoints_completed</th><th>interventions</th><th>collisions</th><th>near_misses</th><th>completion_time_s</th><th>recovery_successes</th><th>recovery_attempts</th><th>path_efficiency</th></tr><tr><td>normal</td><td>1000</td><td>True</td><td>5</td><td>0</td><td>0</td><td>0</td><td>92.5</td><td>0</td><td>0</td><td>1.0</td></tr><tr><td>normal</td><td>1017</td><td>True</td><td>5</td><td>0</td><td>0</td><td>0</td><td>93.7</td><td>0</td><td>0</td><td>1.0</td></tr><tr><td>normal</td><td>1034</td><td>True</td><td>5</td><td>0</td><td>0</td><td>0</td><td>93.1</td><td>0</td><td>0</td><td>1.0</td></tr><tr><td>normal</td><td>1051</td><td>True</td><td>5</td><td>0</td><td>0</td><td>0</td><td>92.9</td><td>0</td><td>0</td><td>1.0</td></tr><tr><td>blocked_corridor</td><td>1131</td><td>False</td><td>1</td><td>4</td><td>0</td><td>0</td><td>362.7</td><td>0</td><td>22</td><td></td></tr><tr><td>blocked_corridor</td><td>1148</td><td>True</td><td>5</td><td>0</td><td>0</td><td>0</td><td>167.6</td><td>2</td><td>4</td><td>0.921</td></tr><tr><td>blocked_corridor</td><td>1165</td><td>True</td><td>5</td><td>0</td><td>0</td><td>0</td><td>167.0</td><td>2</td><td>4</td><td>0.927</td></tr><tr><td>blocked_corridor</td><td>1182</td><td>True</td><td>5</td><td>0</td><td>0</td><td>0</td><td>167.9</td><td>2</td><td>4</td><td>0.921</td></tr><tr><td>moving_obstacle</td><td>1262</td><td>True</td><td>5</td><td>0</td><td>0</td><td>0</td><td>98.7</td><td>0</td><td>0</td><td>1.0</td></tr><tr><td>moving_obstacle</td><td>1279</td><td>True</td><td>5</td><td>0</td><td>0</td><td>0</td><td>103.6</td><td>0</td><td>0</td><td>1.0</td></tr><tr><td>moving_obstacle</td><td>1296</td><td>True</td><td>5</td><td>0</td><td>0</td><td>0</td><td>98.8</td><td>0</td><td>0</td><td>1.0</td></tr><tr><td>moving_obstacle</td><td>1313</td><td>True</td><td>5</td><td>0</td><td>0</td><td>0</td><td>100.2</td><td>0</td><td>0</td><td>1.0</td></tr><tr><td>poor_localization</td><td>1393</td><td>True</td><td>5</td><td>0</td><td>0</td><td>0</td><td>104.2</td><td>2</td><td>2</td><td>1.0</td></tr><tr><td>poor_localization</td><td>1410</td><td>True</td><td>5</td><td>0</td><td>0</td><td>0</td><td>102.3</td><td>2</td><td>2</td><td>1.0</td></tr><tr><td>poor_localization</td><td>1427</td><td>True</td><td>5</td><td>0</td><td>0</td><td>0</td><td>109.3</td><td>3</td><td>3</td><td>1.0</td></tr><tr><td>poor_localization</td><td>1444</td><td>True</td><td>5</td><td>0</td><td>0</td><td>0</td><td>113.9</td><td>4</td><td>4</td><td>1.0</td></tr><tr><td>unreachable_checkpoint</td><td>1524</td><td>False</td><td>4</td><td>1</td><td>0</td><td>0</td><td>144.1</td><td>0</td><td>3</td><td></td></tr><tr><td>unreachable_checkpoint</td><td>1541</td><td>False</td><td>4</td><td>1</td><td>0</td><td>0</td><td>144.2</td><td>0</td><td>3</td><td></td></tr><tr><td>unreachable_checkpoint</td><td>1558</td><td>False</td><td>4</td><td>1</td><td>0</td><td>0</td><td>143.4</td><td>0</td><td>3</td><td></td></tr><tr><td>unreachable_checkpoint</td><td>1575</td><td>False</td><td>4</td><td>1</td><td>0</td><td>0</td><td>143.8</td><td>0</td><td>3</td><td></td></tr></table>
+<p class="note"><b>Honesty note:</b> these numbers come from a deterministic
+Python grid simulator that models planning, replanning, localization error,
+recovery, and escalation logic. It is not a physics simulator and does not
+prove real-robot performance. The ROS 2/Nav2/Gazebo package in
+<code>ros2/</code> runs the same mission concept in a physics simulator;
+its results, when recorded, live in <code>results/ros2/</code> and are
+labelled separately.</p>
+</body></html>

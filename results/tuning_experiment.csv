@@ -1,0 +1,10 @@
+inflation_cells,scenario,runs,mission_successes,checkpoints_completed,collisions,interventions,mean_time_s
+0,normal,4,2,20,2,0,87.4
+0,poor_localization,4,0,16,16,0,97.6
+0,blocked_corridor,4,0,13,2,7,184.4
+1,normal,4,4,20,0,0,93.0
+1,poor_localization,4,4,20,0,0,107.4
+1,blocked_corridor,4,3,16,0,4,216.3
+2,normal,4,0,4,0,16,382.1
+2,poor_localization,4,0,4,0,16,395.7
+2,blocked_corridor,4,0,4,0,16,382.1

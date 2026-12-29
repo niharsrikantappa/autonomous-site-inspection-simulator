@@ -1,0 +1,10 @@
+# Checkpoint poses in the Nav2 map frame for the TurtleBot3 Gazebo world.
+# Adjust to your map: these suit the default nav2_bringup tb3_simulation map
+# (robot starts near (-2.0, -0.5)). Verify each pose is in free space in RViz
+# before running; an in-obstacle goal will (correctly) fail and escalate.
+checkpoints:
+  - {name: "CP1 north-west", x: -1.5, y: 1.0, yaw: 0.0}
+  - {name: "CP2 north-east", x: 1.5, y: 1.0, yaw: 0.0}
+  - {name: "CP3 south-east", x: 1.5, y: -1.5, yaw: 3.14159}
+  - {name: "CP4 south-west", x: -1.5, y: -1.5, yaw: 3.14159}
+  - {name: "CP5 return centre", x: 0.0, y: 0.0, yaw: 0.0}

@@ -1,0 +1,67 @@
+{
+  "overall": {
+    "runs": 20,
+    "mission_success_rate": 0.75,
+    "checkpoint_completion_rate": 0.92,
+    "interventions_per_mission": 0.4,
+    "collisions_total": 0,
+    "near_misses_total": 0
+  },
+  "by_scenario": {
+    "normal": {
+      "runs": 4,
+      "mission_success_rate": 1.0,
+      "checkpoint_completion_rate": 1.0,
+      "interventions_per_mission": 0,
+      "collisions_total": 0,
+      "near_misses_total": 0,
+      "mean_completion_time_s": 93.0,
+      "recovery_success_rate": null,
+      "mean_path_efficiency_completed": 1.0
+    },
+    "blocked_corridor": {
+      "runs": 4,
+      "mission_success_rate": 0.75,
+      "checkpoint_completion_rate": 0.8,
+      "interventions_per_mission": 1,
+      "collisions_total": 0,
+      "near_misses_total": 0,
+      "mean_completion_time_s": 216.3,
+      "recovery_success_rate": 0.176,
+      "mean_path_efficiency_completed": 0.923
+    },
+    "moving_obstacle": {
+      "runs": 4,
+      "mission_success_rate": 1.0,
+      "checkpoint_completion_rate": 1.0,
+      "interventions_per_mission": 0,
+      "collisions_total": 0,
+      "near_misses_total": 0,
+      "mean_completion_time_s": 100.3,
+      "recovery_success_rate": null,
+      "mean_path_efficiency_completed": 1.0
+    },
+    "poor_localization": {
+      "runs": 4,
+      "mission_success_rate": 1.0,
+      "checkpoint_completion_rate": 1.0,
+      "interventions_per_mission": 0,
+      "collisions_total": 0,
+      "near_misses_total": 0,
+      "mean_completion_time_s": 107.4,
+      "recovery_success_rate": 1.0,
+      "mean_path_efficiency_completed": 1.0
+    },
+    "unreachable_checkpoint": {
+      "runs": 4,
+      "mission_success_rate": 0.0,
+      "checkpoint_completion_rate": 0.8,
+      "interventions_per_mission": 1,
+      "collisions_total": 0,
+      "near_misses_total": 0,
+      "mean_completion_time_s": 143.9,
+      "recovery_success_rate": 0.0,
+      "mean_path_efficiency_completed": null
+    }
+  }
+}

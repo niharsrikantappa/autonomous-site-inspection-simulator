@@ -1,13 +1,26 @@
 # Autonomous Site Inspection Deployment Simulator
 
-A hands-on autonomy proof project by **Nihar Srikantappa**, built to bridge
-the gap between enterprise AI deployment experience and robotics/autonomy
-program management (FieldAI Technical Program Manager application).
+An autonomy deployment simulation exploring how inspection robots handle
+blocked routes, moving obstacles, localization error, and unreachable
+checkpoints.
 
-**Honest scope:** I am learning autonomy deployment; I am not a robotics
-engineer and this project does not claim otherwise. It demonstrates mission
-design, failure injection, measured acceptance testing, tuning trade-offs,
-and escalation-rule design.
+The project combines a Python mission simulator with a ROS 2 and Nav2
+mission package to evaluate checkpoint completion, operator interventions,
+recovery behavior, escalation rules, and deployment readiness across
+20 measured scenarios.
+
+## Scope
+
+This is a deployment and operations project, not a production autonomy
+stack. It focuses on mission design, failure injection, acceptance testing,
+tuning trade-offs, and the conditions under which a system should recover,
+retry, or escalate to an operator.
+
+## Portfolio sequence
+
+1. **Autonomous Site Inspection Deployment Simulator:** how autonomy missions fail and recover.
+2. [90-Day Autonomous Inspection Pilot Plan](https://github.com/niharsrikantappa/autonomous-inspection-pilot-plan): how to deploy with a customer.
+3. [Autonomy Telemetry and Incident Triage Analyzer](https://github.com/niharsrikantappa/autonomy-telemetry-incident-triage): how to diagnose operations and decide what to fix first.
 
 ## What is real, and what is substitute simulation
 
@@ -73,7 +86,7 @@ The simulator itself is pure standard library.
 - `media/` — mission map, metrics chart, demo GIFs
 - `docs/deployment-readiness-memo.md` — readiness assessment
 - `docs/failure-taxonomy-risk-register.md` — failure modes + risk register
-- `docs/interview-study-guide.md` — concepts + interview preparation
+- `docs/interview-study-guide.md` — autonomy concepts and deployment discussion guide
 - `docs/ros2-setup.md` — ROS 2/Nav2/Gazebo setup and run status
 - `ros2/site_inspection_mission/` — ROS 2 package (mission runner node)
 

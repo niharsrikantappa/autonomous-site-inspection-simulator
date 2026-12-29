@@ -1,11 +1,10 @@
-# Interview Study Guide: Autonomy Deployment for a TPM
+# Autonomy Deployment Concepts and Discussion Guide
 
-How to talk about this project honestly, the concepts behind it, and the
-questions FieldAI is likely to ask. Rule: never claim robotics engineering
-experience. Claim deployment judgment, measurement discipline, and genuine
-technical curiosity, all of which this project actually demonstrates.
+This guide explains the autonomy concepts behind the simulator and the
+deployment judgment, measurement discipline, and operational trade-offs the
+project is designed to surface.
 
-## The 60-second project explanation
+## Project explanation
 
 "I wanted to understand autonomy deployment beyond the program plan, so I
 built a site-inspection simulation: a robot completing five checkpoints in
@@ -37,7 +36,7 @@ customer, not about the happy-path demo."
   initial localization was one of my test scenarios; recovery is
   stop-and-relocalize.
 - **Mapping / SLAM:** building the map while localizing within it.
-  Simultaneous Localization and Mapping. FieldAI's differentiator is
+  Simultaneous Localization and Mapping. A key deployment differentiator is
   operating in unstructured sites without prior maps, GPS, or fixed routes,
   which makes their localization/perception problem harder and their
   deployment story simpler (less site prep).
@@ -69,7 +68,7 @@ customer, not about the happy-path demo."
   zones, and people behaving unpredictably. Readiness claims must be
   staged: sim -> supervised pilot -> unattended operation.
 
-## Likely FieldAI interview questions and honest angles
+## Deployment discussion questions
 
 1. **"You don't have a robotics background. Why you?"**
    Customer deployment is the job: enterprise implementations, production
@@ -111,7 +110,7 @@ customer, not about the happy-path demo."
 1. Run the ROS 2/Nav2/Gazebo version yourself; set the initial pose in
    RViz, send goals, watch the costmap and recovery behaviours live.
 2. Nav2 concepts: behaviour trees, lifecycle nodes, AMCL, DWB vs. MPPI.
-3. FieldAI specifics: Field Foundation Models, risk-aware/uncertainty
+3. Autonomy system specifics: foundation models, risk-aware and uncertainty
    reasoning, on-edge operation, Boston Dynamics Spot construction
    deployments, Kajima rollout, Disney Accelerator.
 4. CAPM completion, then PSM I, to remove the certification screening gap.

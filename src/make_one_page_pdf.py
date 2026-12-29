@@ -100,16 +100,15 @@ ax.add_patch(FancyBboxPatch((48, 112), 754, 118, boxstyle="round,pad=10,rounding
 ax.text(72, 204, "What this demonstrates", fontsize=13, weight="bold", color="white")
 translation = (
     "Acceptance criteria, failure injection, intervention measurement, one-variable tuning, "
-    "escalation design, and honest readiness assessment. The project bridges enterprise AI "
-    "deployment experience with robotics program management."
+    "escalation design, and deployment readiness assessment for autonomous inspection operations."
 )
 ax.text(72, 178, "\n".join(textwrap.wrap(translation, 94)), fontsize=10.3, color="#E2E8F0", va="top", linespacing=1.35)
 
-# Footer / honest scope
+# Footer / scope
 footer = (
     "Implementation: Python autonomy simulator plus ROS 2 mission package using Nav2 NavigateToPose, "
     "retry/escalation logging, and metrics capture. Simulation results demonstrate method and deployment "
-    "judgment, not field readiness or robotics engineering experience."
+    "judgment and operational trade-offs, not production field readiness."
 )
 ax.text(48, 82, "\n".join(textwrap.wrap(footer, 112)), fontsize=8.3, color=GRAY, va="top", linespacing=1.3)
 ax.text(48, 28, "December 2026", fontsize=8.5, color=GRAY)

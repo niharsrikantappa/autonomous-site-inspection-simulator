@@ -1,13 +1,13 @@
 # Deployment-Readiness Memo: Autonomous Site Inspection
 
-**Author:** Nihar Srikantappa (learning project, December 2026)
-**Purpose:** Show how I would assess whether an autonomous inspection robot is
-ready for a customer site, using a simulation I built and measured.
-**Honest scope:** I am not a robotics engineer. This project was built to
-learn how autonomy programs fail in deployment and how a Technical Program
-Manager should measure readiness. Results below are from a deterministic
-Python grid simulator (`engine=python-grid-sim`), plus a ROS 2/Nav2/Gazebo
-package for the same mission concept. Simulation success is not field proof.
+**Purpose:** Assess whether an autonomous inspection robot is ready for a
+customer site using measured simulation results and explicit acceptance
+criteria.
+
+**Scope:** Results below are from a deterministic Python grid simulator
+(`engine=python-grid-sim`), plus a ROS 2 and Nav2 mission package for the
+same mission concept. Simulation success is evidence for deployment planning,
+not proof of field readiness.
 
 ## Mission and acceptance criteria
 

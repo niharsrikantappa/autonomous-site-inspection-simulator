@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Autonomous Site Inspection Deployment Simulator (fallback / analysis simulator).
 
-Honest scope
-------------
+Scope
+-----
 This is a deterministic grid-world mission simulator written in pure Python.
 It models the *deployment-level* behaviours a Technical Program Manager needs
 to reason about: global path planning (A*), local obstacle avoidance via

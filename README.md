@@ -1,5 +1,160 @@
 # Autonomous Site Inspection Deployment Simulator
 
+A belief-state deployment simulation for a robot dropped into an unknown,
+changing, human-populated site. The robot starts at an entrance with no
+site map, GPS, predefined route, cloud connection, or checkpoint
+locations. It has general autonomy priors: frontier exploration, local
+safety behavior, inspection task management, and human-aware yielding.
+The question is how safely and efficiently it can build belief, discover
+inspection work, adapt, and transition from exploration to productive
+operation.
+
+**Simulation v4 headline:** 3 layouts x 15 paired 90-minute missions per
+layout x 3 exploration/human-response policies = **45 missions per
+policy**, 135 missions in total. Warehouse, construction, and industrial
+layouts are hidden true environments. Policies replay identical
+site-change timing and cells, human routes and schedules, localization
+increments, checkpoint priorities, and cell/time sensor-noise draws.
+
+![Unknown-environment exploration](media/v4/unknown-environment-exploration.gif)
+
+## v4 headline results
+
+| Metric | Nearest frontier + wait-first | Maximum information + reroute-first | Risk-aware adaptive |
+|---|---:|---:|---:|
+| Reachable coverage | 95.0% | 94.5% | 95.8% |
+| Checkpoints discovered | 17.5 / 18 | 17.7 / 18 | 17.7 / 18 |
+| Checkpoints inspected | 17.2 / 18 | 17.4 / 18 | 17.5 / 18 |
+| Time to first inspection | 2.5 min | 2.5 min | 2.4 min |
+| Time to 80% coverage | 52.5 min | 45.6 min | 54.7 min |
+| Distance travelled | 408 m | 672 m | 467 m |
+| Revisit distance share | 19.8% | 35.8% | 24.4% |
+| Human yield wait | 17.8 min | 10.6 min | 14.9 min |
+| Near misses / mission | 0.4 | 1.6 | 0.7 |
+| Collisions / mission | 0.00 | 0.00 | 0.00 |
+| Collision-free missions | 100.0% | 100.0% | 100.0% |
+| Safety-gate pass rate | 100.0% | 100.0% | 100.0% |
+| Abandoned discovered checkpoints | 0.3 | 0.2 | 0.2 |
+| Belief-map accuracy | 97.7% | 97.5% | 97.4% |
+| Interventions / mission | 2.3 | 2.3 | 2.4 |
+| Escalations / mission | 2.3 | 2.3 | 2.4 |
+| Inspection pauses / mission | 17.3 | 13.3 | 17.2 |
+
+Safety is treated as a hard gate, not a metric traded for coverage or
+productivity. A collision stops the mission immediately for review and
+is recorded as a deployment-ending failure. All three policies pass
+the gate in the 45-mission headline sample, but that is not proof of
+field safety: sensitivity cases still produce collisions, especially
+maximum-information reroute-first under 1.8x localization drift
+(0.28 collisions/mission, 72.2% safety-gate pass).
+
+Risk-aware adaptive exploration reaches the highest coverage and
+inspects the most checkpoints, but it does not win every metric. It
+waits 14.9 minutes for people and reaches 80% coverage latest.
+Maximum-information reroute-first builds coverage fastest and waits
+least, while travelling 672 m, revisiting more, and recording more
+near misses. Nearest-frontier wait-first is nearly as productive as
+risk-aware adaptive and travels least, but waits longest. The
+deployment lesson is that waiting is not automatically safe: a
+stationary robot can remain in a worker's path. Pulling aside,
+rerouting, deferring, pausing inspection, and revisiting convert
+patience into progress.
+
+![Policy comparison](media/v4/policy-comparison.png)
+
+![Coverage and inspection trajectories](media/v4/trajectories.png)
+
+![Human interaction and safety](media/v4/human-interaction.png)
+
+## What v4 models
+
+- **Unknown belief state:** unknown/free/blocked cells with confidence,
+  estimated pose with localization drift, human tracks with near-term
+  predicted occupancy, and discovered/deferred/inspected checkpoint state.
+- **Occluded sensing:** base 4 m sensing radius, line-of-sight blockage,
+  distance-dependent false observations, and checkpoints hidden until
+  observed.
+- **Frontier exploration:** reachable known-free cells adjacent to unknown
+  space are clustered and scored by information gain, travel, route risk,
+  and localization uncertainty under three policies.
+- **Exploration versus inspection:** discovered checkpoints can be
+  inspected now, deferred, and revisited. Inspection dwell is 140 seconds.
+- **Dynamic humans:** crossing, lingering in doorways or checkpoint
+  thresholds, head-on encounters, and unpredictable stop/turn behavior.
+  Motion integrates in 0.5-second substeps with swept robot/human path
+  checks and time-to-collision slowing. People reciprocally slow, stop,
+  or sidestep; unpredictable means stop/turn/linger, not walking through
+  the robot. Human-track velocity is estimated from observations only,
+  with occlusion, noise, coasting, and track aging. The robot can slow,
+  yield, wait, pull aside on a dynamically safe route, reroute, defer,
+  pause and resume inspection, revisit, or escalate. Temporary human
+  occupancy is never written into the static belief map.
+- **Dynamic site change:** staged material blocks bottleneck cells
+  mid-mission. Belief becomes stale until observed, then the robot replans.
+- **Sensitivity:** sensor radius, localization drift, human count, and
+  dynamic-change size. Every level uses 18 missions per policy
+  (6 paired replications per layout); the base level is the matching
+  headline subset, not the full 45-mission headline sample. Paired
+  level-minus-base deltas and intervals are in `summary.json`. Small or
+  nonmonotonic differences should not be read as dose-response.
+
+![Decision outcomes](media/v4/decision-outcomes.png)
+
+![Belief quality](media/v4/belief-quality.png)
+
+![Sensitivity](media/v4/sensitivity.png)
+
+## v4 scope
+
+This is a belief-state deployment simulation, not production perception,
+SLAM, physics, human-intent modeling, or a learned world model. Sensor,
+localization, human-motion, inspection-dwell, and site-change inputs are
+explicit planning assumptions. Results compare exploration and
+human-response policies under shared assumptions; they are not field
+measurements, prevalence estimates, or proof of site readiness.
+
+## Run Simulation v4
+
+```bash
+python3 src/run_v4.py --workers 4
+python3 -m unittest discover -s tests -v
+```
+
+The full headline and sensitivity experiments with generated outputs take
+about 24 minutes with `--workers 4` on the development machine. For a fast smoke
+run:
+
+```bash
+python3 src/run_v4.py --quick --no-gif
+```
+
+Requirements: Python 3.10+, matplotlib, NumPy, and Pillow for charts, the
+animated exploration, dashboard, and PDF.
+
+## v4 outputs
+
+- [`docs/v4-design.md`](docs/v4-design.md) — architecture, assumptions,
+  policy definitions, metric denominators, and limitations
+- [`docs/v4-experiment-report.md`](docs/v4-experiment-report.md) — full
+  findings by policy and layout, sensitivity, interpretation, and
+  limitations
+- [`dashboard_v4.html`](dashboard_v4.html) — standalone visual dashboard
+- [`Autonomous_Site_Inspection_Deployment_Simulator_v4.pdf`](Autonomous_Site_Inspection_Deployment_Simulator_v4.pdf)
+  — one-page v4 summary
+- [`results/v4/summary.json`](results/v4/summary.json) — design, headline
+  and by-layout summaries with bootstrap/Wilson intervals, paired deltas,
+  sensitivity summaries, trajectories, and decision outcomes
+- [`results/v4/missions.csv`](results/v4/missions.csv) — one row per
+  headline mission
+- [`results/v4/trajectories.csv`](results/v4/trajectories.csv),
+  [`results/v4/sensitivity_summary.csv`](results/v4/sensitivity_summary.csv),
+  [`results/v4/decision_outcomes.csv`](results/v4/decision_outcomes.csv)
+- `media/v4/` — split-screen true-site versus belief-map animation, policy
+  comparison, trajectories, human interaction, decision outcomes, belief
+  quality, and sensitivity charts
+
+## Simulation v3: 90-day deployment and expansion gates
+
 A Monte Carlo deployment simulation exploring whether an autonomous
 inspection deployment can reach steady state and pass Day 30, Day 60, and
 Day 90 expansion gates across warehouse, construction, and industrial
@@ -107,9 +262,10 @@ human behavior.
 
 ## Portfolio sequence
 
-1. **Autonomous Site Inspection Deployment Simulator:** how autonomy
-   missions fail, recover, scale across a fleet, and earn expansion over
-   90 days.
+1. **Autonomous Site Inspection Deployment Simulator:** how a robot builds
+   belief in an unknown site, how autonomy missions fail and recover, how
+   operations scale across a fleet, and how a deployment earns expansion
+   over 90 days.
 2. [90-Day Autonomous Inspection Pilot Plan](https://github.com/niharsrikantappa/autonomous-inspection-pilot-plan):
    how to deploy with a customer.
 3. [Autonomy Telemetry and Incident Triage Analyzer](https://github.com/niharsrikantappa/autonomy-telemetry-incident-triage):
@@ -167,9 +323,16 @@ animated deployment, and the PDF.
   gates, experiments, and statistics
 - `src/fleet_sim/deployment_visuals.py` — v3 charts, animated deployment,
   dashboard, and one-page PDF
-- `src/run_v2.py`, `src/run_v3.py` — deterministic experiment pipelines
-- `tests/test_fleet_sim.py`, `tests/test_deployment_v3.py` — layout,
-  engine, deployment, queue, gate, pairing, and statistics tests
+- `src/fleet_sim/exploration.py` — v4 belief-state exploration, occluded
+  sensing, localization drift, dynamic humans, site change, policies, and
+  statistics
+- `src/fleet_sim/exploration_visuals.py` — v4 charts, split-screen
+  true-versus-belief animation, dashboard, and one-page PDF
+- `src/run_v2.py`, `src/run_v3.py`, `src/run_v4.py` — deterministic
+  experiment pipelines
+- `tests/test_fleet_sim.py`, `tests/test_deployment_v3.py`,
+  `tests/test_exploration_v4.py` — layout, engine, deployment, queue,
+  gate, belief, pairing, and statistics tests
 
 ## Simulation v2: fleet operations over a shift
 
@@ -330,8 +493,9 @@ python3 src/make_dashboard.py
 
 Simulation success is not field readiness. The value of the project is the
 deployment method: explicit acceptance criteria, failure injection, paired
-strategy comparison, intervention and operator-queue measurement,
-fleet-capacity analysis, stage gates, and honest cost trade-offs. A real
-pilot should replace the assumed demand, incident, map-drift, release,
-staffing, labor, and platform-cost inputs with site-specific data before
-using the model for an expansion decision.
+strategy comparison, belief and human-interaction measurement,
+intervention and operator-queue measurement, fleet-capacity analysis,
+stage gates, and honest cost trade-offs. A real pilot should replace the
+assumed sensing, localization, human-motion, demand, incident, map-drift,
+release, staffing, labor, and platform-cost inputs with site-specific data
+before using the model for an expansion decision.

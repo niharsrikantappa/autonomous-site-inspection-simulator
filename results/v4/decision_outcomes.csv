@@ -1,0 +1,13 @@
+policy,outcome,events_per_mission,events_total
+nearest_wait,wait,28.866666666666667,1299
+nearest_wait,reroute,31.8,1431
+nearest_wait,defer,1.2666666666666666,57
+nearest_wait,escalate,2.3333333333333335,105
+info_reroute,wait,53.77777777777778,2420
+info_reroute,reroute,53.977777777777774,2429
+info_reroute,defer,0.6666666666666666,30
+info_reroute,escalate,2.3333333333333335,105
+risk_adaptive,wait,38.266666666666666,1722
+risk_adaptive,reroute,40.75555555555555,1834
+risk_adaptive,defer,1.1111111111111112,50
+risk_adaptive,escalate,2.4444444444444446,110

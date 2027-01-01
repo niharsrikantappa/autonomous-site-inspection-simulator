@@ -1,0 +1,37 @@
+dataset_v54:
+  source: datasets/v5_3/shards
+  relabel_components: [distance_traveled_m, deferral_delta, waiting_time_min]
+training_v54:
+  method: ensemble_finetune_from_v53
+  freeze: first_last
+  members: 3
+  epochs: 25
+  batch_size: 512
+  learning_rate: 0.00025
+  weight_decay: 0.0001
+  ranking_weight: 0.75
+  hidden: [256, 256, 128]
+  seed: 20270105
+  label_clip: [-40, 50]
+  clip_z: 6.0
+  selection: regret
+  controller:
+    wait_penalty: 0.75
+    prune_threshold: 1.50
+    exposure_penalty: 0.25
+    uncertainty_threshold: 2.00
+    fallback_z: 50.0
+    distance_penalty: 0.020
+    defer_penalty: 1.25
+    deferral_budget: 8
+    far_detour_m: 14.0
+    hysteresis: 0.85
+evaluation_v54:
+  workers: 3
+  validation_procedural_per_family: 6
+  validation_ood_per_family: 2
+  validation_stress_per_family: 2
+  final_original_replications: 4
+  final_procedural_per_family: 6
+  final_ood_per_family: 4
+  final_stress_per_family: 2

@@ -1,0 +1,327 @@
+{
+  "checkpoint": "/home/hatch/workspace/github/niharsrikantappa/autonomous-site-inspection-simulator/checkpoints/v5_4/dist_base_calm.pt",
+  "parameters": 127489,
+  "input_dim": 109,
+  "hidden": [
+    256,
+    256,
+    128
+  ],
+  "best_epoch": 4,
+  "member_best_epochs": [
+    4,
+    1,
+    5
+  ],
+  "epochs_run": 12,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 7.603962861763004,
+      "validation_mse": 4.169156194626277,
+      "validation_regret": 3.4544256420678625,
+      "validation_ranking": 0.6816067653276956
+    },
+    {
+      "epoch": 2,
+      "train_loss": 7.49498607075147,
+      "validation_mse": 4.048865174783442,
+      "validation_regret": 3.3458055506195943,
+      "validation_ranking": 0.6871035940803383
+    },
+    {
+      "epoch": 3,
+      "train_loss": 7.381331142059154,
+      "validation_mse": 4.036612319175301,
+      "validation_regret": 3.339875851579969,
+      "validation_ranking": 0.6900634249471459
+    },
+    {
+      "epoch": 4,
+      "train_loss": 7.40180508467131,
+      "validation_mse": 4.032297868380157,
+      "validation_regret": 3.3356805194753156,
+      "validation_ranking": 0.6900634249471459
+    },
+    {
+      "epoch": 5,
+      "train_loss": 7.263862541043948,
+      "validation_mse": 4.162917288057981,
+      "validation_regret": 3.457893485718076,
+      "validation_ranking": 0.6858350951374207
+    },
+    {
+      "epoch": 6,
+      "train_loss": 7.205925396300612,
+      "validation_mse": 4.154115090502778,
+      "validation_regret": 3.4441213859428386,
+      "validation_ranking": 0.6832980972515856
+    },
+    {
+      "epoch": 7,
+      "train_loss": 7.195503963466541,
+      "validation_mse": 4.19071798197591,
+      "validation_regret": 3.4833308506115594,
+      "validation_ranking": 0.6845665961945032
+    },
+    {
+      "epoch": 8,
+      "train_loss": 7.078273407544732,
+      "validation_mse": 4.1817333492300515,
+      "validation_regret": 3.4769568107985327,
+      "validation_ranking": 0.6858350951374207
+    },
+    {
+      "epoch": 9,
+      "train_loss": 7.043933230666056,
+      "validation_mse": 4.157362393552776,
+      "validation_regret": 3.455232392039075,
+      "validation_ranking": 0.6871035940803383
+    },
+    {
+      "epoch": 10,
+      "train_loss": 6.958524868068293,
+      "validation_mse": 4.181506167167238,
+      "validation_regret": 3.477765481198214,
+      "validation_ranking": 0.6862579281183933
+    },
+    {
+      "epoch": 11,
+      "train_loss": 6.934704489137309,
+      "validation_mse": 4.088153884050724,
+      "validation_regret": 3.3912402666525043,
+      "validation_ranking": 0.6896405919661733
+    },
+    {
+      "epoch": 12,
+      "train_loss": 6.910518044254752,
+      "validation_mse": 4.088288788556861,
+      "validation_regret": 3.3922745862050596,
+      "validation_ranking": 0.6900634249471459
+    }
+  ],
+  "training_seconds": 6.952005386352539,
+  "train_rows": 3894,
+  "metrics": {
+    "train": {
+      "mae": 7.682558059692383,
+      "rmse": 11.345184326171875,
+      "bias": 0.5386406779289246,
+      "correlation": 0.5196368324146886,
+      "decision_groups": 853,
+      "pairwise_ranking_accuracy": 0.6705357142857142,
+      "top_action_agreement": 0.48417350527549824,
+      "mean_decision_regret": 3.553942202642842,
+      "median_decision_regret": 0.0,
+      "by_candidate_action_type": {
+        "DEFER": {
+          "n": 505,
+          "mae": 7.9687113761901855
+        },
+        "ESCALATE": {
+          "n": 313,
+          "mae": 8.377462387084961
+        },
+        "EXPLORE": {
+          "n": 1537,
+          "mae": 7.365332126617432
+        },
+        "INSPECT": {
+          "n": 331,
+          "mae": 8.11960506439209
+        },
+        "PULL_ASIDE": {
+          "n": 155,
+          "mae": 8.202131271362305
+        },
+        "REROUTE": {
+          "n": 107,
+          "mae": 8.055610656738281
+        },
+        "REVISIT": {
+          "n": 52,
+          "mae": 7.470985412597656
+        },
+        "STOP": {
+          "n": 222,
+          "mae": 7.674417495727539
+        },
+        "WAIT": {
+          "n": 324,
+          "mae": 7.522324562072754
+        },
+        "YIELD": {
+          "n": 348,
+          "mae": 7.4675445556640625
+        }
+      },
+      "by_layout_family": {
+        "construction": {
+          "n": 1313,
+          "mae": 7.564785003662109
+        },
+        "industrial": {
+          "n": 1247,
+          "mae": 7.491490364074707
+        },
+        "warehouse": {
+          "n": 1334,
+          "mae": 7.977083683013916
+        }
+      },
+      "mean_member_disagreement": 0.7548379302024841
+    },
+    "validation": {
+      "mae": 7.676916599273682,
+      "rmse": 14.891521453857422,
+      "bias": 0.9489306211471558,
+      "correlation": 0.3204688815855392,
+      "decision_groups": 288,
+      "pairwise_ranking_accuracy": 0.6871035940803383,
+      "top_action_agreement": 0.4861111111111111,
+      "mean_decision_regret": 3.278185797521916,
+      "median_decision_regret": 0.0,
+      "by_candidate_action_type": {
+        "DEFER": {
+          "n": 165,
+          "mae": 8.153021812438965
+        },
+        "ESCALATE": {
+          "n": 133,
+          "mae": 6.760027885437012
+        },
+        "EXPLORE": {
+          "n": 530,
+          "mae": 7.665627956390381
+        },
+        "INSPECT": {
+          "n": 114,
+          "mae": 8.000768661499023
+        },
+        "PULL_ASIDE": {
+          "n": 53,
+          "mae": 8.94709300994873
+        },
+        "REROUTE": {
+          "n": 49,
+          "mae": 11.281408309936523
+        },
+        "REVISIT": {
+          "n": 3,
+          "mae": 11.532334327697754
+        },
+        "STOP": {
+          "n": 62,
+          "mae": 6.332884788513184
+        },
+        "WAIT": {
+          "n": 102,
+          "mae": 6.850841999053955
+        },
+        "YIELD": {
+          "n": 112,
+          "mae": 7.003133296966553
+        }
+      },
+      "by_layout_family": {
+        "construction": {
+          "n": 423,
+          "mae": 9.710805892944336
+        },
+        "industrial": {
+          "n": 423,
+          "mae": 6.052733421325684
+        },
+        "warehouse": {
+          "n": 477,
+          "mae": 7.313591957092285
+        }
+      },
+      "mean_member_disagreement": 0.7483394742012024
+    },
+    "test": {
+      "mae": 7.905992031097412,
+      "rmse": 14.348089218139648,
+      "bias": 0.12590056657791138,
+      "correlation": 0.23991630999240718,
+      "decision_groups": 288,
+      "pairwise_ranking_accuracy": 0.6770237121831562,
+      "top_action_agreement": 0.5069444444444444,
+      "mean_decision_regret": 4.252486862966787,
+      "median_decision_regret": 0.0,
+      "by_candidate_action_type": {
+        "DEFER": {
+          "n": 186,
+          "mae": 8.52189826965332
+        },
+        "ESCALATE": {
+          "n": 111,
+          "mae": 7.197074890136719
+        },
+        "EXPLORE": {
+          "n": 533,
+          "mae": 7.8278985023498535
+        },
+        "INSPECT": {
+          "n": 152,
+          "mae": 8.801724433898926
+        },
+        "PULL_ASIDE": {
+          "n": 46,
+          "mae": 10.74489974975586
+        },
+        "REROUTE": {
+          "n": 35,
+          "mae": 6.705002307891846
+        },
+        "REVISIT": {
+          "n": 10,
+          "mae": 9.209861755371094
+        },
+        "STOP": {
+          "n": 65,
+          "mae": 6.754654884338379
+        },
+        "WAIT": {
+          "n": 104,
+          "mae": 7.157827377319336
+        },
+        "YIELD": {
+          "n": 106,
+          "mae": 7.15746545791626
+        }
+      },
+      "by_layout_family": {
+        "construction": {
+          "n": 441,
+          "mae": 9.492081642150879
+        },
+        "industrial": {
+          "n": 461,
+          "mae": 8.30859088897705
+        },
+        "warehouse": {
+          "n": 446,
+          "mae": 5.921544551849365
+        }
+      },
+      "mean_member_disagreement": 0.7422560453414917
+    }
+  },
+  "ensemble_members": 3,
+  "initialization": "v5.3-ensemble",
+  "freeze": "first_last",
+  "learning_rate": 0.00025,
+  "ranking_weight": 0.75,
+  "label_deltas": {
+    "distance_m_extra": 0.03,
+    "deferral_extra": 1.5,
+    "wait_min_extra": 0.0
+  },
+  "non_neural": {},
+  "training_mixture": {
+    "relabeled_train_rows": 3894,
+    "validation_source": "V5.4 targeted validation split, relabeled",
+    "test_source": "V5.4 targeted test split, relabeled"
+  }
+}

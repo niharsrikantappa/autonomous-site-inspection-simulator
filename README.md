@@ -9,6 +9,46 @@ The question is how safely and efficiently it can build belief, discover
 inspection work, adapt, and transition from exploration to productive
 operation.
 
+## Simulation v5.4: distance-recovery experiment
+
+V5.4 diagnoses V5.3's distance regression (deferrals doubled; exposure
+pruning steered the robot to farther low-exposure targets) and reverses
+it without weakening safety: distance-aware pruning protects nearby
+efficient candidates, adjusted scores penalize estimated metres and
+DEFER actions, a deferral budget masks DEFER after 8 deferrals, and
+training labels are relabeled from stored V5.3 counterfactual components
+with higher distance/deferral weights. The three-member ensemble starts
+from V5.3; safety shield, clearance, yield distance, TTC logic, and
+collision definitions are unchanged.
+
+Result: distance recovery with a wait/coverage tradeoff. Across 144
+paired final missions per policy, learned V5.4 kept zero observed
+collisions, travelled 440 m (below V5.1's 470 m and V5.3's 528 m), and
+reached the highest utility (148.4), with near misses 1.08/mission and
+deferrals down to 2.5/mission. Wait returned to 24.5 minutes (V5.3:
+21.5) and coverage was 85.8% (V5.3: 87.5%), so V5.4 is the
+utility/distance/safety champion and V5.3 remains the wait/coverage
+challenger.
+
+![V5.4 policy comparison](media/v5_4/policy-comparison.png)
+
+![V5.4 distance wait frontier](media/v5_4/distance-wait-frontier.png)
+
+Run V5.4:
+
+```bash
+.venv/bin/python src/run_v54.py run --family warehouse --seed 1041000 --checkpoint checkpoints/v5_4/best_model.pt
+.venv/bin/python src/run_v54.py generate --config configs/v5_4.yaml
+.venv/bin/python src/run_v54.py select --config configs/v5_4.yaml
+.venv/bin/python src/run_v54.py evaluate --config configs/v5_4.yaml --checkpoint checkpoints/v5_4/best_model.pt
+```
+
+V5.4 outputs: [`docs/v5-4-experiment-report.md`](docs/v5-4-experiment-report.md),
+[`docs/v5-4-model-card.md`](docs/v5-4-model-card.md),
+[`dashboard_v5_4.html`](dashboard_v5_4.html),
+[`Autonomous_Site_Inspection_Deployment_Simulator_v5_4.pdf`](Autonomous_Site_Inspection_Deployment_Simulator_v5_4.pdf),
+`results/v5_4/`, `media/v5_4/`, and `checkpoints/v5_4/best_model.pt`.
+
 ## Simulation v5.3: trajectory-aware champion/challenger experiment
 
 V5.3 reverses V5.2 candidate expansion. It freezes the V5.1 candidate set

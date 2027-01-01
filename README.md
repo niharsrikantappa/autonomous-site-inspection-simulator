@@ -9,6 +9,65 @@ The question is how safely and efficiently it can build belief, discover
 inspection work, adapt, and transition from exploration to productive
 operation.
 
+## Simulation v5.1: wait/reroute and stress-safety iteration
+
+V5.1 audits why the V5 learned policy waited and why stress collisions still
+occurred. The main findings were train/closed-loop candidate mismatch, no
+explicit reroute/pull-aside/revisit/yield actions, WAIT/STOP looping,
+constant-zero controller-history features in training that became large in
+closed loop, a short hybrid-continuation label that underpriced waiting,
+hybrid cautious-mode latching, and a candidate safety filter that ignored
+pose uncertainty and degraded sensing.
+
+V5.1 adds matched candidate generation, explicit congestion actions,
+anti-wait masking, repaired history features, 11,926 targeted
+counterfactual examples from 162 behavior missions, a 240-second
+wait-calibrated reward, degraded-sensing safety filtering, and a tuned
+hybrid supervisor. The independent physical safety hard gate is unchanged.
+
+Final paired evaluation: 1,008 missions, 7 policies, reused V5 suites plus
+fresh procedural/OOD/original/stress suites. Checkpoint and controller
+selection used separate validation seeds.
+
+Held-out procedural in-distribution, 18 paired missions per policy:
+
+| Policy | Utility | Coverage | Inspected | Distance | Wait | Near misses | Collisions/mission |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Nearest + wait | 109.4 | 82.2% | 14.3 | 473 m | 19.9 min | 0.39 | 0.056 |
+| Max info + reroute | 134.5 | 91.0% | 16.1 | 760 m | 13.1 min | 2.22 | 0.000 |
+| Risk-aware | 106.8 | 85.8% | 15.1 | 567 m | 11.8 min | 0.78 | 0.056 |
+| Hybrid V5 | 84.1 | 82.6% | 14.6 | 541 m | 13.2 min | 0.72 | 0.056 |
+| Hybrid V5.1 | 100.8 | 82.1% | 14.7 | 678 m | 8.7 min | 0.44 | 0.056 |
+| Learned V5 rerun | 126.9 | 88.5% | 13.8 | 456 m | 31.4 min | 0.72 | 0.111 |
+| Learned V5.1 | 154.1 | 89.3% | 14.8 | 453 m | 26.2 min | 1.39 | 0.000 |
+
+Learned V5.1 improves the frontier versus the V5 learned rerun: utility
++27.3 paired (95% CI -5.5 to +59.7), wait -5.2 min (CI -14.3 to +3.5),
+inspected +1.8, and no collisions in this suite. Versus max-info, it saves
+307 m paired but still waits 13.1 min longer; utility +19.7 is not
+statistically resolved (CI -19.0 to +71.7). Across all 144 final learned
+V5.1 missions there were zero observed collisions, including localization
+and sensor stress, but that is not proof of zero risk. Wait remains the
+main weakness under high-human, combined, localization, and sensor stress.
+
+![V5.1 policy comparison](media/v5_1/policy-comparison.png)
+
+![V5.1 distance wait frontier](media/v5_1/distance-wait-frontier.png)
+
+![V5.1 generalization](media/v5_1/generalization.png)
+
+Run V5.1:
+
+```bash
+.venv/bin/python src/run_v51.py run --family warehouse --seed 870000 --checkpoint checkpoints/v5_1/best_model.pt
+.venv/bin/python src/run_v51.py pipeline --config configs/v5_1.yaml
+```
+
+V5.1 outputs: [`docs/v5-1-experiment-report.md`](docs/v5-1-experiment-report.md),
+[`dashboard_v5_1.html`](dashboard_v5_1.html),
+[`Autonomous_Site_Inspection_Deployment_Simulator_v5_1.pdf`](Autonomous_Site_Inspection_Deployment_Simulator_v5_1.pdf),
+`results/v5_1/`, `media/v5_1/`, and `checkpoints/v5_1/best_model.pt`.
+
 ## Simulation v5: learned adaptive autonomy
 
 V5 adds procedural warehouse, construction, and industrial environments, a

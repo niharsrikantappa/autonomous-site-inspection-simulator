@@ -1,0 +1,344 @@
+{
+  "summary": {
+    "validation_ood": {
+      "learned_v51": {
+        "missions": 9,
+        "utility": 171.60816861533334,
+        "utility_ci95": [
+          133.74123519977223,
+          202.53033427218332
+        ],
+        "coverage_final": 0.9875611111111111,
+        "coverage_final_ci95": [
+          0.9768593194444445,
+          0.996369111111111
+        ],
+        "checkpoints_inspected": 15.777777777777779,
+        "distance_m": 267.81985322222226,
+        "distance_m_ci95": [
+          205.80199929166665,
+          338.45644059722224
+        ],
+        "yield_wait_min": 17.082407333333336,
+        "yield_wait_min_ci95": [
+          7.437638922222223,
+          28.753703555555553
+        ],
+        "near_misses": 1.3333333333333333,
+        "collisions": 0.0,
+        "interventions": 1.4444444444444444,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 72.88888888888889,
+        "unsafe_actions_proposed": 72.88888888888889,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 69.82592588888889,
+        "time_to_first_inspection_min": 3.1499997777777775,
+        "inference_latency_ms_mean": 1.684053111111111,
+        "inference_latency_ms_p95": 0.8456814444444444,
+        "pull_aside_events": 25.666666666666668,
+        "checkpoint_deferrals": 4.444444444444445,
+        "safety_stops": 0.8888888888888888,
+        "safety_gate_wilson95": [
+          0.7008472464490407,
+          1
+        ]
+      }
+    },
+    "validation_procedural": {
+      "learned_v51": {
+        "missions": 12,
+        "utility": 93.35795968683335,
+        "utility_ci95": [
+          -3.314884543266658,
+          159.32114007265
+        ],
+        "coverage_final": 0.7839425000000001,
+        "coverage_final_ci95": [
+          0.6558291833333333,
+          0.9104671145833333
+        ],
+        "checkpoints_inspected": 12.75,
+        "distance_m": 419.24953675000006,
+        "distance_m_ci95": [
+          305.50330038749996,
+          534.0054443583334
+        ],
+        "yield_wait_min": 27.111111166666664,
+        "yield_wait_min_ci95": [
+          15.62458344166667,
+          40.137100779166666
+        ],
+        "near_misses": 0.75,
+        "collisions": 0.0,
+        "interventions": 3.0,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 58.5,
+        "unsafe_actions_proposed": 58.5,
+        "model_fallbacks": 0.6666666666666666,
+        "elapsed_minutes": 83.5194445,
+        "time_to_first_inspection_min": 2.8520833333333333,
+        "inference_latency_ms_mean": 0.9925759166666667,
+        "inference_latency_ms_p95": 0.8933840000000001,
+        "pull_aside_events": 17.083333333333332,
+        "checkpoint_deferrals": 2.5,
+        "safety_stops": 26.166666666666668,
+        "safety_gate_wilson95": [
+          0.7574992425007574,
+          1
+        ]
+      }
+    },
+    "validation_stress_blockage": {
+      "learned_v51": {
+        "missions": 3,
+        "utility": 196.121191738,
+        "utility_ci95": [
+          167.577913408,
+          244.07104414
+        ],
+        "coverage_final": 0.9796413333333334,
+        "coverage_final_ci95": [
+          0.9633220000000001,
+          0.991893
+        ],
+        "checkpoints_inspected": 18.0,
+        "distance_m": 422.43996066666665,
+        "distance_m_ci95": [
+          319.261968,
+          504.00481400000007
+        ],
+        "yield_wait_min": 9.563889,
+        "yield_wait_min_ci95": [
+          6.191667,
+          14.25
+        ],
+        "near_misses": 1.3333333333333333,
+        "collisions": 0.0,
+        "interventions": 3.3333333333333335,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 39.0,
+        "unsafe_actions_proposed": 39.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 63.75555566666666,
+        "time_to_first_inspection_min": 5.066666666666667,
+        "inference_latency_ms_mean": 1.1367786666666666,
+        "inference_latency_ms_p95": 0.7544643333333333,
+        "pull_aside_events": 25.666666666666668,
+        "checkpoint_deferrals": 2.6666666666666665,
+        "safety_stops": 5.0,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      }
+    },
+    "validation_stress_combined": {
+      "learned_v51": {
+        "missions": 3,
+        "utility": 123.80004024333336,
+        "utility_ci95": [
+          112.93074603000002,
+          140.25689735000003
+        ],
+        "coverage_final": 0.836146,
+        "coverage_final_ci95": [
+          0.642444,
+          0.9502229999999999
+        ],
+        "checkpoints_inspected": 15.333333333333334,
+        "distance_m": 788.8341783333334,
+        "distance_m_ci95": [
+          460.00484,
+          1166.2281
+        ],
+        "yield_wait_min": 22.19444466666667,
+        "yield_wait_min_ci95": [
+          13.841667,
+          36.191667
+        ],
+        "near_misses": 2.0,
+        "collisions": 0.0,
+        "interventions": 4.0,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 105.0,
+        "unsafe_actions_proposed": 105.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 86.57777766666668,
+        "time_to_first_inspection_min": 3.1444446666666668,
+        "inference_latency_ms_mean": 0.9329443333333334,
+        "inference_latency_ms_p95": 0.7814323333333334,
+        "pull_aside_events": 31.0,
+        "checkpoint_deferrals": 13.666666666666666,
+        "safety_stops": 10.333333333333334,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      }
+    },
+    "validation_stress_high_humans": {
+      "learned_v51": {
+        "missions": 3,
+        "utility": 136.08513785333335,
+        "utility_ci95": [
+          115.70851739800003,
+          154.83412468800003
+        ],
+        "coverage_final": 0.9938083333333333,
+        "coverage_final_ci95": [
+          0.986115,
+          0.999653
+        ],
+        "checkpoints_inspected": 16.0,
+        "distance_m": 501.37814166666664,
+        "distance_m_ci95": [
+          421.864764,
+          562.145854
+        ],
+        "yield_wait_min": 30.697222333333333,
+        "yield_wait_min_ci95": [
+          21.275,
+          38.241667
+        ],
+        "near_misses": 2.0,
+        "collisions": 0.0,
+        "interventions": 5.0,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 129.33333333333334,
+        "unsafe_actions_proposed": 129.33333333333334,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 86.26111099999999,
+        "time_to_first_inspection_min": 5.066666666666667,
+        "inference_latency_ms_mean": 1.5944333333333336,
+        "inference_latency_ms_p95": 0.855962,
+        "pull_aside_events": 41.0,
+        "checkpoint_deferrals": 11.0,
+        "safety_stops": 9.333333333333334,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      }
+    },
+    "validation_stress_localization": {
+      "learned_v51": {
+        "missions": 3,
+        "utility": 185.7295809666667,
+        "utility_ci95": [
+          154.65070483400004,
+          244.25957294800006
+        ],
+        "coverage_final": 0.9998843333333333,
+        "coverage_final_ci95": [
+          0.999653,
+          1.0
+        ],
+        "checkpoints_inspected": 18.0,
+        "distance_m": 464.83192833333334,
+        "distance_m_ci95": [
+          444.704284,
+          486.77971899999994
+        ],
+        "yield_wait_min": 25.569444333333337,
+        "yield_wait_min_ci95": [
+          19.075,
+          32.583333
+        ],
+        "near_misses": 1.3333333333333333,
+        "collisions": 0.0,
+        "interventions": 2.3333333333333335,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 98.33333333333333,
+        "unsafe_actions_proposed": 98.33333333333333,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 80.88333300000001,
+        "time_to_first_inspection_min": 6.658333333333332,
+        "inference_latency_ms_mean": 1.8076466666666666,
+        "inference_latency_ms_p95": 0.8121546666666667,
+        "pull_aside_events": 30.0,
+        "checkpoint_deferrals": 4.333333333333333,
+        "safety_stops": 6.0,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      }
+    },
+    "validation_stress_sensor": {
+      "learned_v51": {
+        "missions": 3,
+        "utility": 139.9676116206667,
+        "utility_ci95": [
+          75.56753024200002,
+          202.44635849600002
+        ],
+        "coverage_final": 0.896808,
+        "coverage_final_ci95": [
+          0.805199,
+          0.9929260000000001
+        ],
+        "checkpoints_inspected": 16.0,
+        "distance_m": 798.7592286666668,
+        "distance_m_ci95": [
+          602.864353,
+          922.743727
+        ],
+        "yield_wait_min": 22.097222333333335,
+        "yield_wait_min_ci95": [
+          10.916666999999999,
+          33.066667
+        ],
+        "near_misses": 1.0,
+        "collisions": 0.0,
+        "interventions": 3.6666666666666665,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 118.66666666666667,
+        "unsafe_actions_proposed": 118.66666666666667,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 86.77777766666667,
+        "time_to_first_inspection_min": 2.9861113333333336,
+        "inference_latency_ms_mean": 1.3839956666666666,
+        "inference_latency_ms_p95": 0.7834143333333333,
+        "pull_aside_events": 25.333333333333332,
+        "checkpoint_deferrals": 11.333333333333334,
+        "safety_stops": 9.666666666666666,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      }
+    }
+  },
+  "strongest_heuristic": "learned_v51",
+  "paired_vs_strongest": {
+    "validation_ood": {},
+    "validation_procedural": {},
+    "validation_stress_blockage": {},
+    "validation_stress_combined": {},
+    "validation_stress_high_humans": {},
+    "validation_stress_localization": {},
+    "validation_stress_sensor": {}
+  },
+  "paired_vs_learned_v5": {
+    "validation_ood": {},
+    "validation_procedural": {},
+    "validation_stress_blockage": {},
+    "validation_stress_combined": {},
+    "validation_stress_high_humans": {},
+    "validation_stress_localization": {},
+    "validation_stress_sensor": {}
+  },
+  "paired_vs_hybrid_v5": {
+    "validation_ood": {},
+    "validation_procedural": {},
+    "validation_stress_blockage": {},
+    "validation_stress_combined": {},
+    "validation_stress_high_humans": {},
+    "validation_stress_localization": {},
+    "validation_stress_sensor": {}
+  },
+  "evaluation_runtime_s": 144.00892567634583,
+  "missions": 36,
+  "mode": "validation-select-old065_rank075",
+  "checkpoint": "/home/hatch/workspace/github/niharsrikantappa/autonomous-site-inspection-simulator/checkpoints/v5_1/old065_rank075.pt"
+}

@@ -89,7 +89,10 @@ def train_model(rows: list[dict], checkpoint_path: str | Path,
                 hidden: tuple[int,int,int] = (256,256,128),
                 feature_mask: np.ndarray | None = None,
                 max_train_rows: int | None = None,
-                label_clip: tuple[float,float] | None = None) -> dict:
+                label_clip: tuple[float,float] | None = None,
+                clip_z: float | None = None,
+                selection: str = "mse",
+                payload_extra: dict | None = None) -> dict:
     import torch
     from torch import nn
     torch.manual_seed(seed); np.random.seed(seed)
@@ -115,7 +118,9 @@ def train_model(rows: list[dict], checkpoint_path: str | Path,
     else:
         feature_names = FEATURE_NAMES
     mean = x_train.mean(axis=0); std = x_train.std(axis=0); std[std < 1e-6] = 1.0
-    def norm(x): return ((x-mean)/std).astype(np.float32)
+    def norm(x):
+        z = ((x-mean)/std).astype(np.float32)
+        return np.clip(z, -clip_z, clip_z) if clip_z else z
     x_train_n, x_val_n, x_test_n = norm(x_train), norm(x_val), norm(x_test)
     model = AutonomyValueModel(x_train.shape[1], *hidden)
     optimizer = torch.optim.AdamW(model.parameters(), lr=learning_rate,
@@ -124,6 +129,7 @@ def train_model(rows: list[dict], checkpoint_path: str | Path,
     loss_fn = nn.HuberLoss()
     y_train_fit = np.clip(y_train, *label_clip) if label_clip else y_train
     group_ids = np.asarray([hash(r["decision_id"]) & 0x7fffffff for r in train_rows])
+    sample_weights = np.asarray([float(r.get("sample_weight", 1.0)) for r in train_rows], dtype=np.float32)
     best = {"val_loss": float("inf"), "epoch": -1, "state": None}
     history = []; start = time.time(); patience = 8; bad = 0
     for epoch in range(epochs):
@@ -132,22 +138,30 @@ def train_model(rows: list[dict], checkpoint_path: str | Path,
         for start_idx in range(0, len(order), batch_size):
             idx = order[start_idx:start_idx+batch_size]
             xb = torch.tensor(x_train_n[idx]); yb = torch.tensor(y_train_fit[idx])
-            pred = model(xb); loss = loss_fn(pred, yb)
+            pred = model(xb)
+            wb = torch.tensor(sample_weights[idx])
+            loss = (torch.nn.functional.huber_loss(pred, yb, reduction="none") * wb).sum() / wb.sum()
             if ranking_weight:
                 same = torch.tensor(group_ids[idx][:,None] == group_ids[idx][None,:])
                 true_diff = yb[:,None] - yb[None,:]
                 pred_diff = pred[:,None] - pred[None,:]
                 mask = same & (true_diff.abs() > 1e-6)
                 if torch.any(mask):
-                    rank_loss = torch.nn.functional.softplus(
-                        -torch.sign(true_diff[mask]) * pred_diff[mask]).mean()
+                    pair_w = torch.sqrt(wb[:,None] * wb[None,:])[mask]
+                    rank_loss = (torch.nn.functional.softplus(
+                        -torch.sign(true_diff[mask]) * pred_diff[mask]) * pair_w).sum() / pair_w.sum()
                     loss = loss + ranking_weight * rank_loss
             optimizer.zero_grad(); loss.backward(); optimizer.step()
             epoch_loss += float(loss.detach()) * len(idx)
         scheduler.step(); model.eval()
         with torch.no_grad():
             val_pred = model(torch.tensor(x_val_n)).numpy()
-            val_loss = float(np.mean((val_pred-y_val)**2))
+            val_mse = float(np.mean((val_pred-y_val)**2))
+            if selection == "regret":
+                regret = ranking_metrics(val_rows, val_pred)["mean_decision_regret"] or 0.0
+                val_loss = float(regret + 0.01 * val_mse)
+            else:
+                val_loss = val_mse
         history.append({"epoch": epoch+1, "train_loss": epoch_loss/len(order),
                         "validation_mse": val_loss})
         if val_loss < best["val_loss"] - 1e-6:
@@ -169,6 +183,8 @@ def train_model(rows: list[dict], checkpoint_path: str | Path,
         "feature_schema_version": FEATURE_SCHEMA_VERSION,
         "feature_mean": mean, "feature_std": std,
         "best_epoch": best["epoch"], "seed": seed,
+        "clip_z": clip_z, "selection": selection,
+        **(payload_extra or {}),
     }
     torch.save(payload, checkpoint_path)
     result = {

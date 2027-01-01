@@ -1,0 +1,3235 @@
+{
+  "dataset_version": "v5.1-counterfactual-1",
+  "feature_schema_version": "v5-features-1",
+  "feature_names": [
+    "elapsed_fraction",
+    "remaining_fraction",
+    "known_fraction",
+    "free_fraction",
+    "blocked_fraction",
+    "unknown_fraction",
+    "mean_confidence",
+    "discovered_count",
+    "inspected_count",
+    "deferred_count",
+    "discovered_uninspected",
+    "recent_wait_min",
+    "distance_m",
+    "interventions",
+    "escalations",
+    "near_misses",
+    "safety_stops",
+    "pull_asides",
+    "inspection_pauses",
+    "replans",
+    "estimated_x_norm",
+    "estimated_y_norm",
+    "pose_uncertainty_m",
+    "sensor_radius_m",
+    "inspection_seconds",
+    "robot_speed_mps",
+    "track_count",
+    "nearest_track_distance",
+    "nearest_track_speed",
+    "nearest_track_uncertainty",
+    "nearest_track_age",
+    "conflict_distance",
+    "conflict_ttc",
+    "tracks_within_2m",
+    "tracks_within_4m",
+    "time_since_decision",
+    "strategy_switches",
+    "action_explore",
+    "action_inspect",
+    "action_wait",
+    "action_yield",
+    "action_pull_aside",
+    "action_reroute",
+    "action_defer",
+    "action_revisit",
+    "action_escalate",
+    "action_stop",
+    "action_duration_s",
+    "action_distance_m",
+    "action_info_gain_m2",
+    "action_risk",
+    "action_priority",
+    "action_feasible",
+    "target_dx_norm",
+    "target_dy_norm",
+    "target_distance_norm",
+    "info_per_meter",
+    "priority_per_meter",
+    "path_0",
+    "path_1",
+    "path_2",
+    "path_3",
+    "path_4",
+    "path_5",
+    "path_6",
+    "path_7",
+    "prev_explore",
+    "prev_inspect",
+    "prev_wait",
+    "prev_yield",
+    "prev_pull_aside",
+    "prev_reroute",
+    "prev_defer",
+    "prev_revisit",
+    "prev_escalate",
+    "prev_stop",
+    "mode_nearest",
+    "mode_info",
+    "mode_risk",
+    "mode_cautious",
+    "missing_track",
+    "missing_target",
+    "is_current_target",
+    "checkpoint_deferrals_for_target",
+    "inspection_remaining_s"
+  ],
+  "reward_weights": {
+    "inspection": 14.0,
+    "information_m2": 0.025,
+    "time_min": 0.35,
+    "distance_m": 0.012,
+    "wait_min": 1.45,
+    "intervention": 5.0,
+    "near_miss": 4.0,
+    "deferral": 0.35,
+    "safety_stop": 2.0,
+    "collision": 150.0
+  },
+  "examples": 11926,
+  "decision_groups": 2250,
+  "counterfactual_rollouts": 11926,
+  "unique_environments": 162,
+  "unique_missions": 162,
+  "jobs": 162,
+  "splits": {
+    "train": 7011,
+    "validation": 1749,
+    "test": 1771,
+    "ood": 1395
+  },
+  "families": {
+    "industrial": 4043,
+    "warehouse": 3998,
+    "construction": 3885
+  },
+  "behaviors": {
+    "hybrid_v51": 1877,
+    "learned_v5": 1988,
+    "learned_v51": 1812,
+    "info_reroute": 1529,
+    "risk_adaptive": 1618,
+    "hybrid": 1550,
+    "exploratory": 1552
+  },
+  "stress": {
+    "none": 6729,
+    "high_humans": 1317,
+    "localization": 1113,
+    "sensor": 848,
+    "blockage": 987,
+    "combined": 932
+  },
+  "actions": {
+    "EXPLORE": 4644,
+    "INSPECT": 1448,
+    "REROUTE": 661,
+    "PULL_ASIDE": 633,
+    "DEFER": 1476,
+    "ESCALATE": 808,
+    "YIELD": 881,
+    "WAIT": 798,
+    "STOP": 516,
+    "REVISIT": 61
+  },
+  "hard_state_examples": 7306,
+  "collisions_in_rollouts": 31,
+  "generation_runtime_s": 2426.1096715927124,
+  "examples_per_second": 4.915688742203778,
+  "config_hash": "3601ebb0b708c3b2b2db1b1d4ad74b5dd2bb15f1bcd6eb724e90d09c026d1cd9",
+  "split_rule": "V5.1 seed ranges 830k/840k/850k/860k are disjoint from V5 final evaluation seeds",
+  "missions_meta": [
+    {
+      "environment_id": "proc-industrial-830076",
+      "mission_id": "proc-industrial-830076-hybrid_v51",
+      "behavior": "hybrid_v51",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 80,
+      "runtime_s": 42.130287647247314,
+      "mission_metrics": {
+        "coverage_final": 0.955301,
+        "checkpoints_inspected": 16,
+        "distance_m": 775.978564,
+        "yield_wait_min": 6.325,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-830000",
+      "mission_id": "proc-warehouse-830000-learned_v5",
+      "behavior": "learned_v5",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 90,
+      "runtime_s": 73.95815658569336,
+      "mission_metrics": {
+        "coverage_final": 1.0,
+        "checkpoints_inspected": 13,
+        "distance_m": 575.825451,
+        "yield_wait_min": 32.491667,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 3
+      }
+    },
+    {
+      "environment_id": "proc-construction-830038",
+      "mission_id": "proc-construction-830038-learned_v51",
+      "behavior": "learned_v51",
+      "split": "train",
+      "stress": "high_humans",
+      "decisions": 14,
+      "rollouts": 90,
+      "runtime_s": 77.75842809677124,
+      "mission_metrics": {
+        "coverage_final": 0.62962,
+        "checkpoints_inspected": 6,
+        "distance_m": 473.605182,
+        "yield_wait_min": 49.975,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-830114",
+      "mission_id": "proc-warehouse-830114-info_reroute",
+      "behavior": "info_reroute",
+      "split": "train",
+      "stress": "localization",
+      "decisions": 14,
+      "rollouts": 78,
+      "runtime_s": 45.6045126914978,
+      "mission_metrics": {
+        "coverage_final": 0.966788,
+        "checkpoints_inspected": 19,
+        "distance_m": 755.738803,
+        "yield_wait_min": 9.283333,
+        "collisions": 0,
+        "interventions": 4,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-construction-830152",
+      "mission_id": "proc-construction-830152-risk_adaptive",
+      "behavior": "risk_adaptive",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 55,
+      "runtime_s": 14.100197792053223,
+      "mission_metrics": {
+        "coverage_final": 0.950942,
+        "checkpoints_inspected": 17,
+        "distance_m": 609.370087,
+        "yield_wait_min": 4.925,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-industrial-830185",
+      "mission_id": "proc-industrial-830185-hybrid",
+      "behavior": "hybrid",
+      "split": "train",
+      "stress": "sensor",
+      "decisions": 14,
+      "rollouts": 53,
+      "runtime_s": 38.10274934768677,
+      "mission_metrics": {
+        "coverage_final": 0.704624,
+        "checkpoints_inspected": 9,
+        "distance_m": 939.994293,
+        "yield_wait_min": 20.841667,
+        "collisions": 0,
+        "interventions": 3,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-830223",
+      "mission_id": "proc-warehouse-830223-exploratory",
+      "behavior": "exploratory",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 82,
+      "runtime_s": 40.12867021560669,
+      "mission_metrics": {
+        "coverage_final": 0.999197,
+        "checkpoints_inspected": 16,
+        "distance_m": 365.430519,
+        "yield_wait_min": 25.416667,
+        "collisions": 0,
+        "interventions": 5,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-construction-830261",
+      "mission_id": "proc-construction-830261-learned_v5",
+      "behavior": "learned_v5",
+      "split": "train",
+      "stress": "blockage",
+      "decisions": 14,
+      "rollouts": 67,
+      "runtime_s": 49.39570593833923,
+      "mission_metrics": {
+        "coverage_final": 0.994786,
+        "checkpoints_inspected": 19,
+        "distance_m": 558.257739,
+        "yield_wait_min": 30.183333,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-industrial-830299",
+      "mission_id": "proc-industrial-830299-learned_v51",
+      "behavior": "learned_v51",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 71,
+      "runtime_s": 37.009652614593506,
+      "mission_metrics": {
+        "coverage_final": 1.0,
+        "checkpoints_inspected": 18,
+        "distance_m": 441.765263,
+        "yield_wait_min": 19.633333,
+        "collisions": 0,
+        "interventions": 3,
+        "near_misses": 4
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-830337",
+      "mission_id": "proc-warehouse-830337-hybrid_v51",
+      "behavior": "hybrid_v51",
+      "split": "train",
+      "stress": "combined",
+      "decisions": 14,
+      "rollouts": 76,
+      "runtime_s": 35.91298222541809,
+      "mission_metrics": {
+        "coverage_final": 0.814112,
+        "checkpoints_inspected": 14,
+        "distance_m": 480.662304,
+        "yield_wait_min": 4.483333,
+        "collisions": 0,
+        "interventions": 8,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-830446",
+      "mission_id": "proc-warehouse-830446-hybrid",
+      "behavior": "hybrid",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 52,
+      "runtime_s": 17.030255794525146,
+      "mission_metrics": {
+        "coverage_final": 0.951988,
+        "checkpoints_inspected": 14,
+        "distance_m": 692.313491,
+        "yield_wait_min": 0.716667,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-construction-830370",
+      "mission_id": "proc-construction-830370-info_reroute",
+      "behavior": "info_reroute",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 75,
+      "runtime_s": 21.423446893692017,
+      "mission_metrics": {
+        "coverage_final": 0.86298,
+        "checkpoints_inspected": 11,
+        "distance_m": 271.544471,
+        "yield_wait_min": 1.516667,
+        "collisions": 0,
+        "interventions": 11,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-construction-830484",
+      "mission_id": "proc-construction-830484-exploratory",
+      "behavior": "exploratory",
+      "split": "train",
+      "stress": "localization",
+      "decisions": 14,
+      "rollouts": 68,
+      "runtime_s": 26.60498809814453,
+      "mission_metrics": {
+        "coverage_final": 0.407231,
+        "checkpoints_inspected": 6,
+        "distance_m": 1944.114731,
+        "yield_wait_min": 2.216667,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-industrial-830522",
+      "mission_id": "proc-industrial-830522-learned_v5",
+      "behavior": "learned_v5",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 70,
+      "runtime_s": 30.613889932632446,
+      "mission_metrics": {
+        "coverage_final": 0.851813,
+        "checkpoints_inspected": 16,
+        "distance_m": 361.367991,
+        "yield_wait_min": 31.7,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-830555",
+      "mission_id": "proc-warehouse-830555-learned_v51",
+      "behavior": "learned_v51",
+      "split": "train",
+      "stress": "sensor",
+      "decisions": 14,
+      "rollouts": 57,
+      "runtime_s": 18.623222827911377,
+      "mission_metrics": {
+        "coverage_final": 0.903207,
+        "checkpoints_inspected": 17,
+        "distance_m": 921.19572,
+        "yield_wait_min": 8.691667,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-industrial-830408",
+      "mission_id": "proc-industrial-830408-risk_adaptive",
+      "behavior": "risk_adaptive",
+      "split": "train",
+      "stress": "high_humans",
+      "decisions": 14,
+      "rollouts": 77,
+      "runtime_s": 62.928672790527344,
+      "mission_metrics": {
+        "coverage_final": 0.798833,
+        "checkpoints_inspected": 13,
+        "distance_m": 397.802401,
+        "yield_wait_min": 32.541667,
+        "collisions": 0,
+        "interventions": 3,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-construction-830593",
+      "mission_id": "proc-construction-830593-hybrid_v51",
+      "behavior": "hybrid_v51",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 70,
+      "runtime_s": 18.284271478652954,
+      "mission_metrics": {
+        "coverage_final": 0.955522,
+        "checkpoints_inspected": 16,
+        "distance_m": 421.894808,
+        "yield_wait_min": 3.491667,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-industrial-830631",
+      "mission_id": "proc-industrial-830631-info_reroute",
+      "behavior": "info_reroute",
+      "split": "train",
+      "stress": "blockage",
+      "decisions": 14,
+      "rollouts": 85,
+      "runtime_s": 34.72950458526611,
+      "mission_metrics": {
+        "coverage_final": 0.989915,
+        "checkpoints_inspected": 15,
+        "distance_m": 557.0077,
+        "yield_wait_min": 4.116667,
+        "collisions": 0,
+        "interventions": 4,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-830669",
+      "mission_id": "proc-warehouse-830669-risk_adaptive",
+      "behavior": "risk_adaptive",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 92,
+      "runtime_s": 56.395137786865234,
+      "mission_metrics": {
+        "coverage_final": 0.997235,
+        "checkpoints_inspected": 13,
+        "distance_m": 775.785113,
+        "yield_wait_min": 24.641667,
+        "collisions": 0,
+        "interventions": 4,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-construction-830707",
+      "mission_id": "proc-construction-830707-hybrid",
+      "behavior": "hybrid",
+      "split": "train",
+      "stress": "combined",
+      "decisions": 14,
+      "rollouts": 52,
+      "runtime_s": 54.61004281044006,
+      "mission_metrics": {
+        "coverage_final": 0.261866,
+        "checkpoints_inspected": 0,
+        "distance_m": 181.92464,
+        "yield_wait_min": 83.6,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 6
+      }
+    },
+    {
+      "environment_id": "proc-industrial-830740",
+      "mission_id": "proc-industrial-830740-exploratory",
+      "behavior": "exploratory",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 74,
+      "runtime_s": 58.54012680053711,
+      "mission_metrics": {
+        "coverage_final": 0.910217,
+        "checkpoints_inspected": 14,
+        "distance_m": 537.375126,
+        "yield_wait_min": 33.825,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-830778",
+      "mission_id": "proc-warehouse-830778-learned_v5",
+      "behavior": "learned_v5",
+      "split": "train",
+      "stress": "high_humans",
+      "decisions": 14,
+      "rollouts": 80,
+      "runtime_s": 60.3633508682251,
+      "mission_metrics": {
+        "coverage_final": 1.0,
+        "checkpoints_inspected": 15,
+        "distance_m": 669.787616,
+        "yield_wait_min": 34.958333,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-construction-830816",
+      "mission_id": "proc-construction-830816-learned_v51",
+      "behavior": "learned_v51",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 103,
+      "runtime_s": 69.15465807914734,
+      "mission_metrics": {
+        "coverage_final": 0.995252,
+        "checkpoints_inspected": 18,
+        "distance_m": 660.963075,
+        "yield_wait_min": 10.7,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-construction-830925",
+      "mission_id": "proc-construction-830925-risk_adaptive",
+      "behavior": "risk_adaptive",
+      "split": "train",
+      "stress": "sensor",
+      "decisions": 14,
+      "rollouts": 30,
+      "runtime_s": 4.418389558792114,
+      "mission_metrics": {
+        "coverage_final": 0.027644,
+        "checkpoints_inspected": 0,
+        "distance_m": 26.678112,
+        "yield_wait_min": 0.0,
+        "collisions": 0,
+        "interventions": 18,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-industrial-830854",
+      "mission_id": "proc-industrial-830854-hybrid_v51",
+      "behavior": "hybrid_v51",
+      "split": "train",
+      "stress": "localization",
+      "decisions": 14,
+      "rollouts": 58,
+      "runtime_s": 17.627456665039062,
+      "mission_metrics": {
+        "coverage_final": 0.840387,
+        "checkpoints_inspected": 16,
+        "distance_m": 396.494717,
+        "yield_wait_min": 1.55,
+        "collisions": 1,
+        "interventions": 2,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-831001",
+      "mission_id": "proc-warehouse-831001-exploratory",
+      "behavior": "exploratory",
+      "split": "train",
+      "stress": "blockage",
+      "decisions": 14,
+      "rollouts": 67,
+      "runtime_s": 18.689704179763794,
+      "mission_metrics": {
+        "coverage_final": 0.974099,
+        "checkpoints_inspected": 19,
+        "distance_m": 481.395657,
+        "yield_wait_min": 1.466667,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-830892",
+      "mission_id": "proc-warehouse-830892-info_reroute",
+      "behavior": "info_reroute",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 64,
+      "runtime_s": 38.43334221839905,
+      "mission_metrics": {
+        "coverage_final": 0.970975,
+        "checkpoints_inspected": 15,
+        "distance_m": 989.469127,
+        "yield_wait_min": 6.216667,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-industrial-830963",
+      "mission_id": "proc-industrial-830963-hybrid",
+      "behavior": "hybrid",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 66,
+      "runtime_s": 31.003849983215332,
+      "mission_metrics": {
+        "coverage_final": 0.76375,
+        "checkpoints_inspected": 13,
+        "distance_m": 375.86269,
+        "yield_wait_min": 44.025,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 3
+      }
+    },
+    {
+      "environment_id": "proc-industrial-831077",
+      "mission_id": "proc-industrial-831077-learned_v51",
+      "behavior": "learned_v51",
+      "split": "train",
+      "stress": "combined",
+      "decisions": 14,
+      "rollouts": 61,
+      "runtime_s": 24.76260781288147,
+      "mission_metrics": {
+        "coverage_final": 0.671257,
+        "checkpoints_inspected": 12,
+        "distance_m": 517.309777,
+        "yield_wait_min": 39.275,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-construction-831039",
+      "mission_id": "proc-construction-831039-learned_v5",
+      "behavior": "learned_v5",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 87,
+      "runtime_s": 40.94635319709778,
+      "mission_metrics": {
+        "coverage_final": 0.945154,
+        "checkpoints_inspected": 16,
+        "distance_m": 443.879413,
+        "yield_wait_min": 28.866667,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-831110",
+      "mission_id": "proc-warehouse-831110-hybrid_v51",
+      "behavior": "hybrid_v51",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 72,
+      "runtime_s": 22.787875175476074,
+      "mission_metrics": {
+        "coverage_final": 0.586187,
+        "checkpoints_inspected": 9,
+        "distance_m": 2067.339627,
+        "yield_wait_min": 2.141667,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-industrial-831186",
+      "mission_id": "proc-industrial-831186-risk_adaptive",
+      "behavior": "risk_adaptive",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 59,
+      "runtime_s": 33.800315380096436,
+      "mission_metrics": {
+        "coverage_final": 0.987069,
+        "checkpoints_inspected": 13,
+        "distance_m": 413.0059,
+        "yield_wait_min": 48.575,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-construction-831148",
+      "mission_id": "proc-construction-831148-info_reroute",
+      "behavior": "info_reroute",
+      "split": "train",
+      "stress": "high_humans",
+      "decisions": 14,
+      "rollouts": 55,
+      "runtime_s": 39.98557901382446,
+      "mission_metrics": {
+        "coverage_final": 0.952959,
+        "checkpoints_inspected": 20,
+        "distance_m": 661.430359,
+        "yield_wait_min": 4.05,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-831224",
+      "mission_id": "proc-warehouse-831224-hybrid",
+      "behavior": "hybrid",
+      "split": "train",
+      "stress": "localization",
+      "decisions": 14,
+      "rollouts": 78,
+      "runtime_s": 58.13213396072388,
+      "mission_metrics": {
+        "coverage_final": 0.971565,
+        "checkpoints_inspected": 15,
+        "distance_m": 376.922407,
+        "yield_wait_min": 6.841667,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-construction-831262",
+      "mission_id": "proc-construction-831262-exploratory",
+      "behavior": "exploratory",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 75,
+      "runtime_s": 48.8795166015625,
+      "mission_metrics": {
+        "coverage_final": 0.270277,
+        "checkpoints_inspected": 6,
+        "distance_m": 104.096781,
+        "yield_wait_min": 68.8,
+        "collisions": 0,
+        "interventions": 5,
+        "near_misses": 4
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-831333",
+      "mission_id": "proc-warehouse-831333-learned_v51",
+      "behavior": "learned_v51",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 66,
+      "runtime_s": 27.50851798057556,
+      "mission_metrics": {
+        "coverage_final": 0.981646,
+        "checkpoints_inspected": 17,
+        "distance_m": 412.36154,
+        "yield_wait_min": 33.483333,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-industrial-831295",
+      "mission_id": "proc-industrial-831295-learned_v5",
+      "behavior": "learned_v5",
+      "split": "train",
+      "stress": "sensor",
+      "decisions": 14,
+      "rollouts": 50,
+      "runtime_s": 71.59586906433105,
+      "mission_metrics": {
+        "coverage_final": 0.142625,
+        "checkpoints_inspected": 2,
+        "distance_m": 82.258791,
+        "yield_wait_min": 80.191667,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-construction-831371",
+      "mission_id": "proc-construction-831371-hybrid_v51",
+      "behavior": "hybrid_v51",
+      "split": "train",
+      "stress": "blockage",
+      "decisions": 14,
+      "rollouts": 98,
+      "runtime_s": 53.33381795883179,
+      "mission_metrics": {
+        "coverage_final": 0.222612,
+        "checkpoints_inspected": 1,
+        "distance_m": 54.120785,
+        "yield_wait_min": 88.216667,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-industrial-831409",
+      "mission_id": "proc-industrial-831409-info_reroute",
+      "behavior": "info_reroute",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 79,
+      "runtime_s": 37.51800227165222,
+      "mission_metrics": {
+        "coverage_final": 0.953913,
+        "checkpoints_inspected": 21,
+        "distance_m": 576.422519,
+        "yield_wait_min": 6.608333,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-831447",
+      "mission_id": "proc-warehouse-831447-risk_adaptive",
+      "behavior": "risk_adaptive",
+      "split": "train",
+      "stress": "combined",
+      "decisions": 14,
+      "rollouts": 82,
+      "runtime_s": 37.645660638809204,
+      "mission_metrics": {
+        "coverage_final": 0.930006,
+        "checkpoints_inspected": 15,
+        "distance_m": 776.813829,
+        "yield_wait_min": 15.608333,
+        "collisions": 0,
+        "interventions": 3,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-831556",
+      "mission_id": "proc-warehouse-831556-learned_v5",
+      "behavior": "learned_v5",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 70,
+      "runtime_s": 35.130455017089844,
+      "mission_metrics": {
+        "coverage_final": 0.978422,
+        "checkpoints_inspected": 19,
+        "distance_m": 544.740511,
+        "yield_wait_min": 15.416667,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-construction-831480",
+      "mission_id": "proc-construction-831480-hybrid",
+      "behavior": "hybrid",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 80,
+      "runtime_s": 64.9664101600647,
+      "mission_metrics": {
+        "coverage_final": 0.949174,
+        "checkpoints_inspected": 15,
+        "distance_m": 759.150302,
+        "yield_wait_min": 11.283333,
+        "collisions": 0,
+        "interventions": 3,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-industrial-831518",
+      "mission_id": "proc-industrial-831518-exploratory",
+      "behavior": "exploratory",
+      "split": "train",
+      "stress": "high_humans",
+      "decisions": 14,
+      "rollouts": 85,
+      "runtime_s": 73.47681593894958,
+      "mission_metrics": {
+        "coverage_final": 0.998635,
+        "checkpoints_inspected": 15,
+        "distance_m": 507.887631,
+        "yield_wait_min": 27.233333,
+        "collisions": 0,
+        "interventions": 4,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-construction-831594",
+      "mission_id": "proc-construction-831594-learned_v51",
+      "behavior": "learned_v51",
+      "split": "train",
+      "stress": "localization",
+      "decisions": 14,
+      "rollouts": 67,
+      "runtime_s": 44.68391180038452,
+      "mission_metrics": {
+        "coverage_final": 0.977278,
+        "checkpoints_inspected": 18,
+        "distance_m": 420.509772,
+        "yield_wait_min": 4.841667,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-831665",
+      "mission_id": "proc-warehouse-831665-info_reroute",
+      "behavior": "info_reroute",
+      "split": "train",
+      "stress": "sensor",
+      "decisions": 14,
+      "rollouts": 57,
+      "runtime_s": 28.209274768829346,
+      "mission_metrics": {
+        "coverage_final": 0.974551,
+        "checkpoints_inspected": 19,
+        "distance_m": 1305.358464,
+        "yield_wait_min": 5.85,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-construction-831703",
+      "mission_id": "proc-construction-831703-risk_adaptive",
+      "behavior": "risk_adaptive",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 65,
+      "runtime_s": 41.09654498100281,
+      "mission_metrics": {
+        "coverage_final": 0.918212,
+        "checkpoints_inspected": 21,
+        "distance_m": 604.955722,
+        "yield_wait_min": 24.175,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-industrial-831632",
+      "mission_id": "proc-industrial-831632-hybrid_v51",
+      "behavior": "hybrid_v51",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 78,
+      "runtime_s": 58.56072449684143,
+      "mission_metrics": {
+        "coverage_final": 0.869798,
+        "checkpoints_inspected": 12,
+        "distance_m": 1450.452281,
+        "yield_wait_min": 8.991667,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-industrial-831741",
+      "mission_id": "proc-industrial-831741-hybrid",
+      "behavior": "hybrid",
+      "split": "train",
+      "stress": "blockage",
+      "decisions": 14,
+      "rollouts": 83,
+      "runtime_s": 26.121245861053467,
+      "mission_metrics": {
+        "coverage_final": 0.983513,
+        "checkpoints_inspected": 20,
+        "distance_m": 736.89132,
+        "yield_wait_min": 14.633333,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-831779",
+      "mission_id": "proc-warehouse-831779-exploratory",
+      "behavior": "exploratory",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 79,
+      "runtime_s": 27.071112394332886,
+      "mission_metrics": {
+        "coverage_final": 0.931742,
+        "checkpoints_inspected": 17,
+        "distance_m": 542.664345,
+        "yield_wait_min": 21.2,
+        "collisions": 0,
+        "interventions": 3,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-construction-831817",
+      "mission_id": "proc-construction-831817-learned_v5",
+      "behavior": "learned_v5",
+      "split": "train",
+      "stress": "combined",
+      "decisions": 14,
+      "rollouts": 82,
+      "runtime_s": 33.91657280921936,
+      "mission_metrics": {
+        "coverage_final": 0.582453,
+        "checkpoints_inspected": 8,
+        "distance_m": 456.624202,
+        "yield_wait_min": 47.233333,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-industrial-831850",
+      "mission_id": "proc-industrial-831850-learned_v51",
+      "behavior": "learned_v51",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 76,
+      "runtime_s": 18.464821815490723,
+      "mission_metrics": {
+        "coverage_final": 0.97447,
+        "checkpoints_inspected": 21,
+        "distance_m": 373.008852,
+        "yield_wait_min": 6.333333,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-construction-831926",
+      "mission_id": "proc-construction-831926-info_reroute",
+      "behavior": "info_reroute",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 70,
+      "runtime_s": 42.071475982666016,
+      "mission_metrics": {
+        "coverage_final": 0.924066,
+        "checkpoints_inspected": 17,
+        "distance_m": 685.344572,
+        "yield_wait_min": 4.591667,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-831888",
+      "mission_id": "proc-warehouse-831888-hybrid_v51",
+      "behavior": "hybrid_v51",
+      "split": "train",
+      "stress": "high_humans",
+      "decisions": 14,
+      "rollouts": 82,
+      "runtime_s": 45.675089597702026,
+      "mission_metrics": {
+        "coverage_final": 0.986135,
+        "checkpoints_inspected": 22,
+        "distance_m": 538.800893,
+        "yield_wait_min": 7.416667,
+        "collisions": 0,
+        "interventions": 5,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-industrial-831964",
+      "mission_id": "proc-industrial-831964-risk_adaptive",
+      "behavior": "risk_adaptive",
+      "split": "train",
+      "stress": "localization",
+      "decisions": 14,
+      "rollouts": 84,
+      "runtime_s": 40.56668496131897,
+      "mission_metrics": {
+        "coverage_final": 0.970467,
+        "checkpoints_inspected": 14,
+        "distance_m": 334.569269,
+        "yield_wait_min": 8.958333,
+        "collisions": 0,
+        "interventions": 3,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-832002",
+      "mission_id": "proc-warehouse-832002-hybrid",
+      "behavior": "hybrid",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 81,
+      "runtime_s": 34.195451498031616,
+      "mission_metrics": {
+        "coverage_final": 0.607807,
+        "checkpoints_inspected": 11,
+        "distance_m": 146.679732,
+        "yield_wait_min": 3.183333,
+        "collisions": 0,
+        "interventions": 9,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-construction-832035",
+      "mission_id": "proc-construction-832035-exploratory",
+      "behavior": "exploratory",
+      "split": "train",
+      "stress": "sensor",
+      "decisions": 14,
+      "rollouts": 62,
+      "runtime_s": 33.63807559013367,
+      "mission_metrics": {
+        "coverage_final": 0.790255,
+        "checkpoints_inspected": 14,
+        "distance_m": 771.385779,
+        "yield_wait_min": 31.233333,
+        "collisions": 0,
+        "interventions": 4,
+        "near_misses": 4
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-832111",
+      "mission_id": "proc-warehouse-832111-learned_v51",
+      "behavior": "learned_v51",
+      "split": "train",
+      "stress": "blockage",
+      "decisions": 14,
+      "rollouts": 46,
+      "runtime_s": 22.563802242279053,
+      "mission_metrics": {
+        "coverage_final": 0.85524,
+        "checkpoints_inspected": 11,
+        "distance_m": 704.011363,
+        "yield_wait_min": 43.566667,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-industrial-832073",
+      "mission_id": "proc-industrial-832073-learned_v5",
+      "behavior": "learned_v5",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 88,
+      "runtime_s": 49.00331687927246,
+      "mission_metrics": {
+        "coverage_final": 1.0,
+        "checkpoints_inspected": 10,
+        "distance_m": 381.233203,
+        "yield_wait_min": 53.466667,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 5
+      }
+    },
+    {
+      "environment_id": "proc-construction-832149",
+      "mission_id": "proc-construction-832149-hybrid_v51",
+      "behavior": "hybrid_v51",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 82,
+      "runtime_s": 45.00280261039734,
+      "mission_metrics": {
+        "coverage_final": 0.497317,
+        "checkpoints_inspected": 10,
+        "distance_m": 1458.666593,
+        "yield_wait_min": 14.466667,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-industrial-832187",
+      "mission_id": "proc-industrial-832187-info_reroute",
+      "behavior": "info_reroute",
+      "split": "train",
+      "stress": "combined",
+      "decisions": 14,
+      "rollouts": 67,
+      "runtime_s": 40.39419102668762,
+      "mission_metrics": {
+        "coverage_final": 1.0,
+        "checkpoints_inspected": 19,
+        "distance_m": 220.205114,
+        "yield_wait_min": 37.058333,
+        "collisions": 0,
+        "interventions": 8,
+        "near_misses": 4
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-832220",
+      "mission_id": "proc-warehouse-832220-risk_adaptive",
+      "behavior": "risk_adaptive",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 65,
+      "runtime_s": 14.300791501998901,
+      "mission_metrics": {
+        "coverage_final": 0.989517,
+        "checkpoints_inspected": 20,
+        "distance_m": 399.274757,
+        "yield_wait_min": 8.416667,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-832334",
+      "mission_id": "proc-warehouse-832334-learned_v5",
+      "behavior": "learned_v5",
+      "split": "train",
+      "stress": "localization",
+      "decisions": 14,
+      "rollouts": 70,
+      "runtime_s": 35.4657027721405,
+      "mission_metrics": {
+        "coverage_final": 0.992883,
+        "checkpoints_inspected": 17,
+        "distance_m": 736.23438,
+        "yield_wait_min": 15.45,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-industrial-832296",
+      "mission_id": "proc-industrial-832296-exploratory",
+      "behavior": "exploratory",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 64,
+      "runtime_s": 50.70991086959839,
+      "mission_metrics": {
+        "coverage_final": 0.983478,
+        "checkpoints_inspected": 20,
+        "distance_m": 453.574956,
+        "yield_wait_min": 2.525,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-construction-832258",
+      "mission_id": "proc-construction-832258-hybrid",
+      "behavior": "hybrid",
+      "split": "train",
+      "stress": "high_humans",
+      "decisions": 14,
+      "rollouts": 84,
+      "runtime_s": 76.11399173736572,
+      "mission_metrics": {
+        "coverage_final": 0.874387,
+        "checkpoints_inspected": 12,
+        "distance_m": 1601.455815,
+        "yield_wait_min": 5.425,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-industrial-832405",
+      "mission_id": "proc-industrial-832405-hybrid_v51",
+      "behavior": "hybrid_v51",
+      "split": "train",
+      "stress": "sensor",
+      "decisions": 14,
+      "rollouts": 65,
+      "runtime_s": 47.08426308631897,
+      "mission_metrics": {
+        "coverage_final": 0.683062,
+        "checkpoints_inspected": 12,
+        "distance_m": 612.889496,
+        "yield_wait_min": 25.516667,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 3
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-832443",
+      "mission_id": "proc-warehouse-832443-info_reroute",
+      "behavior": "info_reroute",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 84,
+      "runtime_s": 29.66955852508545,
+      "mission_metrics": {
+        "coverage_final": 0.991304,
+        "checkpoints_inspected": 17,
+        "distance_m": 619.571853,
+        "yield_wait_min": 3.008333,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-construction-832372",
+      "mission_id": "proc-construction-832372-learned_v51",
+      "behavior": "learned_v51",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 77,
+      "runtime_s": 56.21930122375488,
+      "mission_metrics": {
+        "coverage_final": 0.446143,
+        "checkpoints_inspected": 7,
+        "distance_m": 288.599376,
+        "yield_wait_min": 66.458333,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-industrial-832519",
+      "mission_id": "proc-industrial-832519-hybrid",
+      "behavior": "hybrid",
+      "split": "train",
+      "stress": "none",
+      "decisions": 12,
+      "rollouts": 47,
+      "runtime_s": 12.087649822235107,
+      "mission_metrics": {
+        "coverage_final": 0.993011,
+        "checkpoints_inspected": 14,
+        "distance_m": 385.798609,
+        "yield_wait_min": 0.541667,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-construction-832481",
+      "mission_id": "proc-construction-832481-risk_adaptive",
+      "behavior": "risk_adaptive",
+      "split": "train",
+      "stress": "blockage",
+      "decisions": 14,
+      "rollouts": 79,
+      "runtime_s": 39.49732947349548,
+      "mission_metrics": {
+        "coverage_final": 0.654783,
+        "checkpoints_inspected": 11,
+        "distance_m": 441.194114,
+        "yield_wait_min": 36.475,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-832557",
+      "mission_id": "proc-warehouse-832557-exploratory",
+      "behavior": "exploratory",
+      "split": "train",
+      "stress": "combined",
+      "decisions": 14,
+      "rollouts": 89,
+      "runtime_s": 31.774168014526367,
+      "mission_metrics": {
+        "coverage_final": 1.0,
+        "checkpoints_inspected": 15,
+        "distance_m": 979.709613,
+        "yield_wait_min": 20.208333,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-832666",
+      "mission_id": "proc-warehouse-832666-hybrid_v51",
+      "behavior": "hybrid_v51",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 71,
+      "runtime_s": 31.712929010391235,
+      "mission_metrics": {
+        "coverage_final": 1.0,
+        "checkpoints_inspected": 15,
+        "distance_m": 1152.995353,
+        "yield_wait_min": 11.275,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-construction-832590",
+      "mission_id": "proc-construction-832590-learned_v5",
+      "behavior": "learned_v5",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 80,
+      "runtime_s": 46.81189513206482,
+      "mission_metrics": {
+        "coverage_final": 0.62463,
+        "checkpoints_inspected": 8,
+        "distance_m": 341.910502,
+        "yield_wait_min": 58.833333,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-industrial-832742",
+      "mission_id": "proc-industrial-832742-risk_adaptive",
+      "behavior": "risk_adaptive",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 65,
+      "runtime_s": 22.518853187561035,
+      "mission_metrics": {
+        "coverage_final": 0.988654,
+        "checkpoints_inspected": 17,
+        "distance_m": 500.624932,
+        "yield_wait_min": 0.75,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-construction-832704",
+      "mission_id": "proc-construction-832704-info_reroute",
+      "behavior": "info_reroute",
+      "split": "train",
+      "stress": "localization",
+      "decisions": 14,
+      "rollouts": 94,
+      "runtime_s": 43.50423860549927,
+      "mission_metrics": {
+        "coverage_final": 0.952854,
+        "checkpoints_inspected": 19,
+        "distance_m": 1111.459805,
+        "yield_wait_min": 8.966667,
+        "collisions": 0,
+        "interventions": 3,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-industrial-832628",
+      "mission_id": "proc-industrial-832628-learned_v51",
+      "behavior": "learned_v51",
+      "split": "train",
+      "stress": "high_humans",
+      "decisions": 14,
+      "rollouts": 94,
+      "runtime_s": 88.31917095184326,
+      "mission_metrics": {
+        "coverage_final": 1.0,
+        "checkpoints_inspected": 16,
+        "distance_m": 138.652041,
+        "yield_wait_min": 44.95,
+        "collisions": 0,
+        "interventions": 5,
+        "near_misses": 3
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-832775",
+      "mission_id": "proc-warehouse-832775-hybrid",
+      "behavior": "hybrid",
+      "split": "train",
+      "stress": "sensor",
+      "decisions": 14,
+      "rollouts": 80,
+      "runtime_s": 35.72076177597046,
+      "mission_metrics": {
+        "coverage_final": 0.857517,
+        "checkpoints_inspected": 16,
+        "distance_m": 1013.513395,
+        "yield_wait_min": 9.725,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-construction-832813",
+      "mission_id": "proc-construction-832813-exploratory",
+      "behavior": "exploratory",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 70,
+      "runtime_s": 34.67047357559204,
+      "mission_metrics": {
+        "coverage_final": 0.446991,
+        "checkpoints_inspected": 8,
+        "distance_m": 223.379362,
+        "yield_wait_min": 15.466667,
+        "collisions": 1,
+        "interventions": 1,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-industrial-832851",
+      "mission_id": "proc-industrial-832851-learned_v5",
+      "behavior": "learned_v5",
+      "split": "train",
+      "stress": "blockage",
+      "decisions": 14,
+      "rollouts": 81,
+      "runtime_s": 40.3129940032959,
+      "mission_metrics": {
+        "coverage_final": 0.954545,
+        "checkpoints_inspected": 17,
+        "distance_m": 503.68143,
+        "yield_wait_min": 6.866667,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-832889",
+      "mission_id": "proc-warehouse-832889-learned_v51",
+      "behavior": "learned_v51",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 77,
+      "runtime_s": 40.624760150909424,
+      "mission_metrics": {
+        "coverage_final": 0.95402,
+        "checkpoints_inspected": 18,
+        "distance_m": 362.815214,
+        "yield_wait_min": 13.466667,
+        "collisions": 0,
+        "interventions": 4,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-construction-832927",
+      "mission_id": "proc-construction-832927-hybrid_v51",
+      "behavior": "hybrid_v51",
+      "split": "train",
+      "stress": "combined",
+      "decisions": 14,
+      "rollouts": 69,
+      "runtime_s": 47.00359106063843,
+      "mission_metrics": {
+        "coverage_final": 0.438773,
+        "checkpoints_inspected": 10,
+        "distance_m": 405.427424,
+        "yield_wait_min": 33.258333,
+        "collisions": 1,
+        "interventions": 4,
+        "near_misses": 5
+      }
+    },
+    {
+      "environment_id": "proc-industrial-832960",
+      "mission_id": "proc-industrial-832960-info_reroute",
+      "behavior": "info_reroute",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 62,
+      "runtime_s": 43.893954038619995,
+      "mission_metrics": {
+        "coverage_final": 0.863144,
+        "checkpoints_inspected": 19,
+        "distance_m": 657.354181,
+        "yield_wait_min": 2.658333,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-832998",
+      "mission_id": "proc-warehouse-832998-risk_adaptive",
+      "behavior": "risk_adaptive",
+      "split": "train",
+      "stress": "high_humans",
+      "decisions": 14,
+      "rollouts": 81,
+      "runtime_s": 51.993961572647095,
+      "mission_metrics": {
+        "coverage_final": 0.992391,
+        "checkpoints_inspected": 14,
+        "distance_m": 982.139204,
+        "yield_wait_min": 13.15,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-construction-833036",
+      "mission_id": "proc-construction-833036-hybrid",
+      "behavior": "hybrid",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 80,
+      "runtime_s": 53.177063941955566,
+      "mission_metrics": {
+        "coverage_final": 0.926786,
+        "checkpoints_inspected": 18,
+        "distance_m": 718.194533,
+        "yield_wait_min": 32.991667,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-construction-833145",
+      "mission_id": "proc-construction-833145-learned_v51",
+      "behavior": "learned_v51",
+      "split": "train",
+      "stress": "sensor",
+      "decisions": 14,
+      "rollouts": 60,
+      "runtime_s": 31.688115119934082,
+      "mission_metrics": {
+        "coverage_final": 0.820108,
+        "checkpoints_inspected": 14,
+        "distance_m": 825.985277,
+        "yield_wait_min": 34.958333,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-industrial-833074",
+      "mission_id": "proc-industrial-833074-exploratory",
+      "behavior": "exploratory",
+      "split": "train",
+      "stress": "localization",
+      "decisions": 14,
+      "rollouts": 89,
+      "runtime_s": 47.35414791107178,
+      "mission_metrics": {
+        "coverage_final": 0.70368,
+        "checkpoints_inspected": 16,
+        "distance_m": 267.885112,
+        "yield_wait_min": 37.7,
+        "collisions": 0,
+        "interventions": 3,
+        "near_misses": 3
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-833112",
+      "mission_id": "proc-warehouse-833112-learned_v5",
+      "behavior": "learned_v5",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 77,
+      "runtime_s": 57.46631360054016,
+      "mission_metrics": {
+        "coverage_final": 0.99648,
+        "checkpoints_inspected": 7,
+        "distance_m": 709.328643,
+        "yield_wait_min": 34.766667,
+        "collisions": 0,
+        "interventions": 3,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-industrial-833183",
+      "mission_id": "proc-industrial-833183-hybrid_v51",
+      "behavior": "hybrid_v51",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 82,
+      "runtime_s": 32.205933570861816,
+      "mission_metrics": {
+        "coverage_final": 0.992077,
+        "checkpoints_inspected": 19,
+        "distance_m": 470.753951,
+        "yield_wait_min": 7.533333,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-833221",
+      "mission_id": "proc-warehouse-833221-info_reroute",
+      "behavior": "info_reroute",
+      "split": "train",
+      "stress": "blockage",
+      "decisions": 14,
+      "rollouts": 68,
+      "runtime_s": 34.417685747146606,
+      "mission_metrics": {
+        "coverage_final": 0.975524,
+        "checkpoints_inspected": 18,
+        "distance_m": 1274.205309,
+        "yield_wait_min": 18.075,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-construction-833259",
+      "mission_id": "proc-construction-833259-risk_adaptive",
+      "behavior": "risk_adaptive",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 66,
+      "runtime_s": 22.393049240112305,
+      "mission_metrics": {
+        "coverage_final": 0.996058,
+        "checkpoints_inspected": 21,
+        "distance_m": 528.150526,
+        "yield_wait_min": 7.325,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-industrial-833297",
+      "mission_id": "proc-industrial-833297-hybrid",
+      "behavior": "hybrid",
+      "split": "train",
+      "stress": "combined",
+      "decisions": 14,
+      "rollouts": 69,
+      "runtime_s": 25.624645233154297,
+      "mission_metrics": {
+        "coverage_final": 0.796203,
+        "checkpoints_inspected": 17,
+        "distance_m": 527.662897,
+        "yield_wait_min": 35.458333,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-industrial-833406",
+      "mission_id": "proc-industrial-833406-learned_v51",
+      "behavior": "learned_v51",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 76,
+      "runtime_s": 16.27351665496826,
+      "mission_metrics": {
+        "coverage_final": 0.997453,
+        "checkpoints_inspected": 21,
+        "distance_m": 451.501856,
+        "yield_wait_min": 3.308333,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-833330",
+      "mission_id": "proc-warehouse-833330-exploratory",
+      "behavior": "exploratory",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 80,
+      "runtime_s": 43.45273518562317,
+      "mission_metrics": {
+        "coverage_final": 0.887211,
+        "checkpoints_inspected": 14,
+        "distance_m": 296.250261,
+        "yield_wait_min": 15.45,
+        "collisions": 1,
+        "interventions": 3,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-833444",
+      "mission_id": "proc-warehouse-833444-hybrid_v51",
+      "behavior": "hybrid_v51",
+      "split": "train",
+      "stress": "localization",
+      "decisions": 14,
+      "rollouts": 88,
+      "runtime_s": 28.208181142807007,
+      "mission_metrics": {
+        "coverage_final": 0.967087,
+        "checkpoints_inspected": 21,
+        "distance_m": 449.274258,
+        "yield_wait_min": 7.066667,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-construction-833482",
+      "mission_id": "proc-construction-833482-info_reroute",
+      "behavior": "info_reroute",
+      "split": "train",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 47,
+      "runtime_s": 12.673342943191528,
+      "mission_metrics": {
+        "coverage_final": 0.953418,
+        "checkpoints_inspected": 20,
+        "distance_m": 1016.153486,
+        "yield_wait_min": 1.558333,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-industrial-833515",
+      "mission_id": "proc-industrial-833515-risk_adaptive",
+      "behavior": "risk_adaptive",
+      "split": "train",
+      "stress": "sensor",
+      "decisions": 14,
+      "rollouts": 67,
+      "runtime_s": 26.019352197647095,
+      "mission_metrics": {
+        "coverage_final": 0.998117,
+        "checkpoints_inspected": 16,
+        "distance_m": 507.627675,
+        "yield_wait_min": 7.341667,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-construction-833368",
+      "mission_id": "proc-construction-833368-learned_v5",
+      "behavior": "learned_v5",
+      "split": "train",
+      "stress": "high_humans",
+      "decisions": 14,
+      "rollouts": 86,
+      "runtime_s": 95.74655389785767,
+      "mission_metrics": {
+        "coverage_final": 0.462149,
+        "checkpoints_inspected": 9,
+        "distance_m": 323.126878,
+        "yield_wait_min": 47.366667,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-840000",
+      "mission_id": "proc-warehouse-840000-learned_v5",
+      "behavior": "learned_v5",
+      "split": "validation",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 81,
+      "runtime_s": 40.71896433830261,
+      "mission_metrics": {
+        "coverage_final": 0.981381,
+        "checkpoints_inspected": 20,
+        "distance_m": 595.293398,
+        "yield_wait_min": 21.825,
+        "collisions": 0,
+        "interventions": 4,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-840114",
+      "mission_id": "proc-warehouse-840114-info_reroute",
+      "behavior": "info_reroute",
+      "split": "validation",
+      "stress": "localization",
+      "decisions": 14,
+      "rollouts": 71,
+      "runtime_s": 28.922194719314575,
+      "mission_metrics": {
+        "coverage_final": 0.994306,
+        "checkpoints_inspected": 17,
+        "distance_m": 637.681683,
+        "yield_wait_min": 3.8,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-construction-840038",
+      "mission_id": "proc-construction-840038-learned_v51",
+      "behavior": "learned_v51",
+      "split": "validation",
+      "stress": "high_humans",
+      "decisions": 14,
+      "rollouts": 80,
+      "runtime_s": 60.535316467285156,
+      "mission_metrics": {
+        "coverage_final": 0.877775,
+        "checkpoints_inspected": 18,
+        "distance_m": 573.976093,
+        "yield_wait_min": 12.758333,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-industrial-840076",
+      "mission_id": "proc-industrial-840076-hybrid_v51",
+      "behavior": "hybrid_v51",
+      "split": "validation",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 82,
+      "runtime_s": 43.286723375320435,
+      "mission_metrics": {
+        "coverage_final": 0.758765,
+        "checkpoints_inspected": 9,
+        "distance_m": 650.434262,
+        "yield_wait_min": 40.758333,
+        "collisions": 0,
+        "interventions": 3,
+        "near_misses": 7
+      }
+    },
+    {
+      "environment_id": "proc-construction-840152",
+      "mission_id": "proc-construction-840152-risk_adaptive",
+      "behavior": "risk_adaptive",
+      "split": "validation",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 59,
+      "runtime_s": 35.24233388900757,
+      "mission_metrics": {
+        "coverage_final": 0.503641,
+        "checkpoints_inspected": 7,
+        "distance_m": 1296.601821,
+        "yield_wait_min": 14.5,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-industrial-840185",
+      "mission_id": "proc-industrial-840185-hybrid",
+      "behavior": "hybrid",
+      "split": "validation",
+      "stress": "sensor",
+      "decisions": 14,
+      "rollouts": 95,
+      "runtime_s": 40.430333614349365,
+      "mission_metrics": {
+        "coverage_final": 1.0,
+        "checkpoints_inspected": 21,
+        "distance_m": 528.961357,
+        "yield_wait_min": 29.575,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-840223",
+      "mission_id": "proc-warehouse-840223-exploratory",
+      "behavior": "exploratory",
+      "split": "validation",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 77,
+      "runtime_s": 46.69796824455261,
+      "mission_metrics": {
+        "coverage_final": 0.931954,
+        "checkpoints_inspected": 18,
+        "distance_m": 434.34844,
+        "yield_wait_min": 23.533333,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-construction-840261",
+      "mission_id": "proc-construction-840261-learned_v5",
+      "behavior": "learned_v5",
+      "split": "validation",
+      "stress": "blockage",
+      "decisions": 14,
+      "rollouts": 88,
+      "runtime_s": 54.353288650512695,
+      "mission_metrics": {
+        "coverage_final": 0.834268,
+        "checkpoints_inspected": 12,
+        "distance_m": 388.243185,
+        "yield_wait_min": 50.216667,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-840337",
+      "mission_id": "proc-warehouse-840337-hybrid_v51",
+      "behavior": "hybrid_v51",
+      "split": "validation",
+      "stress": "combined",
+      "decisions": 14,
+      "rollouts": 60,
+      "runtime_s": 44.81785011291504,
+      "mission_metrics": {
+        "coverage_final": 0.647763,
+        "checkpoints_inspected": 9,
+        "distance_m": 1001.005974,
+        "yield_wait_min": 22.025,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-industrial-840299",
+      "mission_id": "proc-industrial-840299-learned_v51",
+      "behavior": "learned_v51",
+      "split": "validation",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 80,
+      "runtime_s": 53.29981517791748,
+      "mission_metrics": {
+        "coverage_final": 1.0,
+        "checkpoints_inspected": 14,
+        "distance_m": 100.047354,
+        "yield_wait_min": 3.425,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-construction-840370",
+      "mission_id": "proc-construction-840370-info_reroute",
+      "behavior": "info_reroute",
+      "split": "validation",
+      "stress": "none",
+      "decisions": 11,
+      "rollouts": 34,
+      "runtime_s": 17.51666498184204,
+      "mission_metrics": {
+        "coverage_final": 0.486004,
+        "checkpoints_inspected": 7,
+        "distance_m": 392.413046,
+        "yield_wait_min": 3.533333,
+        "collisions": 1,
+        "interventions": 1,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-840446",
+      "mission_id": "proc-warehouse-840446-hybrid",
+      "behavior": "hybrid",
+      "split": "validation",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 89,
+      "runtime_s": 33.88953137397766,
+      "mission_metrics": {
+        "coverage_final": 1.0,
+        "checkpoints_inspected": 17,
+        "distance_m": 513.806975,
+        "yield_wait_min": 3.075,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-construction-840484",
+      "mission_id": "proc-construction-840484-exploratory",
+      "behavior": "exploratory",
+      "split": "validation",
+      "stress": "localization",
+      "decisions": 14,
+      "rollouts": 47,
+      "runtime_s": 33.79109740257263,
+      "mission_metrics": {
+        "coverage_final": 0.614645,
+        "checkpoints_inspected": 12,
+        "distance_m": 1965.68788,
+        "yield_wait_min": 3.875,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-industrial-840408",
+      "mission_id": "proc-industrial-840408-risk_adaptive",
+      "behavior": "risk_adaptive",
+      "split": "validation",
+      "stress": "high_humans",
+      "decisions": 14,
+      "rollouts": 84,
+      "runtime_s": 55.11017155647278,
+      "mission_metrics": {
+        "coverage_final": 0.826514,
+        "checkpoints_inspected": 15,
+        "distance_m": 466.867622,
+        "yield_wait_min": 25.175,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-840555",
+      "mission_id": "proc-warehouse-840555-learned_v51",
+      "behavior": "learned_v51",
+      "split": "validation",
+      "stress": "sensor",
+      "decisions": 14,
+      "rollouts": 41,
+      "runtime_s": 20.834505558013916,
+      "mission_metrics": {
+        "coverage_final": 0.716242,
+        "checkpoints_inspected": 11,
+        "distance_m": 842.716798,
+        "yield_wait_min": 29.666667,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-construction-840593",
+      "mission_id": "proc-construction-840593-hybrid_v51",
+      "behavior": "hybrid_v51",
+      "split": "validation",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 63,
+      "runtime_s": 43.643309116363525,
+      "mission_metrics": {
+        "coverage_final": 0.792576,
+        "checkpoints_inspected": 14,
+        "distance_m": 565.722759,
+        "yield_wait_min": 36.4,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-industrial-840631",
+      "mission_id": "proc-industrial-840631-info_reroute",
+      "behavior": "info_reroute",
+      "split": "validation",
+      "stress": "blockage",
+      "decisions": 14,
+      "rollouts": 73,
+      "runtime_s": 31.8910973072052,
+      "mission_metrics": {
+        "coverage_final": 0.999445,
+        "checkpoints_inspected": 18,
+        "distance_m": 1651.583438,
+        "yield_wait_min": 2.65,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-industrial-840522",
+      "mission_id": "proc-industrial-840522-learned_v5",
+      "behavior": "learned_v5",
+      "split": "validation",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 78,
+      "runtime_s": 59.41809272766113,
+      "mission_metrics": {
+        "coverage_final": 0.99973,
+        "checkpoints_inspected": 11,
+        "distance_m": 484.43799,
+        "yield_wait_min": 36.091667,
+        "collisions": 0,
+        "interventions": 3,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-840669",
+      "mission_id": "proc-warehouse-840669-risk_adaptive",
+      "behavior": "risk_adaptive",
+      "split": "validation",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 80,
+      "runtime_s": 38.29328393936157,
+      "mission_metrics": {
+        "coverage_final": 0.981789,
+        "checkpoints_inspected": 20,
+        "distance_m": 379.386977,
+        "yield_wait_min": 27.35,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-construction-840707",
+      "mission_id": "proc-construction-840707-hybrid",
+      "behavior": "hybrid",
+      "split": "validation",
+      "stress": "combined",
+      "decisions": 14,
+      "rollouts": 97,
+      "runtime_s": 63.63950967788696,
+      "mission_metrics": {
+        "coverage_final": 0.432921,
+        "checkpoints_inspected": 9,
+        "distance_m": 476.851768,
+        "yield_wait_min": 35.95,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 4
+      }
+    },
+    {
+      "environment_id": "proc-industrial-840740",
+      "mission_id": "proc-industrial-840740-exploratory",
+      "behavior": "exploratory",
+      "split": "validation",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 86,
+      "runtime_s": 57.600409269332886,
+      "mission_metrics": {
+        "coverage_final": 0.880234,
+        "checkpoints_inspected": 11,
+        "distance_m": 482.608325,
+        "yield_wait_min": 45.833333,
+        "collisions": 0,
+        "interventions": 5,
+        "near_misses": 3
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-840778",
+      "mission_id": "proc-warehouse-840778-learned_v5",
+      "behavior": "learned_v5",
+      "split": "validation",
+      "stress": "high_humans",
+      "decisions": 14,
+      "rollouts": 81,
+      "runtime_s": 53.39570736885071,
+      "mission_metrics": {
+        "coverage_final": 1.0,
+        "checkpoints_inspected": 12,
+        "distance_m": 642.945002,
+        "yield_wait_min": 28.233333,
+        "collisions": 0,
+        "interventions": 4,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-industrial-840854",
+      "mission_id": "proc-industrial-840854-hybrid_v51",
+      "behavior": "hybrid_v51",
+      "split": "validation",
+      "stress": "localization",
+      "decisions": 14,
+      "rollouts": 66,
+      "runtime_s": 19.593655109405518,
+      "mission_metrics": {
+        "coverage_final": 0.987992,
+        "checkpoints_inspected": 17,
+        "distance_m": 492.78623,
+        "yield_wait_min": 1.591667,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-construction-840816",
+      "mission_id": "proc-construction-840816-learned_v51",
+      "behavior": "learned_v51",
+      "split": "validation",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 57,
+      "runtime_s": 23.32868003845215,
+      "mission_metrics": {
+        "coverage_final": 0.355171,
+        "checkpoints_inspected": 6,
+        "distance_m": 222.75096,
+        "yield_wait_min": 62.475,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-850000",
+      "mission_id": "proc-warehouse-850000-learned_v5",
+      "behavior": "learned_v5",
+      "split": "test",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 81,
+      "runtime_s": 53.70969319343567,
+      "mission_metrics": {
+        "coverage_final": 0.990877,
+        "checkpoints_inspected": 20,
+        "distance_m": 550.981969,
+        "yield_wait_min": 13.241667,
+        "collisions": 0,
+        "interventions": 3,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-industrial-850076",
+      "mission_id": "proc-industrial-850076-hybrid_v51",
+      "behavior": "hybrid_v51",
+      "split": "test",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 79,
+      "runtime_s": 53.71629357337952,
+      "mission_metrics": {
+        "coverage_final": 0.960141,
+        "checkpoints_inspected": 17,
+        "distance_m": 647.49283,
+        "yield_wait_min": 8.991667,
+        "collisions": 0,
+        "interventions": 3,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-850114",
+      "mission_id": "proc-warehouse-850114-info_reroute",
+      "behavior": "info_reroute",
+      "split": "test",
+      "stress": "localization",
+      "decisions": 1,
+      "rollouts": 2,
+      "runtime_s": 0.6728482246398926,
+      "mission_metrics": {
+        "coverage_final": 0.150072,
+        "checkpoints_inspected": 2,
+        "distance_m": 26.462948,
+        "yield_wait_min": 0.0,
+        "collisions": 1,
+        "interventions": 1,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-construction-850038",
+      "mission_id": "proc-construction-850038-learned_v51",
+      "behavior": "learned_v51",
+      "split": "test",
+      "stress": "high_humans",
+      "decisions": 14,
+      "rollouts": 78,
+      "runtime_s": 66.41562938690186,
+      "mission_metrics": {
+        "coverage_final": 0.996761,
+        "checkpoints_inspected": 14,
+        "distance_m": 577.320303,
+        "yield_wait_min": 38.508333,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-industrial-850185",
+      "mission_id": "proc-industrial-850185-hybrid",
+      "behavior": "hybrid",
+      "split": "test",
+      "stress": "sensor",
+      "decisions": 14,
+      "rollouts": 60,
+      "runtime_s": 12.51929759979248,
+      "mission_metrics": {
+        "coverage_final": 0.476321,
+        "checkpoints_inspected": 6,
+        "distance_m": 433.988919,
+        "yield_wait_min": 1.833333,
+        "collisions": 0,
+        "interventions": 11,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-construction-850261",
+      "mission_id": "proc-construction-850261-learned_v5",
+      "behavior": "learned_v5",
+      "split": "test",
+      "stress": "blockage",
+      "decisions": 14,
+      "rollouts": 75,
+      "runtime_s": 48.1844379901886,
+      "mission_metrics": {
+        "coverage_final": 0.977089,
+        "checkpoints_inspected": 18,
+        "distance_m": 617.589987,
+        "yield_wait_min": 26.591667,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-construction-850152",
+      "mission_id": "proc-construction-850152-risk_adaptive",
+      "behavior": "risk_adaptive",
+      "split": "test",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 85,
+      "runtime_s": 61.50653648376465,
+      "mission_metrics": {
+        "coverage_final": 0.581989,
+        "checkpoints_inspected": 7,
+        "distance_m": 1180.995881,
+        "yield_wait_min": 33.25,
+        "collisions": 0,
+        "interventions": 5,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-850223",
+      "mission_id": "proc-warehouse-850223-exploratory",
+      "behavior": "exploratory",
+      "split": "test",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 78,
+      "runtime_s": 52.91015982627869,
+      "mission_metrics": {
+        "coverage_final": 0.95226,
+        "checkpoints_inspected": 18,
+        "distance_m": 651.537768,
+        "yield_wait_min": 12.491667,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-industrial-850299",
+      "mission_id": "proc-industrial-850299-learned_v51",
+      "behavior": "learned_v51",
+      "split": "test",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 77,
+      "runtime_s": 13.18824291229248,
+      "mission_metrics": {
+        "coverage_final": 0.986479,
+        "checkpoints_inspected": 19,
+        "distance_m": 457.715962,
+        "yield_wait_min": 2.258333,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-850337",
+      "mission_id": "proc-warehouse-850337-hybrid_v51",
+      "behavior": "hybrid_v51",
+      "split": "test",
+      "stress": "combined",
+      "decisions": 14,
+      "rollouts": 69,
+      "runtime_s": 20.878175735473633,
+      "mission_metrics": {
+        "coverage_final": 0.850967,
+        "checkpoints_inspected": 14,
+        "distance_m": 711.872546,
+        "yield_wait_min": 26.775,
+        "collisions": 0,
+        "interventions": 3,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-850446",
+      "mission_id": "proc-warehouse-850446-hybrid",
+      "behavior": "hybrid",
+      "split": "test",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 75,
+      "runtime_s": 34.86213994026184,
+      "mission_metrics": {
+        "coverage_final": 0.847713,
+        "checkpoints_inspected": 17,
+        "distance_m": 761.946254,
+        "yield_wait_min": 16.133333,
+        "collisions": 0,
+        "interventions": 3,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-construction-850370",
+      "mission_id": "proc-construction-850370-info_reroute",
+      "behavior": "info_reroute",
+      "split": "test",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 84,
+      "runtime_s": 36.32615089416504,
+      "mission_metrics": {
+        "coverage_final": 0.991234,
+        "checkpoints_inspected": 22,
+        "distance_m": 980.47878,
+        "yield_wait_min": 5.266667,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-industrial-850408",
+      "mission_id": "proc-industrial-850408-risk_adaptive",
+      "behavior": "risk_adaptive",
+      "split": "test",
+      "stress": "high_humans",
+      "decisions": 14,
+      "rollouts": 92,
+      "runtime_s": 61.14723467826843,
+      "mission_metrics": {
+        "coverage_final": 0.967395,
+        "checkpoints_inspected": 20,
+        "distance_m": 321.847058,
+        "yield_wait_min": 11.166667,
+        "collisions": 0,
+        "interventions": 4,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-construction-850484",
+      "mission_id": "proc-construction-850484-exploratory",
+      "behavior": "exploratory",
+      "split": "test",
+      "stress": "localization",
+      "decisions": 14,
+      "rollouts": 66,
+      "runtime_s": 29.453386783599854,
+      "mission_metrics": {
+        "coverage_final": 0.809739,
+        "checkpoints_inspected": 17,
+        "distance_m": 360.677098,
+        "yield_wait_min": 25.958333,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-industrial-850522",
+      "mission_id": "proc-industrial-850522-learned_v5",
+      "behavior": "learned_v5",
+      "split": "test",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 72,
+      "runtime_s": 37.1970374584198,
+      "mission_metrics": {
+        "coverage_final": 0.974833,
+        "checkpoints_inspected": 19,
+        "distance_m": 482.993677,
+        "yield_wait_min": 16.408333,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-850555",
+      "mission_id": "proc-warehouse-850555-learned_v51",
+      "behavior": "learned_v51",
+      "split": "test",
+      "stress": "sensor",
+      "decisions": 14,
+      "rollouts": 71,
+      "runtime_s": 32.51355957984924,
+      "mission_metrics": {
+        "coverage_final": 0.507263,
+        "checkpoints_inspected": 6,
+        "distance_m": 522.114704,
+        "yield_wait_min": 55.625,
+        "collisions": 0,
+        "interventions": 6,
+        "near_misses": 4
+      }
+    },
+    {
+      "environment_id": "proc-industrial-850631",
+      "mission_id": "proc-industrial-850631-info_reroute",
+      "behavior": "info_reroute",
+      "split": "test",
+      "stress": "blockage",
+      "decisions": 14,
+      "rollouts": 77,
+      "runtime_s": 35.89010739326477,
+      "mission_metrics": {
+        "coverage_final": 0.872613,
+        "checkpoints_inspected": 15,
+        "distance_m": 1351.284494,
+        "yield_wait_min": 5.7,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-construction-850593",
+      "mission_id": "proc-construction-850593-hybrid_v51",
+      "behavior": "hybrid_v51",
+      "split": "test",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 68,
+      "runtime_s": 47.517491579055786,
+      "mission_metrics": {
+        "coverage_final": 0.968175,
+        "checkpoints_inspected": 14,
+        "distance_m": 499.503273,
+        "yield_wait_min": 12.891667,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-construction-850707",
+      "mission_id": "proc-construction-850707-hybrid",
+      "behavior": "hybrid",
+      "split": "test",
+      "stress": "combined",
+      "decisions": 14,
+      "rollouts": 59,
+      "runtime_s": 23.014638662338257,
+      "mission_metrics": {
+        "coverage_final": 0.615151,
+        "checkpoints_inspected": 6,
+        "distance_m": 418.371033,
+        "yield_wait_min": 15.633333,
+        "collisions": 1,
+        "interventions": 6,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-850669",
+      "mission_id": "proc-warehouse-850669-risk_adaptive",
+      "behavior": "risk_adaptive",
+      "split": "test",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 100,
+      "runtime_s": 38.998536109924316,
+      "mission_metrics": {
+        "coverage_final": 0.968697,
+        "checkpoints_inspected": 16,
+        "distance_m": 498.348451,
+        "yield_wait_min": 27.441667,
+        "collisions": 0,
+        "interventions": 3,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-construction-850816",
+      "mission_id": "proc-construction-850816-learned_v51",
+      "behavior": "learned_v51",
+      "split": "test",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 68,
+      "runtime_s": 54.3275089263916,
+      "mission_metrics": {
+        "coverage_final": 0.978947,
+        "checkpoints_inspected": 19,
+        "distance_m": 649.653629,
+        "yield_wait_min": 13.591667,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-industrial-850740",
+      "mission_id": "proc-industrial-850740-exploratory",
+      "behavior": "exploratory",
+      "split": "test",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 80,
+      "runtime_s": 61.23426342010498,
+      "mission_metrics": {
+        "coverage_final": 0.952432,
+        "checkpoints_inspected": 17,
+        "distance_m": 533.208586,
+        "yield_wait_min": 16.966667,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 3
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-850778",
+      "mission_id": "proc-warehouse-850778-learned_v5",
+      "behavior": "learned_v5",
+      "split": "test",
+      "stress": "high_humans",
+      "decisions": 14,
+      "rollouts": 88,
+      "runtime_s": 71.06505751609802,
+      "mission_metrics": {
+        "coverage_final": 1.0,
+        "checkpoints_inspected": 14,
+        "distance_m": 474.844579,
+        "yield_wait_min": 17.116667,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-industrial-850854",
+      "mission_id": "proc-industrial-850854-hybrid_v51",
+      "behavior": "hybrid_v51",
+      "split": "test",
+      "stress": "localization",
+      "decisions": 14,
+      "rollouts": 87,
+      "runtime_s": 42.30075645446777,
+      "mission_metrics": {
+        "coverage_final": 0.997383,
+        "checkpoints_inspected": 14,
+        "distance_m": 750.518649,
+        "yield_wait_min": 21.45,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 3
+      }
+    },
+    {
+      "environment_id": "proc-construction-ood-860038",
+      "mission_id": "proc-construction-ood-860038-learned_v51",
+      "behavior": "learned_v51",
+      "split": "ood",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 86,
+      "runtime_s": 41.27969241142273,
+      "mission_metrics": {
+        "coverage_final": 0.900439,
+        "checkpoints_inspected": 16,
+        "distance_m": 488.027306,
+        "yield_wait_min": 31.65,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 4
+      }
+    },
+    {
+      "environment_id": "proc-industrial-ood-860076",
+      "mission_id": "proc-industrial-ood-860076-hybrid_v51",
+      "behavior": "hybrid_v51",
+      "split": "ood",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 77,
+      "runtime_s": 31.91614866256714,
+      "mission_metrics": {
+        "coverage_final": 0.964987,
+        "checkpoints_inspected": 20,
+        "distance_m": 368.601851,
+        "yield_wait_min": 4.233333,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-ood-860000",
+      "mission_id": "proc-warehouse-ood-860000-learned_v5",
+      "behavior": "learned_v5",
+      "split": "ood",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 94,
+      "runtime_s": 85.00458812713623,
+      "mission_metrics": {
+        "coverage_final": 1.0,
+        "checkpoints_inspected": 9,
+        "distance_m": 108.486753,
+        "yield_wait_min": 40.008333,
+        "collisions": 1,
+        "interventions": 4,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-construction-ood-860152",
+      "mission_id": "proc-construction-ood-860152-risk_adaptive",
+      "behavior": "risk_adaptive",
+      "split": "ood",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 61,
+      "runtime_s": 21.49987816810608,
+      "mission_metrics": {
+        "coverage_final": 0.983367,
+        "checkpoints_inspected": 14,
+        "distance_m": 536.926403,
+        "yield_wait_min": 8.183333,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-ood-860114",
+      "mission_id": "proc-warehouse-ood-860114-info_reroute",
+      "behavior": "info_reroute",
+      "split": "ood",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 78,
+      "runtime_s": 41.57486271858215,
+      "mission_metrics": {
+        "coverage_final": 0.969299,
+        "checkpoints_inspected": 14,
+        "distance_m": 419.997087,
+        "yield_wait_min": 42.266667,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-industrial-ood-860185",
+      "mission_id": "proc-industrial-ood-860185-hybrid",
+      "behavior": "hybrid",
+      "split": "ood",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 78,
+      "runtime_s": 30.651124000549316,
+      "mission_metrics": {
+        "coverage_final": 1.0,
+        "checkpoints_inspected": 14,
+        "distance_m": 1889.336681,
+        "yield_wait_min": 7.95,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-ood-860223",
+      "mission_id": "proc-warehouse-ood-860223-exploratory",
+      "behavior": "exploratory",
+      "split": "ood",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 60,
+      "runtime_s": 12.891582250595093,
+      "mission_metrics": {
+        "coverage_final": 0.974179,
+        "checkpoints_inspected": 21,
+        "distance_m": 785.084979,
+        "yield_wait_min": 0.675,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-ood-860337",
+      "mission_id": "proc-warehouse-ood-860337-hybrid_v51",
+      "behavior": "hybrid_v51",
+      "split": "ood",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 76,
+      "runtime_s": 27.20019793510437,
+      "mission_metrics": {
+        "coverage_final": 0.968819,
+        "checkpoints_inspected": 16,
+        "distance_m": 275.027801,
+        "yield_wait_min": 3.316667,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-construction-ood-860261",
+      "mission_id": "proc-construction-ood-860261-learned_v5",
+      "behavior": "learned_v5",
+      "split": "ood",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 86,
+      "runtime_s": 41.67505621910095,
+      "mission_metrics": {
+        "coverage_final": 1.0,
+        "checkpoints_inspected": 16,
+        "distance_m": 432.802855,
+        "yield_wait_min": 30.941667,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-construction-ood-860370",
+      "mission_id": "proc-construction-ood-860370-info_reroute",
+      "behavior": "info_reroute",
+      "split": "ood",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 66,
+      "runtime_s": 19.39105224609375,
+      "mission_metrics": {
+        "coverage_final": 0.979687,
+        "checkpoints_inspected": 22,
+        "distance_m": 761.588238,
+        "yield_wait_min": 1.991667,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-industrial-ood-860299",
+      "mission_id": "proc-industrial-ood-860299-learned_v51",
+      "behavior": "learned_v51",
+      "split": "ood",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 80,
+      "runtime_s": 66.56945776939392,
+      "mission_metrics": {
+        "coverage_final": 0.757862,
+        "checkpoints_inspected": 6,
+        "distance_m": 46.256155,
+        "yield_wait_min": 70.258333,
+        "collisions": 0,
+        "interventions": 14,
+        "near_misses": 2
+      }
+    },
+    {
+      "environment_id": "proc-industrial-ood-860408",
+      "mission_id": "proc-industrial-ood-860408-risk_adaptive",
+      "behavior": "risk_adaptive",
+      "split": "ood",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 90,
+      "runtime_s": 42.98431897163391,
+      "mission_metrics": {
+        "coverage_final": 0.992076,
+        "checkpoints_inspected": 20,
+        "distance_m": 341.767889,
+        "yield_wait_min": 5.716667,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-ood-860446",
+      "mission_id": "proc-warehouse-ood-860446-hybrid",
+      "behavior": "hybrid",
+      "split": "ood",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 92,
+      "runtime_s": 37.675443172454834,
+      "mission_metrics": {
+        "coverage_final": 0.847507,
+        "checkpoints_inspected": 12,
+        "distance_m": 991.638626,
+        "yield_wait_min": 27.2,
+        "collisions": 0,
+        "interventions": 0,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-construction-ood-860484",
+      "mission_id": "proc-construction-ood-860484-exploratory",
+      "behavior": "exploratory",
+      "split": "ood",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 74,
+      "runtime_s": 32.73481869697571,
+      "mission_metrics": {
+        "coverage_final": 0.999265,
+        "checkpoints_inspected": 20,
+        "distance_m": 495.586987,
+        "yield_wait_min": 7.633333,
+        "collisions": 0,
+        "interventions": 2,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-warehouse-ood-860555",
+      "mission_id": "proc-warehouse-ood-860555-learned_v51",
+      "behavior": "learned_v51",
+      "split": "ood",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 73,
+      "runtime_s": 14.204578638076782,
+      "mission_metrics": {
+        "coverage_final": 0.986688,
+        "checkpoints_inspected": 16,
+        "distance_m": 314.502335,
+        "yield_wait_min": 11.141667,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-industrial-ood-860522",
+      "mission_id": "proc-industrial-ood-860522-learned_v5",
+      "behavior": "learned_v5",
+      "split": "ood",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 86,
+      "runtime_s": 27.200074911117554,
+      "mission_metrics": {
+        "coverage_final": 0.998578,
+        "checkpoints_inspected": 22,
+        "distance_m": 440.058218,
+        "yield_wait_min": 6.508333,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 0
+      }
+    },
+    {
+      "environment_id": "proc-construction-ood-860593",
+      "mission_id": "proc-construction-ood-860593-hybrid_v51",
+      "behavior": "hybrid_v51",
+      "split": "ood",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 79,
+      "runtime_s": 20.330662488937378,
+      "mission_metrics": {
+        "coverage_final": 0.951865,
+        "checkpoints_inspected": 16,
+        "distance_m": 371.307346,
+        "yield_wait_min": 7.808333,
+        "collisions": 0,
+        "interventions": 5,
+        "near_misses": 1
+      }
+    },
+    {
+      "environment_id": "proc-industrial-ood-860631",
+      "mission_id": "proc-industrial-ood-860631-info_reroute",
+      "behavior": "info_reroute",
+      "split": "ood",
+      "stress": "none",
+      "decisions": 14,
+      "rollouts": 59,
+      "runtime_s": 21.96489715576172,
+      "mission_metrics": {
+        "coverage_final": 0.962119,
+        "checkpoints_inspected": 14,
+        "distance_m": 703.095638,
+        "yield_wait_min": 40.366667,
+        "collisions": 0,
+        "interventions": 1,
+        "near_misses": 2
+      }
+    }
+  ]
+}

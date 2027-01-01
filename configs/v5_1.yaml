@@ -1,0 +1,38 @@
+dataset_v51:
+  missions_by_split:
+    train: 96
+    validation: 24
+    test: 24
+    ood: 18
+  mission:
+    mission_minutes: 90
+    horizon_s: 240
+    max_decisions: 14
+  workers: 3
+  shard_missions: 10
+  v5_checkpoint: checkpoints/v5/best_model.pt
+  v51_checkpoint: null
+training_v51:
+  epochs: 80
+  batch_size: 1024
+  learning_rate: 0.0008
+  weight_decay: 0.0001
+  ranking_weight: 0.75
+  hidden: [256, 256, 128]
+  seed: 20270101
+  label_clip: [-40, 50]
+  clip_z: 6.0
+  selection: regret
+  old_train_weight: 0.0
+  new_train_weight: 1.0
+  controller:
+    wait_penalty: 0.75
+    fallback_z: 50.0
+evaluation_v51:
+  workers: 3
+  validation_procedural_per_family: 6
+  validation_stress_per_family: 2
+  final_original_replications: 4
+  final_procedural_per_family: 6
+  final_ood_per_family: 4
+  final_stress_per_family: 2

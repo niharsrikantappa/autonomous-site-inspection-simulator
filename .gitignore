@@ -11,3 +11,5 @@ checkpoints/v5/smoke_model.pt
 checkpoints/v5/ablation-*.pt
 results/v5/evaluation-shards/
 checkpoints/v5/model_v1.pt
+datasets/v5_1/shards/
+results/v5_1/*-evaluation-shards/

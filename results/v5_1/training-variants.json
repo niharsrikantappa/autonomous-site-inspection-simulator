@@ -1,0 +1,1688 @@
+{
+  "new_only": {
+    "checkpoint": "/home/hatch/workspace/github/niharsrikantappa/autonomous-site-inspection-simulator/checkpoints/v5_1/new_only.pt",
+    "parameters": 121345,
+    "input_dim": 85,
+    "hidden": [
+      256,
+      256,
+      128
+    ],
+    "best_epoch": 4,
+    "epochs_run": 12,
+    "training_seconds": 6.078033924102783,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 12.678331949829529,
+        "validation_mse": 10.170499654076485
+      },
+      {
+        "epoch": 2,
+        "train_loss": 12.55098650530629,
+        "validation_mse": 9.684614368942414
+      },
+      {
+        "epoch": 3,
+        "train_loss": 12.368353759761272,
+        "validation_mse": 9.440188636844821
+      },
+      {
+        "epoch": 4,
+        "train_loss": 12.082244969896983,
+        "validation_mse": 8.837646146925156
+      },
+      {
+        "epoch": 5,
+        "train_loss": 11.675216469814359,
+        "validation_mse": 8.856259487944424
+      },
+      {
+        "epoch": 6,
+        "train_loss": 11.227288605125905,
+        "validation_mse": 8.889617285070278
+      },
+      {
+        "epoch": 7,
+        "train_loss": 10.744760406661724,
+        "validation_mse": 8.972919552057292
+      },
+      {
+        "epoch": 8,
+        "train_loss": 10.570934568385292,
+        "validation_mse": 9.484686408976746
+      },
+      {
+        "epoch": 9,
+        "train_loss": 10.421295387465031,
+        "validation_mse": 9.174842222803838
+      },
+      {
+        "epoch": 10,
+        "train_loss": 10.282844924328247,
+        "validation_mse": 8.855416054847206
+      },
+      {
+        "epoch": 11,
+        "train_loss": 10.195180851592603,
+        "validation_mse": 8.97145993092507
+      },
+      {
+        "epoch": 12,
+        "train_loss": 10.090769374375675,
+        "validation_mse": 9.146411513487912
+      }
+    ],
+    "train_rows": 7011,
+    "validation_rows": 1749,
+    "test_rows": 1771,
+    "metrics": {
+      "train": {
+        "mae": 11.60698127746582,
+        "rmse": 15.290278434753418,
+        "bias": -4.398721218109131,
+        "correlation": 0.381786133392806,
+        "decision_groups": 1342,
+        "pairwise_ranking_accuracy": 0.63438414039649,
+        "top_action_agreement": 0.3435171385991058,
+        "mean_decision_regret": 4.984988630545196,
+        "median_decision_regret": 0.4097530240657292,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 814,
+            "mae": 11.525960922241211
+          },
+          "ESCALATE": {
+            "n": 512,
+            "mae": 11.425834655761719
+          },
+          "EXPLORE": {
+            "n": 2820,
+            "mae": 11.792049407958984
+          },
+          "INSPECT": {
+            "n": 763,
+            "mae": 13.020048141479492
+          },
+          "PULL_ASIDE": {
+            "n": 370,
+            "mae": 12.522867202758789
+          },
+          "REROUTE": {
+            "n": 385,
+            "mae": 12.220376014709473
+          },
+          "REVISIT": {
+            "n": 27,
+            "mae": 11.903064727783203
+          },
+          "STOP": {
+            "n": 324,
+            "mae": 10.016768455505371
+          },
+          "WAIT": {
+            "n": 472,
+            "mae": 9.907930374145508
+          },
+          "YIELD": {
+            "n": 524,
+            "mae": 10.257339477539062
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 2325,
+            "mae": 10.791566848754883
+          },
+          "industrial": {
+            "n": 2305,
+            "mae": 12.36945629119873
+          },
+          "warehouse": {
+            "n": 2381,
+            "mae": 11.665081024169922
+          }
+        }
+      },
+      "validation": {
+        "mae": 12.876970291137695,
+        "rmse": 18.134782791137695,
+        "bias": -6.002765655517578,
+        "correlation": 0.20341222175901733,
+        "decision_groups": 333,
+        "pairwise_ranking_accuracy": 0.6226415094339622,
+        "top_action_agreement": 0.3633633633633634,
+        "mean_decision_regret": 5.548942533643906,
+        "median_decision_regret": 0.37035052739886787,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 245,
+            "mae": 12.96205997467041
+          },
+          "ESCALATE": {
+            "n": 95,
+            "mae": 11.504210472106934
+          },
+          "EXPLORE": {
+            "n": 635,
+            "mae": 12.105424880981445
+          },
+          "INSPECT": {
+            "n": 235,
+            "mae": 15.099764823913574
+          },
+          "PULL_ASIDE": {
+            "n": 87,
+            "mae": 14.551898002624512
+          },
+          "REROUTE": {
+            "n": 93,
+            "mae": 15.817418098449707
+          },
+          "REVISIT": {
+            "n": 18,
+            "mae": 12.280515670776367
+          },
+          "STOP": {
+            "n": 82,
+            "mae": 12.81151008605957
+          },
+          "WAIT": {
+            "n": 124,
+            "mae": 11.862637519836426
+          },
+          "YIELD": {
+            "n": 135,
+            "mae": 11.39431095123291
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 525,
+            "mae": 12.051478385925293
+          },
+          "industrial": {
+            "n": 644,
+            "mae": 12.785500526428223
+          },
+          "warehouse": {
+            "n": 580,
+            "mae": 13.725746154785156
+          }
+        }
+      },
+      "test": {
+        "mae": 12.357213020324707,
+        "rmse": 17.057737350463867,
+        "bias": -3.7508034706115723,
+        "correlation": 0.3613400394817708,
+        "decision_groups": 323,
+        "pairwise_ranking_accuracy": 0.6104651162790697,
+        "top_action_agreement": 0.30959752321981426,
+        "mean_decision_regret": 5.993250211402863,
+        "median_decision_regret": 0.6592450117712829,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 236,
+            "mae": 13.1089506149292
+          },
+          "ESCALATE": {
+            "n": 129,
+            "mae": 13.590158462524414
+          },
+          "EXPLORE": {
+            "n": 652,
+            "mae": 12.08798885345459
+          },
+          "INSPECT": {
+            "n": 225,
+            "mae": 13.557037353515625
+          },
+          "PULL_ASIDE": {
+            "n": 101,
+            "mae": 11.656595230102539
+          },
+          "REROUTE": {
+            "n": 104,
+            "mae": 12.337519645690918
+          },
+          "REVISIT": {
+            "n": 13,
+            "mae": 17.826173782348633
+          },
+          "STOP": {
+            "n": 62,
+            "mae": 9.326318740844727
+          },
+          "WAIT": {
+            "n": 119,
+            "mae": 10.217243194580078
+          },
+          "YIELD": {
+            "n": 130,
+            "mae": 12.460295677185059
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 583,
+            "mae": 10.328547477722168
+          },
+          "industrial": {
+            "n": 624,
+            "mae": 14.578500747680664
+          },
+          "warehouse": {
+            "n": 564,
+            "mae": 11.996626853942871
+          }
+        }
+      }
+    }
+  },
+  "old025": {
+    "checkpoint": "/home/hatch/workspace/github/niharsrikantappa/autonomous-site-inspection-simulator/checkpoints/v5_1/old025.pt",
+    "parameters": 121345,
+    "input_dim": 85,
+    "hidden": [
+      256,
+      256,
+      128
+    ],
+    "best_epoch": 2,
+    "epochs_run": 10,
+    "training_seconds": 12.1513991355896,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 11.204732505023888,
+        "validation_mse": 9.545987061741267
+      },
+      {
+        "epoch": 2,
+        "train_loss": 10.79937072157438,
+        "validation_mse": 9.339801476242481
+      },
+      {
+        "epoch": 3,
+        "train_loss": 10.23301061185204,
+        "validation_mse": 10.02946237479573
+      },
+      {
+        "epoch": 4,
+        "train_loss": 9.745410813586238,
+        "validation_mse": 9.772935398400023
+      },
+      {
+        "epoch": 5,
+        "train_loss": 9.501691551389555,
+        "validation_mse": 9.918635317989175
+      },
+      {
+        "epoch": 6,
+        "train_loss": 9.373617115617732,
+        "validation_mse": 10.00333101800136
+      },
+      {
+        "epoch": 7,
+        "train_loss": 9.226191048743193,
+        "validation_mse": 10.077459989958511
+      },
+      {
+        "epoch": 8,
+        "train_loss": 9.209923660931839,
+        "validation_mse": 9.735882112718066
+      },
+      {
+        "epoch": 9,
+        "train_loss": 9.10780479221227,
+        "validation_mse": 9.519192555265864
+      },
+      {
+        "epoch": 10,
+        "train_loss": 9.109222840628686,
+        "validation_mse": 10.214071953693114
+      }
+    ],
+    "train_rows": 22333,
+    "validation_rows": 1749,
+    "test_rows": 1771,
+    "metrics": {
+      "train": {
+        "mae": 7.86133337020874,
+        "rmse": 12.432897567749023,
+        "bias": -3.1869001388549805,
+        "correlation": 0.3990270459727529,
+        "decision_groups": 4831,
+        "pairwise_ranking_accuracy": 0.6264109167047724,
+        "top_action_agreement": 0.3800455392258332,
+        "mean_decision_regret": 3.9467559437685016,
+        "median_decision_regret": 0.28041386255424783,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 1436,
+            "mae": 8.86124324798584
+          },
+          "ESCALATE": {
+            "n": 1173,
+            "mae": 8.01328182220459
+          },
+          "EXPLORE": {
+            "n": 13019,
+            "mae": 7.169792652130127
+          },
+          "INSPECT": {
+            "n": 2633,
+            "mae": 10.733219146728516
+          },
+          "PULL_ASIDE": {
+            "n": 370,
+            "mae": 12.735998153686523
+          },
+          "REROUTE": {
+            "n": 385,
+            "mae": 12.398113250732422
+          },
+          "REVISIT": {
+            "n": 27,
+            "mae": 12.245163917541504
+          },
+          "STOP": {
+            "n": 539,
+            "mae": 7.140296936035156
+          },
+          "WAIT": {
+            "n": 2227,
+            "mae": 5.7864532470703125
+          },
+          "YIELD": {
+            "n": 524,
+            "mae": 10.090603828430176
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 7594,
+            "mae": 8.089280128479004
+          },
+          "industrial": {
+            "n": 7519,
+            "mae": 7.866006851196289
+          },
+          "warehouse": {
+            "n": 7220,
+            "mae": 7.616711616516113
+          }
+        }
+      },
+      "validation": {
+        "mae": 13.037640571594238,
+        "rmse": 18.472427368164062,
+        "bias": -6.869841575622559,
+        "correlation": 0.183547692234317,
+        "decision_groups": 333,
+        "pairwise_ranking_accuracy": 0.6330953595104538,
+        "top_action_agreement": 0.39039039039039036,
+        "mean_decision_regret": 5.927495873215138,
+        "median_decision_regret": 0.34999999999999964,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 245,
+            "mae": 13.220874786376953
+          },
+          "ESCALATE": {
+            "n": 95,
+            "mae": 11.46975326538086
+          },
+          "EXPLORE": {
+            "n": 635,
+            "mae": 12.051219940185547
+          },
+          "INSPECT": {
+            "n": 235,
+            "mae": 15.76656723022461
+          },
+          "PULL_ASIDE": {
+            "n": 87,
+            "mae": 14.814574241638184
+          },
+          "REROUTE": {
+            "n": 93,
+            "mae": 16.277097702026367
+          },
+          "REVISIT": {
+            "n": 18,
+            "mae": 13.380119323730469
+          },
+          "STOP": {
+            "n": 82,
+            "mae": 12.731090545654297
+          },
+          "WAIT": {
+            "n": 124,
+            "mae": 11.958927154541016
+          },
+          "YIELD": {
+            "n": 135,
+            "mae": 11.452509880065918
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 525,
+            "mae": 12.073543548583984
+          },
+          "industrial": {
+            "n": 644,
+            "mae": 13.015218734741211
+          },
+          "warehouse": {
+            "n": 580,
+            "mae": 13.935212135314941
+          }
+        }
+      },
+      "test": {
+        "mae": 12.340287208557129,
+        "rmse": 17.260597229003906,
+        "bias": -4.613213062286377,
+        "correlation": 0.34355756384892805,
+        "decision_groups": 323,
+        "pairwise_ranking_accuracy": 0.6119186046511628,
+        "top_action_agreement": 0.3281733746130031,
+        "mean_decision_regret": 6.143200561636939,
+        "median_decision_regret": 0.6307697642798971,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 236,
+            "mae": 13.11380672454834
+          },
+          "ESCALATE": {
+            "n": 129,
+            "mae": 13.085400581359863
+          },
+          "EXPLORE": {
+            "n": 652,
+            "mae": 12.107442855834961
+          },
+          "INSPECT": {
+            "n": 225,
+            "mae": 14.06299114227295
+          },
+          "PULL_ASIDE": {
+            "n": 101,
+            "mae": 11.741147994995117
+          },
+          "REROUTE": {
+            "n": 104,
+            "mae": 12.326929092407227
+          },
+          "REVISIT": {
+            "n": 13,
+            "mae": 19.37806510925293
+          },
+          "STOP": {
+            "n": 62,
+            "mae": 8.706979751586914
+          },
+          "WAIT": {
+            "n": 119,
+            "mae": 9.797060012817383
+          },
+          "YIELD": {
+            "n": 130,
+            "mae": 12.21609115600586
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 583,
+            "mae": 10.057761192321777
+          },
+          "industrial": {
+            "n": 624,
+            "mae": 14.844894409179688
+          },
+          "warehouse": {
+            "n": 564,
+            "mae": 11.928648948669434
+          }
+        }
+      }
+    }
+  },
+  "old065_rank075": {
+    "checkpoint": "/home/hatch/workspace/github/niharsrikantappa/autonomous-site-inspection-simulator/checkpoints/v5_1/old065_rank075.pt",
+    "parameters": 121345,
+    "input_dim": 85,
+    "hidden": [
+      256,
+      256,
+      128
+    ],
+    "best_epoch": 2,
+    "epochs_run": 10,
+    "training_seconds": 11.534770488739014,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 9.452358239871263,
+        "validation_mse": 9.421573150517423
+      },
+      {
+        "epoch": 2,
+        "train_loss": 8.974794607436198,
+        "validation_mse": 8.773631125971141
+      },
+      {
+        "epoch": 3,
+        "train_loss": 8.47772733753006,
+        "validation_mse": 9.86721036285656
+      },
+      {
+        "epoch": 4,
+        "train_loss": 8.043453911023043,
+        "validation_mse": 9.848723363432821
+      },
+      {
+        "epoch": 5,
+        "train_loss": 7.852914845089935,
+        "validation_mse": 9.196935393775377
+      },
+      {
+        "epoch": 6,
+        "train_loss": 7.715910220762162,
+        "validation_mse": 9.396055806085958
+      },
+      {
+        "epoch": 7,
+        "train_loss": 7.65903440004541,
+        "validation_mse": 9.824123317968068
+      },
+      {
+        "epoch": 8,
+        "train_loss": 7.5830511800207185,
+        "validation_mse": 9.455666227701673
+      },
+      {
+        "epoch": 9,
+        "train_loss": 7.48040592050721,
+        "validation_mse": 8.832120819137259
+      },
+      {
+        "epoch": 10,
+        "train_loss": 7.454453017427348,
+        "validation_mse": 9.825861173616094
+      }
+    ],
+    "train_rows": 22333,
+    "validation_rows": 1749,
+    "test_rows": 1771,
+    "metrics": {
+      "train": {
+        "mae": 7.666893005371094,
+        "rmse": 12.315690040588379,
+        "bias": -3.4443159103393555,
+        "correlation": 0.4435207767639597,
+        "decision_groups": 4831,
+        "pairwise_ranking_accuracy": 0.6279993261293351,
+        "top_action_agreement": 0.38832539846822606,
+        "mean_decision_regret": 3.8260689470976152,
+        "median_decision_regret": 0.23567899995962094,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 1436,
+            "mae": 8.649718284606934
+          },
+          "ESCALATE": {
+            "n": 1173,
+            "mae": 7.103007793426514
+          },
+          "EXPLORE": {
+            "n": 13019,
+            "mae": 7.04177188873291
+          },
+          "INSPECT": {
+            "n": 2633,
+            "mae": 10.54348373413086
+          },
+          "PULL_ASIDE": {
+            "n": 370,
+            "mae": 12.609797477722168
+          },
+          "REROUTE": {
+            "n": 385,
+            "mae": 12.189767837524414
+          },
+          "REVISIT": {
+            "n": 27,
+            "mae": 11.983612060546875
+          },
+          "STOP": {
+            "n": 539,
+            "mae": 6.735130310058594
+          },
+          "WAIT": {
+            "n": 2227,
+            "mae": 5.64656925201416
+          },
+          "YIELD": {
+            "n": 524,
+            "mae": 9.821922302246094
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 7594,
+            "mae": 7.85066032409668
+          },
+          "industrial": {
+            "n": 7519,
+            "mae": 7.7062602043151855
+          },
+          "warehouse": {
+            "n": 7220,
+            "mae": 7.4326090812683105
+          }
+        }
+      },
+      "validation": {
+        "mae": 12.912552833557129,
+        "rmse": 18.39999008178711,
+        "bias": -6.991110324859619,
+        "correlation": 0.22398497883616705,
+        "decision_groups": 333,
+        "pairwise_ranking_accuracy": 0.6320754716981132,
+        "top_action_agreement": 0.42342342342342343,
+        "mean_decision_regret": 5.388034507318797,
+        "median_decision_regret": 0.2867524558114667,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 245,
+            "mae": 13.160594940185547
+          },
+          "ESCALATE": {
+            "n": 95,
+            "mae": 11.361732482910156
+          },
+          "EXPLORE": {
+            "n": 635,
+            "mae": 11.941557884216309
+          },
+          "INSPECT": {
+            "n": 235,
+            "mae": 15.461836814880371
+          },
+          "PULL_ASIDE": {
+            "n": 87,
+            "mae": 14.604208946228027
+          },
+          "REROUTE": {
+            "n": 93,
+            "mae": 16.101560592651367
+          },
+          "REVISIT": {
+            "n": 18,
+            "mae": 13.31124496459961
+          },
+          "STOP": {
+            "n": 82,
+            "mae": 12.621541976928711
+          },
+          "WAIT": {
+            "n": 124,
+            "mae": 11.951910018920898
+          },
+          "YIELD": {
+            "n": 135,
+            "mae": 11.402264595031738
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 525,
+            "mae": 11.899317741394043
+          },
+          "industrial": {
+            "n": 644,
+            "mae": 12.982855796813965
+          },
+          "warehouse": {
+            "n": 580,
+            "mae": 13.751643180847168
+          }
+        }
+      },
+      "test": {
+        "mae": 12.204456329345703,
+        "rmse": 17.136564254760742,
+        "bias": -4.703453063964844,
+        "correlation": 0.36943722301296755,
+        "decision_groups": 323,
+        "pairwise_ranking_accuracy": 0.5998062015503876,
+        "top_action_agreement": 0.29411764705882354,
+        "mean_decision_regret": 6.28951515206749,
+        "median_decision_regret": 0.8303769580483085,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 236,
+            "mae": 12.900362014770508
+          },
+          "ESCALATE": {
+            "n": 129,
+            "mae": 12.549823760986328
+          },
+          "EXPLORE": {
+            "n": 652,
+            "mae": 12.138542175292969
+          },
+          "INSPECT": {
+            "n": 225,
+            "mae": 13.806918144226074
+          },
+          "PULL_ASIDE": {
+            "n": 101,
+            "mae": 11.693556785583496
+          },
+          "REROUTE": {
+            "n": 104,
+            "mae": 12.21054458618164
+          },
+          "REVISIT": {
+            "n": 13,
+            "mae": 19.112340927124023
+          },
+          "STOP": {
+            "n": 62,
+            "mae": 8.325733184814453
+          },
+          "WAIT": {
+            "n": 119,
+            "mae": 9.641683578491211
+          },
+          "YIELD": {
+            "n": 130,
+            "mae": 12.052542686462402
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 583,
+            "mae": 9.952278137207031
+          },
+          "industrial": {
+            "n": 624,
+            "mae": 14.77170467376709
+          },
+          "warehouse": {
+            "n": 564,
+            "mae": 11.692145347595215
+          }
+        }
+      }
+    }
+  },
+  "new_rank075_lr08": {
+    "checkpoint": "/home/hatch/workspace/github/niharsrikantappa/autonomous-site-inspection-simulator/checkpoints/v5_1/new_rank075_lr08.pt",
+    "parameters": 121345,
+    "input_dim": 85,
+    "hidden": [
+      256,
+      256,
+      128
+    ],
+    "best_epoch": 3,
+    "epochs_run": 11,
+    "training_seconds": 4.7965404987335205,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 12.118632929247909,
+        "validation_mse": 9.781747799392155
+      },
+      {
+        "epoch": 2,
+        "train_loss": 11.753923750624237,
+        "validation_mse": 8.816421048145308
+      },
+      {
+        "epoch": 3,
+        "train_loss": 11.010206692638079,
+        "validation_mse": 8.457111084753539
+      },
+      {
+        "epoch": 4,
+        "train_loss": 10.238450374502612,
+        "validation_mse": 8.987094906252386
+      },
+      {
+        "epoch": 5,
+        "train_loss": 9.908209519827693,
+        "validation_mse": 9.187812350650113
+      },
+      {
+        "epoch": 6,
+        "train_loss": 9.725261496300535,
+        "validation_mse": 8.760401654258928
+      },
+      {
+        "epoch": 7,
+        "train_loss": 9.51876996760871,
+        "validation_mse": 8.794190997192711
+      },
+      {
+        "epoch": 8,
+        "train_loss": 9.318849481847348,
+        "validation_mse": 9.048742879789224
+      },
+      {
+        "epoch": 9,
+        "train_loss": 9.187226975462336,
+        "validation_mse": 8.836430316483613
+      },
+      {
+        "epoch": 10,
+        "train_loss": 9.014720343128792,
+        "validation_mse": 8.552310139082193
+      },
+      {
+        "epoch": 11,
+        "train_loss": 8.87298856116858,
+        "validation_mse": 8.775468568456784
+      }
+    ],
+    "train_rows": 7011,
+    "validation_rows": 1749,
+    "test_rows": 1771,
+    "metrics": {
+      "train": {
+        "mae": 10.478727340698242,
+        "rmse": 14.313094139099121,
+        "bias": -2.2667768001556396,
+        "correlation": 0.3916665541002877,
+        "decision_groups": 1342,
+        "pairwise_ranking_accuracy": 0.6267793305167371,
+        "top_action_agreement": 0.34575260804769004,
+        "mean_decision_regret": 5.077348173666388,
+        "median_decision_regret": 0.48440624129656396,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 814,
+            "mae": 10.288435935974121
+          },
+          "ESCALATE": {
+            "n": 512,
+            "mae": 10.354194641113281
+          },
+          "EXPLORE": {
+            "n": 2820,
+            "mae": 10.724397659301758
+          },
+          "INSPECT": {
+            "n": 763,
+            "mae": 10.547310829162598
+          },
+          "PULL_ASIDE": {
+            "n": 370,
+            "mae": 11.834893226623535
+          },
+          "REROUTE": {
+            "n": 385,
+            "mae": 11.157358169555664
+          },
+          "REVISIT": {
+            "n": 27,
+            "mae": 10.781889915466309
+          },
+          "STOP": {
+            "n": 324,
+            "mae": 9.299379348754883
+          },
+          "WAIT": {
+            "n": 472,
+            "mae": 9.340563774108887
+          },
+          "YIELD": {
+            "n": 524,
+            "mae": 9.756644248962402
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 2325,
+            "mae": 9.6494779586792
+          },
+          "industrial": {
+            "n": 2305,
+            "mae": 11.035654067993164
+          },
+          "warehouse": {
+            "n": 2381,
+            "mae": 10.7493257522583
+          }
+        }
+      },
+      "validation": {
+        "mae": 12.009570121765137,
+        "rmse": 17.567821502685547,
+        "bias": -3.7745957374572754,
+        "correlation": 0.20859962775977295,
+        "decision_groups": 333,
+        "pairwise_ranking_accuracy": 0.6152473227944926,
+        "top_action_agreement": 0.35135135135135137,
+        "mean_decision_regret": 5.370827820593383,
+        "median_decision_regret": 0.359124451829274,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 245,
+            "mae": 11.866625785827637
+          },
+          "ESCALATE": {
+            "n": 95,
+            "mae": 11.289510726928711
+          },
+          "EXPLORE": {
+            "n": 635,
+            "mae": 11.368361473083496
+          },
+          "INSPECT": {
+            "n": 235,
+            "mae": 12.467472076416016
+          },
+          "PULL_ASIDE": {
+            "n": 87,
+            "mae": 13.929774284362793
+          },
+          "REROUTE": {
+            "n": 93,
+            "mae": 15.027862548828125
+          },
+          "REVISIT": {
+            "n": 18,
+            "mae": 10.830598831176758
+          },
+          "STOP": {
+            "n": 82,
+            "mae": 12.757281303405762
+          },
+          "WAIT": {
+            "n": 124,
+            "mae": 12.047704696655273
+          },
+          "YIELD": {
+            "n": 135,
+            "mae": 11.345941543579102
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 525,
+            "mae": 11.326884269714355
+          },
+          "industrial": {
+            "n": 644,
+            "mae": 11.842172622680664
+          },
+          "warehouse": {
+            "n": 580,
+            "mae": 12.813386917114258
+          }
+        }
+      },
+      "test": {
+        "mae": 11.264544486999512,
+        "rmse": 16.248886108398438,
+        "bias": -1.6537820100784302,
+        "correlation": 0.3598450423481285,
+        "decision_groups": 323,
+        "pairwise_ranking_accuracy": 0.5935077519379846,
+        "top_action_agreement": 0.29102167182662536,
+        "mean_decision_regret": 6.260265260145981,
+        "median_decision_regret": 0.7377466403297355,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 236,
+            "mae": 11.684690475463867
+          },
+          "ESCALATE": {
+            "n": 129,
+            "mae": 12.618593215942383
+          },
+          "EXPLORE": {
+            "n": 652,
+            "mae": 10.897930145263672
+          },
+          "INSPECT": {
+            "n": 225,
+            "mae": 10.836723327636719
+          },
+          "PULL_ASIDE": {
+            "n": 101,
+            "mae": 11.323892593383789
+          },
+          "REROUTE": {
+            "n": 104,
+            "mae": 11.955245971679688
+          },
+          "REVISIT": {
+            "n": 13,
+            "mae": 15.534918785095215
+          },
+          "STOP": {
+            "n": 62,
+            "mae": 9.307717323303223
+          },
+          "WAIT": {
+            "n": 119,
+            "mae": 10.259550094604492
+          },
+          "YIELD": {
+            "n": 130,
+            "mae": 12.56485652923584
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 583,
+            "mae": 9.741945266723633
+          },
+          "industrial": {
+            "n": 624,
+            "mae": 13.099245071411133
+          },
+          "warehouse": {
+            "n": 564,
+            "mae": 10.808555603027344
+          }
+        }
+      }
+    }
+  },
+  "new_small": {
+    "checkpoint": "/home/hatch/workspace/github/niharsrikantappa/autonomous-site-inspection-simulator/checkpoints/v5_1/new_small.pt",
+    "parameters": 36097,
+    "input_dim": 85,
+    "hidden": [
+      128,
+      128,
+      64
+    ],
+    "best_epoch": 11,
+    "epochs_run": 19,
+    "training_seconds": 4.603700160980225,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 12.341691979258773,
+        "validation_mse": 10.387824094591176
+      },
+      {
+        "epoch": 2,
+        "train_loss": 12.25409108271971,
+        "validation_mse": 9.593215405580008
+      },
+      {
+        "epoch": 3,
+        "train_loss": 12.11891339804949,
+        "validation_mse": 9.231068015107175
+      },
+      {
+        "epoch": 4,
+        "train_loss": 11.900205139222184,
+        "validation_mse": 8.64643938129305
+      },
+      {
+        "epoch": 5,
+        "train_loss": 11.555684291794439,
+        "validation_mse": 8.522000133974423
+      },
+      {
+        "epoch": 6,
+        "train_loss": 11.105074898966402,
+        "validation_mse": 8.532685727265566
+      },
+      {
+        "epoch": 7,
+        "train_loss": 10.539441104214774,
+        "validation_mse": 8.533913711718796
+      },
+      {
+        "epoch": 8,
+        "train_loss": 10.213509774823583,
+        "validation_mse": 9.239656564742997
+      },
+      {
+        "epoch": 9,
+        "train_loss": 10.075514204405868,
+        "validation_mse": 9.267815673565751
+      },
+      {
+        "epoch": 10,
+        "train_loss": 9.860942169834757,
+        "validation_mse": 8.789299895762976
+      },
+      {
+        "epoch": 11,
+        "train_loss": 9.80195561946161,
+        "validation_mse": 8.481919270943278
+      },
+      {
+        "epoch": 12,
+        "train_loss": 9.699236585790906,
+        "validation_mse": 8.791615882173547
+      },
+      {
+        "epoch": 13,
+        "train_loss": 9.576068553889193,
+        "validation_mse": 8.728326109086263
+      },
+      {
+        "epoch": 14,
+        "train_loss": 9.504191588920188,
+        "validation_mse": 8.965649447839775
+      },
+      {
+        "epoch": 15,
+        "train_loss": 9.347219976442311,
+        "validation_mse": 8.851594713509414
+      },
+      {
+        "epoch": 16,
+        "train_loss": 9.274462901887906,
+        "validation_mse": 8.89921442700355
+      },
+      {
+        "epoch": 17,
+        "train_loss": 9.192585780402593,
+        "validation_mse": 8.834804505211618
+      },
+      {
+        "epoch": 18,
+        "train_loss": 9.03428177458807,
+        "validation_mse": 8.928882193528452
+      },
+      {
+        "epoch": 19,
+        "train_loss": 8.945768690129658,
+        "validation_mse": 9.621252383745137
+      }
+    ],
+    "train_rows": 7011,
+    "validation_rows": 1749,
+    "test_rows": 1771,
+    "metrics": {
+      "train": {
+        "mae": 9.606108665466309,
+        "rmse": 13.781076431274414,
+        "bias": -0.10871514678001404,
+        "correlation": 0.4464549012748075,
+        "decision_groups": 1342,
+        "pairwise_ranking_accuracy": 0.6567435814104647,
+        "top_action_agreement": 0.3114754098360656,
+        "mean_decision_regret": 4.7719568509005015,
+        "median_decision_regret": 0.3154538361003141,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 814,
+            "mae": 9.31121826171875
+          },
+          "ESCALATE": {
+            "n": 512,
+            "mae": 9.621501922607422
+          },
+          "EXPLORE": {
+            "n": 2820,
+            "mae": 9.897071838378906
+          },
+          "INSPECT": {
+            "n": 763,
+            "mae": 9.281869888305664
+          },
+          "PULL_ASIDE": {
+            "n": 370,
+            "mae": 11.02834701538086
+          },
+          "REROUTE": {
+            "n": 385,
+            "mae": 9.93338680267334
+          },
+          "REVISIT": {
+            "n": 27,
+            "mae": 9.640654563903809
+          },
+          "STOP": {
+            "n": 324,
+            "mae": 8.74062728881836
+          },
+          "WAIT": {
+            "n": 472,
+            "mae": 8.713891983032227
+          },
+          "YIELD": {
+            "n": 524,
+            "mae": 9.047752380371094
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 2325,
+            "mae": 8.85020923614502
+          },
+          "industrial": {
+            "n": 2305,
+            "mae": 9.991354942321777
+          },
+          "warehouse": {
+            "n": 2381,
+            "mae": 9.971282958984375
+          }
+        }
+      },
+      "validation": {
+        "mae": 11.234895706176758,
+        "rmse": 17.077075958251953,
+        "bias": -1.4693971872329712,
+        "correlation": 0.2695246121676989,
+        "decision_groups": 333,
+        "pairwise_ranking_accuracy": 0.6249362570117287,
+        "top_action_agreement": 0.2882882882882883,
+        "mean_decision_regret": 5.565654012154215,
+        "median_decision_regret": 0.3725000000000023,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 245,
+            "mae": 11.231053352355957
+          },
+          "ESCALATE": {
+            "n": 95,
+            "mae": 10.977319717407227
+          },
+          "EXPLORE": {
+            "n": 635,
+            "mae": 10.64346981048584
+          },
+          "INSPECT": {
+            "n": 235,
+            "mae": 11.504114151000977
+          },
+          "PULL_ASIDE": {
+            "n": 87,
+            "mae": 13.08898639678955
+          },
+          "REROUTE": {
+            "n": 93,
+            "mae": 14.224774360656738
+          },
+          "REVISIT": {
+            "n": 18,
+            "mae": 9.177153587341309
+          },
+          "STOP": {
+            "n": 82,
+            "mae": 11.828412055969238
+          },
+          "WAIT": {
+            "n": 124,
+            "mae": 11.283870697021484
+          },
+          "YIELD": {
+            "n": 135,
+            "mae": 10.350687026977539
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 525,
+            "mae": 10.538634300231934
+          },
+          "industrial": {
+            "n": 644,
+            "mae": 11.124614715576172
+          },
+          "warehouse": {
+            "n": 580,
+            "mae": 11.987579345703125
+          }
+        }
+      },
+      "test": {
+        "mae": 10.884647369384766,
+        "rmse": 16.018388748168945,
+        "bias": 1.1370381116867065,
+        "correlation": 0.3890119277899414,
+        "decision_groups": 323,
+        "pairwise_ranking_accuracy": 0.6024709302325582,
+        "top_action_agreement": 0.2724458204334365,
+        "mean_decision_regret": 6.42690971782237,
+        "median_decision_regret": 0.8884477811959002,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 236,
+            "mae": 10.825393676757812
+          },
+          "ESCALATE": {
+            "n": 129,
+            "mae": 12.905234336853027
+          },
+          "EXPLORE": {
+            "n": 652,
+            "mae": 10.597440719604492
+          },
+          "INSPECT": {
+            "n": 225,
+            "mae": 9.434531211853027
+          },
+          "PULL_ASIDE": {
+            "n": 101,
+            "mae": 10.899643898010254
+          },
+          "REROUTE": {
+            "n": 104,
+            "mae": 11.547770500183105
+          },
+          "REVISIT": {
+            "n": 13,
+            "mae": 12.500252723693848
+          },
+          "STOP": {
+            "n": 62,
+            "mae": 9.923556327819824
+          },
+          "WAIT": {
+            "n": 119,
+            "mae": 10.797746658325195
+          },
+          "YIELD": {
+            "n": 130,
+            "mae": 12.771625518798828
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 583,
+            "mae": 10.10602855682373
+          },
+          "industrial": {
+            "n": 624,
+            "mae": 11.932831764221191
+          },
+          "warehouse": {
+            "n": 564,
+            "mae": 10.529799461364746
+          }
+        }
+      }
+    }
+  },
+  "old025_rank25": {
+    "checkpoint": "/home/hatch/workspace/github/niharsrikantappa/autonomous-site-inspection-simulator/checkpoints/v5_1/old025_rank25.pt",
+    "parameters": 121345,
+    "input_dim": 85,
+    "hidden": [
+      256,
+      256,
+      128
+    ],
+    "best_epoch": 2,
+    "epochs_run": 10,
+    "training_seconds": 11.755785465240479,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 12.124488693961197,
+        "validation_mse": 9.08878311792136
+      },
+      {
+        "epoch": 2,
+        "train_loss": 11.812627996006489,
+        "validation_mse": 8.94145505048812
+      },
+      {
+        "epoch": 3,
+        "train_loss": 11.38843730920877,
+        "validation_mse": 9.935384594127374
+      },
+      {
+        "epoch": 4,
+        "train_loss": 10.991237121076093,
+        "validation_mse": 10.020985529867142
+      },
+      {
+        "epoch": 5,
+        "train_loss": 10.58163899678889,
+        "validation_mse": 10.155188543675113
+      },
+      {
+        "epoch": 6,
+        "train_loss": 10.425155559965624,
+        "validation_mse": 10.156836039100009
+      },
+      {
+        "epoch": 7,
+        "train_loss": 10.20684065490191,
+        "validation_mse": 10.751902155212322
+      },
+      {
+        "epoch": 8,
+        "train_loss": 10.209434669240805,
+        "validation_mse": 10.314381134827364
+      },
+      {
+        "epoch": 9,
+        "train_loss": 10.11067635844463,
+        "validation_mse": 9.631091162219935
+      },
+      {
+        "epoch": 10,
+        "train_loss": 10.102890017210585,
+        "validation_mse": 9.976289267400787
+      }
+    ],
+    "train_rows": 22333,
+    "validation_rows": 1749,
+    "test_rows": 1771,
+    "metrics": {
+      "train": {
+        "mae": 7.995968818664551,
+        "rmse": 12.726914405822754,
+        "bias": -3.4252843856811523,
+        "correlation": 0.38534459992104686,
+        "decision_groups": 4831,
+        "pairwise_ranking_accuracy": 0.627975259319872,
+        "top_action_agreement": 0.3870834195818671,
+        "mean_decision_regret": 3.999196351774329,
+        "median_decision_regret": 0.24270750859319712,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 1436,
+            "mae": 9.164620399475098
+          },
+          "ESCALATE": {
+            "n": 1173,
+            "mae": 8.626513481140137
+          },
+          "EXPLORE": {
+            "n": 13019,
+            "mae": 7.175265312194824
+          },
+          "INSPECT": {
+            "n": 2633,
+            "mae": 11.123659133911133
+          },
+          "PULL_ASIDE": {
+            "n": 370,
+            "mae": 12.89739990234375
+          },
+          "REROUTE": {
+            "n": 385,
+            "mae": 12.600136756896973
+          },
+          "REVISIT": {
+            "n": 27,
+            "mae": 12.491548538208008
+          },
+          "STOP": {
+            "n": 539,
+            "mae": 7.395016670227051
+          },
+          "WAIT": {
+            "n": 2227,
+            "mae": 5.944157600402832
+          },
+          "YIELD": {
+            "n": 524,
+            "mae": 10.319437026977539
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 7594,
+            "mae": 8.247236251831055
+          },
+          "industrial": {
+            "n": 7519,
+            "mae": 7.986254692077637
+          },
+          "warehouse": {
+            "n": 7220,
+            "mae": 7.7418012619018555
+          }
+        }
+      },
+      "validation": {
+        "mae": 13.256879806518555,
+        "rmse": 18.712291717529297,
+        "bias": -7.343554496765137,
+        "correlation": 0.18235141043215902,
+        "decision_groups": 333,
+        "pairwise_ranking_accuracy": 0.6402345741968384,
+        "top_action_agreement": 0.42342342342342343,
+        "mean_decision_regret": 5.4399563322264015,
+        "median_decision_regret": 0.11069659806806342,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 245,
+            "mae": 13.493619918823242
+          },
+          "ESCALATE": {
+            "n": 95,
+            "mae": 11.53693962097168
+          },
+          "EXPLORE": {
+            "n": 635,
+            "mae": 12.257059097290039
+          },
+          "INSPECT": {
+            "n": 235,
+            "mae": 16.43419075012207
+          },
+          "PULL_ASIDE": {
+            "n": 87,
+            "mae": 14.991543769836426
+          },
+          "REROUTE": {
+            "n": 93,
+            "mae": 16.393186569213867
+          },
+          "REVISIT": {
+            "n": 18,
+            "mae": 13.606155395507812
+          },
+          "STOP": {
+            "n": 82,
+            "mae": 12.745651245117188
+          },
+          "WAIT": {
+            "n": 124,
+            "mae": 11.87614631652832
+          },
+          "YIELD": {
+            "n": 135,
+            "mae": 11.463294982910156
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 525,
+            "mae": 12.285421371459961
+          },
+          "industrial": {
+            "n": 644,
+            "mae": 13.24448013305664
+          },
+          "warehouse": {
+            "n": 580,
+            "mae": 14.149988174438477
+          }
+        }
+      },
+      "test": {
+        "mae": 12.65380573272705,
+        "rmse": 17.60224151611328,
+        "bias": -5.053808212280273,
+        "correlation": 0.3296106296601591,
+        "decision_groups": 323,
+        "pairwise_ranking_accuracy": 0.6182170542635659,
+        "top_action_agreement": 0.32507739938080493,
+        "mean_decision_regret": 6.4170031143884225,
+        "median_decision_regret": 0.6525328709322817,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 236,
+            "mae": 13.527209281921387
+          },
+          "ESCALATE": {
+            "n": 129,
+            "mae": 13.393986701965332
+          },
+          "EXPLORE": {
+            "n": 652,
+            "mae": 12.414021492004395
+          },
+          "INSPECT": {
+            "n": 225,
+            "mae": 14.763090133666992
+          },
+          "PULL_ASIDE": {
+            "n": 101,
+            "mae": 11.806207656860352
+          },
+          "REROUTE": {
+            "n": 104,
+            "mae": 12.452874183654785
+          },
+          "REVISIT": {
+            "n": 13,
+            "mae": 19.80962371826172
+          },
+          "STOP": {
+            "n": 62,
+            "mae": 8.86307430267334
+          },
+          "WAIT": {
+            "n": 119,
+            "mae": 9.91620922088623
+          },
+          "YIELD": {
+            "n": 130,
+            "mae": 12.303207397460938
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 583,
+            "mae": 10.262006759643555
+          },
+          "industrial": {
+            "n": 624,
+            "mae": 15.224589347839355
+          },
+          "warehouse": {
+            "n": 564,
+            "mae": 12.281909942626953
+          }
+        }
+      }
+    }
+  }
+}

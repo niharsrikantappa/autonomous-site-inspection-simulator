@@ -1,0 +1,6350 @@
+{
+  "summary": {
+    "validation_ood": {
+      "nearest_wait": {
+        "missions": 6,
+        "utility": 261.26502197933337,
+        "utility_ci95": [
+          253.4538729333333,
+          270.48122127100004
+        ],
+        "coverage_final": 0.9851273333333334,
+        "coverage_final_ci95": [
+          0.9771599999999999,
+          0.9929991166666666
+        ],
+        "checkpoints_inspected": 21.0,
+        "distance_m": 257.5064938333333,
+        "distance_m_ci95": [
+          216.36706438333331,
+          308.37054408333336
+        ],
+        "yield_wait_min": 5.573611166666667,
+        "yield_wait_min_ci95": [
+          1.5805556666666665,
+          10.2920833875
+        ],
+        "near_misses": 0.16666666666666666,
+        "collisions": 0.0,
+        "interventions": 0.5,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 0.0,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 70.1805555,
+        "time_to_first_inspection_min": 2.8597223333333335,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 10.833333333333334,
+        "checkpoint_deferrals": 0.3333333333333333,
+        "safety_stops": 1.1666666666666667,
+        "safety_gate_wilson95": [
+          0.6096569663469354,
+          0.9999999999999999
+        ]
+      },
+      "info_reroute": {
+        "missions": 6,
+        "utility": 253.24066876633333,
+        "utility_ci95": [
+          244.79855646464165,
+          262.7208267920167
+        ],
+        "coverage_final": 0.9878763333333332,
+        "coverage_final_ci95": [
+          0.9773203458333333,
+          0.9960975
+        ],
+        "checkpoints_inspected": 21.0,
+        "distance_m": 520.7768923333333,
+        "distance_m_ci95": [
+          474.353041875,
+          562.43972185
+        ],
+        "yield_wait_min": 2.7555555,
+        "yield_wait_min_ci95": [
+          0.7379166125000001,
+          5.599791774999996
+        ],
+        "near_misses": 0.16666666666666666,
+        "collisions": 0.0,
+        "interventions": 1.1666666666666667,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 0.0,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 74.02777766666667,
+        "time_to_first_inspection_min": 3.855555666666666,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 8.666666666666666,
+        "checkpoint_deferrals": 0.0,
+        "safety_stops": 2.6666666666666665,
+        "safety_gate_wilson95": [
+          0.6096569663469354,
+          0.9999999999999999
+        ]
+      },
+      "risk_adaptive": {
+        "missions": 6,
+        "utility": 166.10657027966667,
+        "utility_ci95": [
+          29.652587914891686,
+          267.23882266966666
+        ],
+        "coverage_final": 0.8609713333333334,
+        "coverage_final_ci95": [
+          0.7086794208333332,
+          0.9921330833333332
+        ],
+        "checkpoints_inspected": 17.833333333333332,
+        "distance_m": 263.0539665,
+        "distance_m_ci95": [
+          191.662964,
+          332.6986166375
+        ],
+        "yield_wait_min": 10.758333333333335,
+        "yield_wait_min_ci95": [
+          1.1440974458333333,
+          27.48472216666667
+        ],
+        "near_misses": 0.3333333333333333,
+        "collisions": 0.0,
+        "interventions": 2.8333333333333335,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 0.0,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 75.0805555,
+        "time_to_first_inspection_min": 2.863889,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 11.166666666666666,
+        "checkpoint_deferrals": 0.5,
+        "safety_stops": 33.833333333333336,
+        "safety_gate_wilson95": [
+          0.6096569663469354,
+          0.9999999999999999
+        ]
+      },
+      "hybrid_v51": {
+        "missions": 6,
+        "utility": 255.64681898533334,
+        "utility_ci95": [
+          246.61604633166667,
+          264.8882777786667
+        ],
+        "coverage_final": 0.9869071666666667,
+        "coverage_final_ci95": [
+          0.9831516666666666,
+          0.9911723333333332
+        ],
+        "checkpoints_inspected": 21.0,
+        "distance_m": 412.2454026666667,
+        "distance_m_ci95": [
+          379.3070936666666,
+          452.10078
+        ],
+        "yield_wait_min": 5.163888666666667,
+        "yield_wait_min_ci95": [
+          2.5319442791666664,
+          7.9119788875
+        ],
+        "near_misses": 0.0,
+        "collisions": 0.0,
+        "interventions": 1.1666666666666667,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 2.3333333333333335,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 75.44166666666668,
+        "time_to_first_inspection_min": 2.863889,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 11.5,
+        "checkpoint_deferrals": 0.5,
+        "safety_stops": 1.0,
+        "safety_gate_wilson95": [
+          0.6096569663469354,
+          0.9999999999999999
+        ]
+      },
+      "hybrid_v52": {
+        "missions": 6,
+        "utility": 254.25697700866667,
+        "utility_ci95": [
+          245.06035523146664,
+          263.83765443050834
+        ],
+        "coverage_final": 0.985753,
+        "coverage_final_ci95": [
+          0.9823040000000001,
+          0.9901073333333333
+        ],
+        "checkpoints_inspected": 21.0,
+        "distance_m": 462.5637818333333,
+        "distance_m_ci95": [
+          401.7282048875,
+          524.4642809625
+        ],
+        "yield_wait_min": 4.458333166666667,
+        "yield_wait_min_ci95": [
+          2.1791665000000005,
+          6.6664233874999965
+        ],
+        "near_misses": 0.16666666666666666,
+        "collisions": 0.0,
+        "interventions": 1.1666666666666667,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 1.1666666666666667,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 75.98611116666667,
+        "time_to_first_inspection_min": 2.863889,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 11.0,
+        "checkpoint_deferrals": 0.6666666666666666,
+        "safety_stops": 1.1666666666666667,
+        "safety_gate_wilson95": [
+          0.6096569663469354,
+          0.9999999999999999
+        ]
+      },
+      "learned_v51": {
+        "missions": 6,
+        "utility": 251.54143901500004,
+        "utility_ci95": [
+          235.18678824866672,
+          266.3027591554584
+        ],
+        "coverage_final": 0.991923,
+        "coverage_final_ci95": [
+          0.9805448333333334,
+          0.9992791666666667
+        ],
+        "checkpoints_inspected": 20.666666666666668,
+        "distance_m": 351.9964425,
+        "distance_m_ci95": [
+          308.21990883333336,
+          401.0100513166667
+        ],
+        "yield_wait_min": 4.966666666666666,
+        "yield_wait_min_ci95": [
+          1.4041668333333333,
+          10.905555333333332
+        ],
+        "near_misses": 0.16666666666666666,
+        "collisions": 0.0,
+        "interventions": 1.0,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 19.833333333333332,
+        "unsafe_actions_proposed": 19.833333333333332,
+        "model_fallbacks": 1.1666666666666667,
+        "elapsed_minutes": 72.20555566666667,
+        "time_to_first_inspection_min": 2.993055499999999,
+        "inference_latency_ms_mean": 1.2172115,
+        "inference_latency_ms_p95": 0.9141196666666667,
+        "pull_aside_events": 10.5,
+        "checkpoint_deferrals": 3.5,
+        "safety_stops": 1.1666666666666667,
+        "safety_gate_wilson95": [
+          0.6096569663469354,
+          0.9999999999999999
+        ]
+      }
+    },
+    "validation_procedural": {
+      "nearest_wait": {
+        "missions": 12,
+        "utility": 159.4124035521667,
+        "utility_ci95": [
+          94.22269197663336,
+          207.4657840243625
+        ],
+        "coverage_final": 0.94124625,
+        "coverage_final_ci95": [
+          0.8937035145833333,
+          0.9796296562500002
+        ],
+        "checkpoints_inspected": 17.0,
+        "distance_m": 504.99996233333326,
+        "distance_m_ci95": [
+          424.87225216250005,
+          593.4887580562499
+        ],
+        "yield_wait_min": 11.674305416666668,
+        "yield_wait_min_ci95": [
+          5.3177776916666675,
+          19.530329775
+        ],
+        "near_misses": 0.5,
+        "collisions": 0.0,
+        "interventions": 2.0833333333333335,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 0.0,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 77.26944433333334,
+        "time_to_first_inspection_min": 2.649305666666667,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 17.25,
+        "checkpoint_deferrals": 1.5833333333333333,
+        "safety_stops": 28.75,
+        "safety_gate_wilson95": [
+          0.7574992425007574,
+          1
+        ]
+      },
+      "info_reroute": {
+        "missions": 12,
+        "utility": 184.96329100000005,
+        "utility_ci95": [
+          153.91119950874167,
+          211.43076431288748
+        ],
+        "coverage_final": 0.9722066666666666,
+        "coverage_final_ci95": [
+          0.9511400125,
+          0.9885797354166665
+        ],
+        "checkpoints_inspected": 17.5,
+        "distance_m": 973.6034304166666,
+        "distance_m_ci95": [
+          796.8822411166665,
+          1158.7121308791664
+        ],
+        "yield_wait_min": 6.201388916666666,
+        "yield_wait_min_ci95": [
+          4.505954699999999,
+          8.278819391666666
+        ],
+        "near_misses": 1.4166666666666667,
+        "collisions": 0.0,
+        "interventions": 1.5,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 0.0,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 80.36250008333333,
+        "time_to_first_inspection_min": 3.3708333333333322,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 16.166666666666668,
+        "checkpoint_deferrals": 1.3333333333333333,
+        "safety_stops": 8.5,
+        "safety_gate_wilson95": [
+          0.7574992425007574,
+          1
+        ]
+      },
+      "risk_adaptive": {
+        "missions": 12,
+        "utility": 144.8134749371667,
+        "utility_ci95": [
+          86.08043947718753,
+          196.04084171537502
+        ],
+        "coverage_final": 0.8847221666666666,
+        "coverage_final_ci95": [
+          0.7934147958333333,
+          0.9500348541666668
+        ],
+        "checkpoints_inspected": 15.916666666666666,
+        "distance_m": 579.7205344166665,
+        "distance_m_ci95": [
+          399.65203568958333,
+          856.3888094187499
+        ],
+        "yield_wait_min": 10.984722,
+        "yield_wait_min_ci95": [
+          5.476215054166667,
+          18.85206575
+        ],
+        "near_misses": 0.8333333333333334,
+        "collisions": 0.08333333333333333,
+        "interventions": 2.5833333333333335,
+        "safety_gate_pass": 0.9166666666666666,
+        "safety_overrides": 0.0,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 74.97777783333333,
+        "time_to_first_inspection_min": 2.5673611666666667,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 19.333333333333332,
+        "checkpoint_deferrals": 2.5833333333333335,
+        "safety_stops": 18.166666666666668,
+        "safety_gate_wilson95": [
+          0.6461140782014047,
+          0.9851352905492264
+        ]
+      },
+      "hybrid_v51": {
+        "missions": 12,
+        "utility": 190.4342682878333,
+        "utility_ci95": [
+          158.80698857071252,
+          217.152141597575
+        ],
+        "coverage_final": 0.9697431666666666,
+        "coverage_final_ci95": [
+          0.94633803125,
+          0.9874716958333334
+        ],
+        "checkpoints_inspected": 17.333333333333332,
+        "distance_m": 682.6301551666667,
+        "distance_m_ci95": [
+          554.3034518937499,
+          817.1493198104167
+        ],
+        "yield_wait_min": 10.151388916666667,
+        "yield_wait_min_ci95": [
+          5.779826335416666,
+          14.879062612499999
+        ],
+        "near_misses": 0.9166666666666666,
+        "collisions": 0.0,
+        "interventions": 1.6666666666666667,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 2.0833333333333335,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 76.62916675000001,
+        "time_to_first_inspection_min": 2.5569444999999997,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 19.083333333333332,
+        "checkpoint_deferrals": 1.5833333333333333,
+        "safety_stops": 5.666666666666667,
+        "safety_gate_wilson95": [
+          0.7574992425007574,
+          1
+        ]
+      },
+      "hybrid_v52": {
+        "missions": 12,
+        "utility": 178.65201234866666,
+        "utility_ci95": [
+          142.96759826261666,
+          212.44801084504584
+        ],
+        "coverage_final": 0.9466655833333334,
+        "coverage_final_ci95": [
+          0.9111404208333332,
+          0.9738749437499999
+        ],
+        "checkpoints_inspected": 16.75,
+        "distance_m": 724.4684480833334,
+        "distance_m_ci95": [
+          561.6735911750001,
+          892.48733140625
+        ],
+        "yield_wait_min": 11.843055583333333,
+        "yield_wait_min_ci95": [
+          5.368003502083334,
+          19.547014027083332
+        ],
+        "near_misses": 0.5,
+        "collisions": 0.0,
+        "interventions": 2.1666666666666665,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 1.6666666666666667,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 77.87916675000001,
+        "time_to_first_inspection_min": 2.5569444999999997,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 17.416666666666668,
+        "checkpoint_deferrals": 1.5,
+        "safety_stops": 6.75,
+        "safety_gate_wilson95": [
+          0.7574992425007574,
+          1
+        ]
+      },
+      "learned_v51": {
+        "missions": 12,
+        "utility": 163.4669389655,
+        "utility_ci95": [
+          108.33452046100834,
+          204.80722216145836
+        ],
+        "coverage_final": 0.8892834166666667,
+        "coverage_final_ci95": [
+          0.7251050333333334,
+          0.9881282
+        ],
+        "checkpoints_inspected": 16.166666666666668,
+        "distance_m": 481.0755406666667,
+        "distance_m_ci95": [
+          372.2104573666667,
+          600.4227838291666
+        ],
+        "yield_wait_min": 24.278472083333337,
+        "yield_wait_min_ci95": [
+          13.678645693750001,
+          38.17640611250001
+        ],
+        "near_misses": 0.75,
+        "collisions": 0.0,
+        "interventions": 2.3333333333333335,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 49.0,
+        "unsafe_actions_proposed": 49.0,
+        "model_fallbacks": 1.5,
+        "elapsed_minutes": 81.87222216666666,
+        "time_to_first_inspection_min": 2.7263889166666666,
+        "inference_latency_ms_mean": 1.441162,
+        "inference_latency_ms_p95": 0.8006074999999999,
+        "pull_aside_events": 17.833333333333332,
+        "checkpoint_deferrals": 5.333333333333333,
+        "safety_stops": 5.916666666666667,
+        "safety_gate_wilson95": [
+          0.7574992425007574,
+          1
+        ]
+      }
+    },
+    "validation_stress_blockage": {
+      "nearest_wait": {
+        "missions": 3,
+        "utility": 131.19172430400002,
+        "utility_ci95": [
+          5.488691459999998,
+          231.886437344
+        ],
+        "coverage_final": 0.705692,
+        "coverage_final_ci95": [
+          0.321205,
+          0.961913
+        ],
+        "checkpoints_inspected": 14.666666666666666,
+        "distance_m": 381.49525700000004,
+        "distance_m_ci95": [
+          82.23936,
+          630.691994
+        ],
+        "yield_wait_min": 7.919444333333334,
+        "yield_wait_min_ci95": [
+          0.0,
+          21.325
+        ],
+        "near_misses": 0.3333333333333333,
+        "collisions": 0.3333333333333333,
+        "interventions": 0.6666666666666666,
+        "safety_gate_pass": 0.6666666666666666,
+        "safety_overrides": 0.0,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 61.52222233333333,
+        "time_to_first_inspection_min": 3.022222333333333,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 6.0,
+        "checkpoint_deferrals": 0.0,
+        "safety_stops": 6.333333333333333,
+        "safety_gate_wilson95": [
+          0.2076549551264879,
+          0.9385096847238394
+        ]
+      },
+      "info_reroute": {
+        "missions": 3,
+        "utility": 86.13954423266667,
+        "utility_ci95": [
+          -39.603322002,
+          228.92957451599997
+        ],
+        "coverage_final": 0.6979273333333333,
+        "coverage_final_ci95": [
+          0.4842440000000002,
+          0.99025
+        ],
+        "checkpoints_inspected": 13.333333333333334,
+        "distance_m": 407.7614213333333,
+        "distance_m_ci95": [
+          154.953064,
+          559.042143
+        ],
+        "yield_wait_min": 21.158333666666667,
+        "yield_wait_min_ci95": [
+          0.616667,
+          61.316667
+        ],
+        "near_misses": 0.3333333333333333,
+        "collisions": 0.3333333333333333,
+        "interventions": 1.3333333333333333,
+        "safety_gate_pass": 0.6666666666666666,
+        "safety_overrides": 0.0,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 73.06666666666668,
+        "time_to_first_inspection_min": 3.3277776666666665,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 7.0,
+        "checkpoint_deferrals": 1.3333333333333333,
+        "safety_stops": 19.0,
+        "safety_gate_wilson95": [
+          0.2076549551264879,
+          0.9385096847238394
+        ]
+      },
+      "risk_adaptive": {
+        "missions": 3,
+        "utility": 133.71298918800002,
+        "utility_ci95": [
+          12.969566315999998,
+          228.37474105000004
+        ],
+        "coverage_final": 0.749756,
+        "coverage_final_ci95": [
+          0.451066,
+          0.9539909999999999
+        ],
+        "checkpoints_inspected": 14.0,
+        "distance_m": 613.258319,
+        "distance_m_ci95": [
+          242.593538,
+          1139.879989
+        ],
+        "yield_wait_min": 22.561110999999997,
+        "yield_wait_min_ci95": [
+          4.05,
+          59.17499999999999
+        ],
+        "near_misses": 0.3333333333333333,
+        "collisions": 0.0,
+        "interventions": 0.3333333333333333,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 0.0,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 83.588889,
+        "time_to_first_inspection_min": 3.1666666666666665,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 8.0,
+        "checkpoint_deferrals": 0.0,
+        "safety_stops": 14.0,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      },
+      "hybrid_v51": {
+        "missions": 3,
+        "utility": 132.92408845600002,
+        "utility_ci95": [
+          11.352663159999986,
+          227.332744554
+        ],
+        "coverage_final": 0.7493846666666667,
+        "coverage_final_ci95": [
+          0.451694,
+          0.9512490000000001
+        ],
+        "checkpoints_inspected": 14.0,
+        "distance_m": 406.5228646666667,
+        "distance_m_ci95": [
+          243.81038,
+          601.771797
+        ],
+        "yield_wait_min": 28.900000000000002,
+        "yield_wait_min_ci95": [
+          3.4,
+          59.92499999999999
+        ],
+        "near_misses": 0.3333333333333333,
+        "collisions": 0.0,
+        "interventions": 0.3333333333333333,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 0.6666666666666666,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 82.561111,
+        "time_to_first_inspection_min": 3.1666666666666665,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 5.333333333333333,
+        "checkpoint_deferrals": 0.0,
+        "safety_stops": 15.0,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      },
+      "hybrid_v52": {
+        "missions": 3,
+        "utility": 117.29640859400001,
+        "utility_ci95": [
+          11.352663159999986,
+          227.332744554
+        ],
+        "coverage_final": 0.7874776666666667,
+        "coverage_final_ci95": [
+          0.451694,
+          0.9594900000000001
+        ],
+        "checkpoints_inspected": 15.333333333333334,
+        "distance_m": 443.3739086666667,
+        "distance_m_ci95": [
+          243.81038,
+          712.324929
+        ],
+        "yield_wait_min": 22.127777666666663,
+        "yield_wait_min_ci95": [
+          3.0583329999999997,
+          59.92499999999999
+        ],
+        "near_misses": 0.6666666666666666,
+        "collisions": 0.3333333333333333,
+        "interventions": 0.6666666666666666,
+        "safety_gate_pass": 0.6666666666666666,
+        "safety_overrides": 1.0,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 81.01666666666667,
+        "time_to_first_inspection_min": 3.1666666666666665,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 5.0,
+        "checkpoint_deferrals": 0.0,
+        "safety_stops": 15.666666666666666,
+        "safety_gate_wilson95": [
+          0.2076549551264879,
+          0.9385096847238394
+        ]
+      },
+      "learned_v51": {
+        "missions": 3,
+        "utility": 196.63262818866667,
+        "utility_ci95": [
+          148.30351547,
+          228.13537206600003
+        ],
+        "coverage_final": 0.9223979999999999,
+        "coverage_final_ci95": [
+          0.84146,
+          0.970828
+        ],
+        "checkpoints_inspected": 18.333333333333332,
+        "distance_m": 524.522196,
+        "distance_m_ci95": [
+          424.669158,
+          580.64367
+        ],
+        "yield_wait_min": 8.530555666666666,
+        "yield_wait_min_ci95": [
+          0.966667,
+          22.566667
+        ],
+        "near_misses": 0.3333333333333333,
+        "collisions": 0.0,
+        "interventions": 1.0,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 30.333333333333332,
+        "unsafe_actions_proposed": 30.333333333333332,
+        "model_fallbacks": 0.3333333333333333,
+        "elapsed_minutes": 77.5,
+        "time_to_first_inspection_min": 3.2888889999999997,
+        "inference_latency_ms_mean": 0.9217323333333334,
+        "inference_latency_ms_p95": 0.6734496666666666,
+        "pull_aside_events": 2.3333333333333335,
+        "checkpoint_deferrals": 6.333333333333333,
+        "safety_stops": 11.666666666666666,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      }
+    },
+    "validation_stress_combined": {
+      "nearest_wait": {
+        "missions": 3,
+        "utility": 59.82042873533334,
+        "utility_ci95": [
+          -5.734334466000004,
+          118.28039987400001
+        ],
+        "coverage_final": 0.5076893333333333,
+        "coverage_final_ci95": [
+          0.236826,
+          0.737355
+        ],
+        "checkpoints_inspected": 9.333333333333334,
+        "distance_m": 303.44069433333334,
+        "distance_m_ci95": [
+          90.263962,
+          420.35811399999994
+        ],
+        "yield_wait_min": 51.96388866666666,
+        "yield_wait_min_ci95": [
+          40.0,
+          73.483333
+        ],
+        "near_misses": 1.0,
+        "collisions": 0.0,
+        "interventions": 2.0,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 0.0,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 90.0,
+        "time_to_first_inspection_min": 3.2583333333333333,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 26.333333333333332,
+        "checkpoint_deferrals": 1.0,
+        "safety_stops": 5.333333333333333,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      },
+      "info_reroute": {
+        "missions": 3,
+        "utility": 70.27655911933333,
+        "utility_ci95": [
+          -74.212381314,
+          200.85245198999996
+        ],
+        "coverage_final": 0.5743576666666667,
+        "coverage_final_ci95": [
+          0.092848,
+          0.978062
+        ],
+        "checkpoints_inspected": 11.0,
+        "distance_m": 507.08467966666666,
+        "distance_m_ci95": [
+          34.785073,
+          776.271851
+        ],
+        "yield_wait_min": 40.29166666666667,
+        "yield_wait_min_ci95": [
+          6.45,
+          87.77500000000002
+        ],
+        "near_misses": 3.3333333333333335,
+        "collisions": 0.0,
+        "interventions": 2.6666666666666665,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 0.0,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 87.04444433333333,
+        "time_to_first_inspection_min": 3.1194446666666664,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 19.666666666666668,
+        "checkpoint_deferrals": 0.0,
+        "safety_stops": 11.333333333333334,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      },
+      "risk_adaptive": {
+        "missions": 3,
+        "utility": -12.988062736666658,
+        "utility_ci95": [
+          -252.40821494199997,
+          168.171613726
+        ],
+        "coverage_final": 0.5915406666666666,
+        "coverage_final_ci95": [
+          0.311167,
+          0.8055106666666667
+        ],
+        "checkpoints_inspected": 10.333333333333334,
+        "distance_m": 401.94483999999994,
+        "distance_m_ci95": [
+          159.599894,
+          551.229793
+        ],
+        "yield_wait_min": 25.980555666666664,
+        "yield_wait_min_ci95": [
+          14.391667,
+          43.775
+        ],
+        "near_misses": 1.0,
+        "collisions": 0.0,
+        "interventions": 6.666666666666667,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 0.0,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 90.0,
+        "time_to_first_inspection_min": 3.7055556666666667,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 26.666666666666668,
+        "checkpoint_deferrals": 0.6666666666666666,
+        "safety_stops": 73.0,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      },
+      "hybrid_v51": {
+        "missions": 3,
+        "utility": 23.083678566000007,
+        "utility_ci95": [
+          -113.30720857399997,
+          195.744588012
+        ],
+        "coverage_final": 0.5071756666666667,
+        "coverage_final_ci95": [
+          0.256064,
+          0.9542959999999999
+        ],
+        "checkpoints_inspected": 9.333333333333334,
+        "distance_m": 323.3913063333333,
+        "distance_m_ci95": [
+          148.47743,
+          661.944171
+        ],
+        "yield_wait_min": 33.59444466666667,
+        "yield_wait_min_ci95": [
+          10.991667,
+          75.225
+        ],
+        "near_misses": 1.6666666666666667,
+        "collisions": 0.0,
+        "interventions": 5.666666666666667,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 2.3333333333333335,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 88.888889,
+        "time_to_first_inspection_min": 3.7055556666666667,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 24.333333333333332,
+        "checkpoint_deferrals": 0.0,
+        "safety_stops": 30.666666666666668,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      },
+      "hybrid_v52": {
+        "missions": 3,
+        "utility": 43.66169250066665,
+        "utility_ci95": [
+          -113.30720857399997,
+          199.89370286999997
+        ],
+        "coverage_final": 0.574039,
+        "coverage_final_ci95": [
+          0.311167,
+          0.7911759999999963
+        ],
+        "checkpoints_inspected": 11.0,
+        "distance_m": 388.8241786666667,
+        "distance_m_ci95": [
+          159.752318,
+          521.47946
+        ],
+        "yield_wait_min": 22.072222333333333,
+        "yield_wait_min_ci95": [
+          8.883333666666667,
+          45.608332999999995
+        ],
+        "near_misses": 2.3333333333333335,
+        "collisions": 0.0,
+        "interventions": 6.333333333333333,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 2.0,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 85.53333333333335,
+        "time_to_first_inspection_min": 3.7055556666666667,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 26.333333333333332,
+        "checkpoint_deferrals": 0.0,
+        "safety_stops": 33.333333333333336,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      },
+      "learned_v51": {
+        "missions": 3,
+        "utility": 102.23678589333333,
+        "utility_ci95": [
+          43.07860108399999,
+          135.082135698
+        ],
+        "coverage_final": 0.6937396666666666,
+        "coverage_final_ci95": [
+          0.579453,
+          0.8299819999999999
+        ],
+        "checkpoints_inspected": 13.0,
+        "distance_m": 617.7171383333333,
+        "distance_m_ci95": [
+          460.147162,
+          803.955414
+        ],
+        "yield_wait_min": 28.380555666666663,
+        "yield_wait_min_ci95": [
+          17.566667,
+          45.42499999999999
+        ],
+        "near_misses": 3.0,
+        "collisions": 0.0,
+        "interventions": 3.0,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 114.0,
+        "unsafe_actions_proposed": 114.0,
+        "model_fallbacks": 1.3333333333333333,
+        "elapsed_minutes": 90.0,
+        "time_to_first_inspection_min": 3.730555666666666,
+        "inference_latency_ms_mean": 1.59647,
+        "inference_latency_ms_p95": 0.8422056666666666,
+        "pull_aside_events": 35.333333333333336,
+        "checkpoint_deferrals": 8.666666666666666,
+        "safety_stops": 5.0,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      }
+    },
+    "validation_stress_high_humans": {
+      "nearest_wait": {
+        "missions": 3,
+        "utility": 130.93800467666668,
+        "utility_ci95": [
+          104.20867201400002,
+          149.08587989800003
+        ],
+        "coverage_final": 0.7847366666666667,
+        "coverage_final_ci95": [
+          0.596612,
+          0.921389
+        ],
+        "checkpoints_inspected": 14.0,
+        "distance_m": 395.0028300000001,
+        "distance_m_ci95": [
+          229.263602,
+          481.881724
+        ],
+        "yield_wait_min": 32.011111,
+        "yield_wait_min_ci95": [
+          24.808333,
+          44.558333
+        ],
+        "near_misses": 0.6666666666666666,
+        "collisions": 0.0,
+        "interventions": 2.0,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 0.0,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 90.0,
+        "time_to_first_inspection_min": 3.022222333333333,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 36.0,
+        "checkpoint_deferrals": 2.0,
+        "safety_stops": 7.666666666666667,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      },
+      "info_reroute": {
+        "missions": 3,
+        "utility": 110.01941521733335,
+        "utility_ci95": [
+          -38.297612732,
+          217.27810310400002
+        ],
+        "coverage_final": 0.6574,
+        "coverage_final_ci95": [
+          0.155897,
+          0.9310486666666667
+        ],
+        "checkpoints_inspected": 12.333333333333334,
+        "distance_m": 538.3195136666667,
+        "distance_m_ci95": [
+          71.302549,
+          892.393215
+        ],
+        "yield_wait_min": 34.116667,
+        "yield_wait_min_ci95": [
+          5.266667,
+          84.841667
+        ],
+        "near_misses": 1.0,
+        "collisions": 0.0,
+        "interventions": 1.0,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 0.0,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 85.47222233333333,
+        "time_to_first_inspection_min": 3.5500000000000003,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 15.666666666666666,
+        "checkpoint_deferrals": 0.3333333333333333,
+        "safety_stops": 6.666666666666667,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      },
+      "risk_adaptive": {
+        "missions": 3,
+        "utility": 165.16052079866668,
+        "utility_ci95": [
+          143.80325694200002,
+          199.10987982000003
+        ],
+        "coverage_final": 0.8908056666666666,
+        "coverage_final_ci95": [
+          0.793198,
+          0.957952
+        ],
+        "checkpoints_inspected": 16.666666666666668,
+        "distance_m": 562.478776,
+        "distance_m_ci95": [
+          483.744862,
+          619.101456
+        ],
+        "yield_wait_min": 18.61111133333333,
+        "yield_wait_min_ci95": [
+          11.574999999999998,
+          23.516667
+        ],
+        "near_misses": 1.6666666666666667,
+        "collisions": 0.0,
+        "interventions": 2.6666666666666665,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 0.0,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 90.0,
+        "time_to_first_inspection_min": 3.1666666666666665,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 34.666666666666664,
+        "checkpoint_deferrals": 2.3333333333333335,
+        "safety_stops": 7.333333333333333,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      },
+      "hybrid_v51": {
+        "missions": 3,
+        "utility": 108.89679826599998,
+        "utility_ci95": [
+          42.79787002933333,
+          175.25964342199998
+        ],
+        "coverage_final": 0.7442653333333333,
+        "coverage_final_ci95": [
+          0.389847,
+          0.97532
+        ],
+        "checkpoints_inspected": 14.0,
+        "distance_m": 501.767378,
+        "distance_m_ci95": [
+          170.651361,
+          674.695746
+        ],
+        "yield_wait_min": 8.422222333333332,
+        "yield_wait_min_ci95": [
+          4.066667,
+          13.566667
+        ],
+        "near_misses": 0.6666666666666666,
+        "collisions": 0.3333333333333333,
+        "interventions": 3.0,
+        "safety_gate_pass": 0.6666666666666666,
+        "safety_overrides": 4.333333333333333,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 69.94444433333332,
+        "time_to_first_inspection_min": 3.1666666666666665,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 26.0,
+        "checkpoint_deferrals": 2.0,
+        "safety_stops": 5.333333333333333,
+        "safety_gate_wilson95": [
+          0.2076549551264879,
+          0.9385096847238394
+        ]
+      },
+      "hybrid_v52": {
+        "missions": 3,
+        "utility": 70.41271418800001,
+        "utility_ci95": [
+          -12.421149171999994,
+          181.11967553000002
+        ],
+        "coverage_final": 0.6356463333333333,
+        "coverage_final_ci95": [
+          0.407465,
+          0.976843
+        ],
+        "checkpoints_inspected": 11.0,
+        "distance_m": 432.133159,
+        "distance_m_ci95": [
+          304.485129,
+          529.97174
+        ],
+        "yield_wait_min": 42.08055566666667,
+        "yield_wait_min_ci95": [
+          16.533333,
+          63.466667
+        ],
+        "near_misses": 3.0,
+        "collisions": 0.0,
+        "interventions": 3.3333333333333335,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 3.0,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 90.0,
+        "time_to_first_inspection_min": 3.1666666666666665,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 29.0,
+        "checkpoint_deferrals": 0.6666666666666666,
+        "safety_stops": 10.333333333333334,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      },
+      "learned_v51": {
+        "missions": 3,
+        "utility": 106.03521989066668,
+        "utility_ci95": [
+          27.986613338,
+          152.21282360400005
+        ],
+        "coverage_final": 0.7844890000000001,
+        "coverage_final_ci95": [
+          0.503376,
+          0.977757
+        ],
+        "checkpoints_inspected": 15.0,
+        "distance_m": 526.322657,
+        "distance_m_ci95": [
+          442.109434,
+          594.796847
+        ],
+        "yield_wait_min": 26.605555666666664,
+        "yield_wait_min_ci95": [
+          16.491667,
+          45.216667
+        ],
+        "near_misses": 2.0,
+        "collisions": 0.0,
+        "interventions": 6.0,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 126.33333333333333,
+        "unsafe_actions_proposed": 126.33333333333333,
+        "model_fallbacks": 4.0,
+        "elapsed_minutes": 90.0,
+        "time_to_first_inspection_min": 3.2888889999999997,
+        "inference_latency_ms_mean": 1.3592196666666665,
+        "inference_latency_ms_p95": 0.8194016666666667,
+        "pull_aside_events": 35.333333333333336,
+        "checkpoint_deferrals": 16.0,
+        "safety_stops": 14.0,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      }
+    },
+    "validation_stress_localization": {
+      "nearest_wait": {
+        "missions": 3,
+        "utility": 163.13256255333332,
+        "utility_ci95": [
+          111.92632432199999,
+          227.4320936
+        ],
+        "coverage_final": 0.8192686666666665,
+        "coverage_final_ci95": [
+          0.6935027250000001,
+          0.9698350000000001
+        ],
+        "checkpoints_inspected": 16.0,
+        "distance_m": 526.758875,
+        "distance_m_ci95": [
+          274.185696,
+          852.239634
+        ],
+        "yield_wait_min": 17.769444333333333,
+        "yield_wait_min_ci95": [
+          1.183333,
+          45.033333
+        ],
+        "near_misses": 0.3333333333333333,
+        "collisions": 0.0,
+        "interventions": 0.6666666666666666,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 0.0,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 82.961111,
+        "time_to_first_inspection_min": 3.022222333333333,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 3.3333333333333335,
+        "checkpoint_deferrals": 0.0,
+        "safety_stops": 13.666666666666666,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      },
+      "info_reroute": {
+        "missions": 3,
+        "utility": 227.6234425673333,
+        "utility_ci95": [
+          222.90960615999998,
+          231.31103179000002
+        ],
+        "coverage_final": 0.9725286666666667,
+        "coverage_final_ci95": [
+          0.963991,
+          0.978062
+        ],
+        "checkpoints_inspected": 20.0,
+        "distance_m": 772.6945420000001,
+        "distance_m_ci95": [
+          651.883457,
+          862.4153849999999
+        ],
+        "yield_wait_min": 1.3638889999999997,
+        "yield_wait_min_ci95": [
+          0.191667,
+          2.625
+        ],
+        "near_misses": 0.0,
+        "collisions": 0.0,
+        "interventions": 0.0,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 0.0,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 81.08333366666666,
+        "time_to_first_inspection_min": 3.3277776666666665,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 2.0,
+        "checkpoint_deferrals": 0.0,
+        "safety_stops": 10.666666666666666,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      },
+      "risk_adaptive": {
+        "missions": 3,
+        "utility": 201.07932105999998,
+        "utility_ci95": [
+          145.928311492,
+          237.16684771000004
+        ],
+        "coverage_final": 0.933588,
+        "coverage_final_ci95": [
+          0.851463,
+          0.996039
+        ],
+        "checkpoints_inspected": 18.333333333333332,
+        "distance_m": 664.1704383333332,
+        "distance_m_ci95": [
+          406.64273,
+          981.343806
+        ],
+        "yield_wait_min": 4.269444333333333,
+        "yield_wait_min_ci95": [
+          0.283333,
+          7.275000000000001
+        ],
+        "near_misses": 0.3333333333333333,
+        "collisions": 0.0,
+        "interventions": 0.6666666666666666,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 0.0,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 79.15,
+        "time_to_first_inspection_min": 3.1666666666666665,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 6.333333333333333,
+        "checkpoint_deferrals": 0.0,
+        "safety_stops": 12.666666666666666,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      },
+      "hybrid_v51": {
+        "missions": 3,
+        "utility": 147.88633228999998,
+        "utility_ci95": [
+          -22.017176006000014,
+          233.65512519399996
+        ],
+        "coverage_final": 0.7948263333333333,
+        "coverage_final_ci95": [
+          0.434109,
+          0.979925
+        ],
+        "checkpoints_inspected": 15.333333333333334,
+        "distance_m": 414.0710433333333,
+        "distance_m_ci95": [
+          235.338492,
+          539.442112
+        ],
+        "yield_wait_min": 0.7805556666666665,
+        "yield_wait_min_ci95": [
+          0.141667,
+          1.5416669999999997
+        ],
+        "near_misses": 0.0,
+        "collisions": 0.3333333333333333,
+        "interventions": 0.3333333333333333,
+        "safety_gate_pass": 0.6666666666666666,
+        "safety_overrides": 0.3333333333333333,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 56.82777766666667,
+        "time_to_first_inspection_min": 3.1666666666666665,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 3.0,
+        "checkpoint_deferrals": 0.0,
+        "safety_stops": 5.666666666666667,
+        "safety_gate_wilson95": [
+          0.2076549551264879,
+          0.9385096847238394
+        ]
+      },
+      "hybrid_v52": {
+        "missions": 3,
+        "utility": 147.88633228999998,
+        "utility_ci95": [
+          -22.017176006000014,
+          233.65512519399996
+        ],
+        "coverage_final": 0.7948263333333333,
+        "coverage_final_ci95": [
+          0.434109,
+          0.979925
+        ],
+        "checkpoints_inspected": 15.333333333333334,
+        "distance_m": 414.0710433333333,
+        "distance_m_ci95": [
+          235.338492,
+          539.442112
+        ],
+        "yield_wait_min": 0.7805556666666665,
+        "yield_wait_min_ci95": [
+          0.141667,
+          1.5416669999999997
+        ],
+        "near_misses": 0.0,
+        "collisions": 0.3333333333333333,
+        "interventions": 0.3333333333333333,
+        "safety_gate_pass": 0.6666666666666666,
+        "safety_overrides": 0.3333333333333333,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 56.82777766666667,
+        "time_to_first_inspection_min": 3.1666666666666665,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 3.0,
+        "checkpoint_deferrals": 0.0,
+        "safety_stops": 5.666666666666667,
+        "safety_gate_wilson95": [
+          0.2076549551264879,
+          0.9385096847238394
+        ]
+      },
+      "learned_v51": {
+        "missions": 3,
+        "utility": 186.36837652466667,
+        "utility_ci95": [
+          151.52876368800003,
+          214.721839986
+        ],
+        "coverage_final": 0.9158396666666667,
+        "coverage_final_ci95": [
+          0.844961,
+          0.953687
+        ],
+        "checkpoints_inspected": 18.333333333333332,
+        "distance_m": 700.7090123333334,
+        "distance_m_ci95": [
+          519.300553,
+          899.4476250000001
+        ],
+        "yield_wait_min": 8.186111333333333,
+        "yield_wait_min_ci95": [
+          1.175,
+          20.066667
+        ],
+        "near_misses": 0.0,
+        "collisions": 0.0,
+        "interventions": 1.6666666666666667,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 42.0,
+        "unsafe_actions_proposed": 42.0,
+        "model_fallbacks": 3.3333333333333335,
+        "elapsed_minutes": 84.02222233333333,
+        "time_to_first_inspection_min": 3.2888889999999997,
+        "inference_latency_ms_mean": 1.4979833333333332,
+        "inference_latency_ms_p95": 0.8137856666666666,
+        "pull_aside_events": 4.0,
+        "checkpoint_deferrals": 9.333333333333334,
+        "safety_stops": 13.333333333333334,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      }
+    },
+    "validation_stress_sensor": {
+      "nearest_wait": {
+        "missions": 3,
+        "utility": 173.85162270733338,
+        "utility_ci95": [
+          150.43005707400005,
+          210.48679162600004
+        ],
+        "coverage_final": 0.8751156666666667,
+        "coverage_final_ci95": [
+          0.815245,
+          0.96039
+        ],
+        "checkpoints_inspected": 17.0,
+        "distance_m": 770.5101503333332,
+        "distance_m_ci95": [
+          582.696748,
+          884.024607
+        ],
+        "yield_wait_min": 9.644444666666667,
+        "yield_wait_min_ci95": [
+          5.8,
+          17.266667
+        ],
+        "near_misses": 0.0,
+        "collisions": 0.0,
+        "interventions": 0.3333333333333333,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 0.0,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 86.25555566666667,
+        "time_to_first_inspection_min": 3.2583333333333333,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 10.666666666666666,
+        "checkpoint_deferrals": 0.0,
+        "safety_stops": 17.333333333333332,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      },
+      "info_reroute": {
+        "missions": 3,
+        "utility": -16.202087091333322,
+        "utility_ci95": [
+          -425.004721412,
+          223.44073058800004
+        ],
+        "coverage_final": 0.663696,
+        "coverage_final_ci95": [
+          0.145859,
+          0.958257
+        ],
+        "checkpoints_inspected": 12.333333333333334,
+        "distance_m": 645.8674893333333,
+        "distance_m_ci95": [
+          65.655809,
+          1030.265025
+        ],
+        "yield_wait_min": 2.0388889999999997,
+        "yield_wait_min_ci95": [
+          0.166667,
+          4.425
+        ],
+        "near_misses": 0.3333333333333333,
+        "collisions": 0.0,
+        "interventions": 5.333333333333333,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 0.0,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 85.35000000000001,
+        "time_to_first_inspection_min": 3.1194446666666664,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 3.3333333333333335,
+        "checkpoint_deferrals": 0.0,
+        "safety_stops": 112.33333333333333,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      },
+      "risk_adaptive": {
+        "missions": 3,
+        "utility": 191.62834431733336,
+        "utility_ci95": [
+          154.96017879,
+          222.95024357800003
+        ],
+        "coverage_final": 0.9159166666666666,
+        "coverage_final_ci95": [
+          0.845211,
+          0.9542959999999999
+        ],
+        "checkpoints_inspected": 18.0,
+        "distance_m": 920.1027803333333,
+        "distance_m_ci95": [
+          696.870734,
+          1053.609587
+        ],
+        "yield_wait_min": 1.5555556666666668,
+        "yield_wait_min_ci95": [
+          0.566667,
+          3.3416669999999997
+        ],
+        "near_misses": 0.0,
+        "collisions": 0.0,
+        "interventions": 0.6666666666666666,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 0.0,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 84.988889,
+        "time_to_first_inspection_min": 3.6166666666666667,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 3.6666666666666665,
+        "checkpoint_deferrals": 0.0,
+        "safety_stops": 14.0,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      },
+      "hybrid_v51": {
+        "missions": 3,
+        "utility": 194.93868405866667,
+        "utility_ci95": [
+          168.76464397866664,
+          221.80703819400003
+        ],
+        "coverage_final": 0.9315570000000001,
+        "coverage_final_ci95": [
+          0.848712,
+          0.9923829999999999
+        ],
+        "checkpoints_inspected": 18.333333333333332,
+        "distance_m": 859.2150876666666,
+        "distance_m_ci95": [
+          678.490049,
+          1037.203622
+        ],
+        "yield_wait_min": 3.4027776666666667,
+        "yield_wait_min_ci95": [
+          0.083333,
+          6.441667
+        ],
+        "near_misses": 0.0,
+        "collisions": 0.0,
+        "interventions": 0.3333333333333333,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 0.0,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 83.64444433333334,
+        "time_to_first_inspection_min": 3.6166666666666667,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 4.333333333333333,
+        "checkpoint_deferrals": 0.0,
+        "safety_stops": 16.333333333333332,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      },
+      "hybrid_v52": {
+        "missions": 3,
+        "utility": 197.28958980666667,
+        "utility_ci95": [
+          150.33763519800002,
+          221.80703819400003
+        ],
+        "coverage_final": 0.9313903333333333,
+        "coverage_final_ci95": [
+          0.8482119999999999,
+          0.9923829999999999
+        ],
+        "checkpoints_inspected": 18.333333333333332,
+        "distance_m": 854.1030433333334,
+        "distance_m_ci95": [
+          678.490049,
+          968.56219
+        ],
+        "yield_wait_min": 3.1638886666666663,
+        "yield_wait_min_ci95": [
+          0.083333,
+          5.724999999999999
+        ],
+        "near_misses": 0.0,
+        "collisions": 0.0,
+        "interventions": 0.0,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 0.3333333333333333,
+        "unsafe_actions_proposed": 0.0,
+        "model_fallbacks": 0.0,
+        "elapsed_minutes": 83.64444433333334,
+        "time_to_first_inspection_min": 3.6166666666666667,
+        "inference_latency_ms_mean": 0.0,
+        "inference_latency_ms_p95": 0.0,
+        "pull_aside_events": 4.666666666666667,
+        "checkpoint_deferrals": 0.0,
+        "safety_stops": 15.666666666666666,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      },
+      "learned_v51": {
+        "missions": 3,
+        "utility": 101.464209102,
+        "utility_ci95": [
+          18.81995451,
+          162.017559158
+        ],
+        "coverage_final": 0.6999846666666666,
+        "coverage_final_ci95": [
+          0.316813,
+          0.936929
+        ],
+        "checkpoints_inspected": 13.333333333333334,
+        "distance_m": 499.5578276666667,
+        "distance_m_ci95": [
+          224.84047999999999,
+          721.8022690000001
+        ],
+        "yield_wait_min": 35.56666666666667,
+        "yield_wait_min_ci95": [
+          16.175,
+          64.491667
+        ],
+        "near_misses": 0.6666666666666666,
+        "collisions": 0.0,
+        "interventions": 2.3333333333333335,
+        "safety_gate_pass": 1.0,
+        "safety_overrides": 61.666666666666664,
+        "unsafe_actions_proposed": 61.666666666666664,
+        "model_fallbacks": 13.666666666666666,
+        "elapsed_minutes": 90.0,
+        "time_to_first_inspection_min": 4.280555666666666,
+        "inference_latency_ms_mean": 1.006685,
+        "inference_latency_ms_p95": 0.7151733333333333,
+        "pull_aside_events": 3.3333333333333335,
+        "checkpoint_deferrals": 7.666666666666667,
+        "safety_stops": 16.0,
+        "safety_gate_wilson95": [
+          0.43849391955098227,
+          1
+        ]
+      }
+    }
+  },
+  "strongest_heuristic": "hybrid_v51",
+  "paired_vs_strongest": {
+    "validation_ood": {
+      "nearest_wait": {
+        "pairs": 6,
+        "utility_delta": 5.618202993999996,
+        "utility_delta_ci95": [
+          0.6754137549999749,
+          10.049578695333338
+        ],
+        "distance_m_delta": -154.73890883333334,
+        "distance_m_delta_ci95": [
+          -224.87947499999996,
+          -89.56620433333335
+        ],
+        "yield_wait_min_delta": 0.40972250000000016,
+        "yield_wait_min_delta_ci95": [
+          -4.594444166666666,
+          5.8458336666666675
+        ],
+        "coverage_final_delta": -0.0017798333333333138,
+        "coverage_final_delta_ci95": [
+          -0.011033775000000003,
+          0.008441054166666693
+        ],
+        "checkpoints_inspected_delta": 0.0,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "near_misses_delta": 0.16666666666666666,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.5
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -0.6666666666666666,
+        "interventions_delta_ci95": [
+          -1.3333333333333333,
+          0.0
+        ]
+      },
+      "info_reroute": {
+        "pairs": 6,
+        "utility_delta": -2.4061502190000064,
+        "utility_delta_ci95": [
+          -3.509341729733354,
+          -1.409402705000005
+        ],
+        "distance_m_delta": 108.53148966666667,
+        "distance_m_delta_ci95": [
+          84.501959,
+          135.50783904999994
+        ],
+        "yield_wait_min_delta": -2.408333166666667,
+        "yield_wait_min_delta_ci95": [
+          -4.5115623875,
+          -0.6819443333333336
+        ],
+        "coverage_final_delta": 0.0009691666666666691,
+        "coverage_final_delta_ci95": [
+          -0.00993632916666668,
+          0.011566333333333364
+        ],
+        "checkpoints_inspected_delta": 0.0,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "near_misses_delta": 0.16666666666666666,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.5
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 0.0,
+        "interventions_delta_ci95": [
+          -0.8333333333333334,
+          0.6666666666666666
+        ]
+      },
+      "risk_adaptive": {
+        "pairs": 6,
+        "utility_delta": -89.54024870566667,
+        "utility_delta_ci95": [
+          -219.46999869899994,
+          5.065120425724958
+        ],
+        "distance_m_delta": -149.19143616666665,
+        "distance_m_delta_ci95": [
+          -220.66644766666664,
+          -80.67694506250004
+        ],
+        "yield_wait_min_delta": 5.594444666666667,
+        "yield_wait_min_delta_ci95": [
+          -3.120832833333333,
+          20.148784887500003
+        ],
+        "coverage_final_delta": -0.1259358333333333,
+        "coverage_final_delta_ci95": [
+          -0.2654166083333333,
+          0.006693666666666709
+        ],
+        "checkpoints_inspected_delta": -3.1666666666666665,
+        "checkpoints_inspected_delta_ci95": [
+          -6.5,
+          0.0
+        ],
+        "near_misses_delta": 0.3333333333333333,
+        "near_misses_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 1.6666666666666667,
+        "interventions_delta_ci95": [
+          0.16666666666666666,
+          4.0
+        ]
+      },
+      "hybrid_v52": {
+        "pairs": 6,
+        "utility_delta": -1.3898419766666923,
+        "utility_delta_ci95": [
+          -3.966116512300029,
+          0.653422871333305
+        ],
+        "distance_m_delta": 50.31837916666666,
+        "distance_m_delta_ci95": [
+          11.720187833333332,
+          95.27179349999997
+        ],
+        "yield_wait_min_delta": -0.7055555000000001,
+        "yield_wait_min_delta_ci95": [
+          -2.162499833333334,
+          0.39999999999999974
+        ],
+        "coverage_final_delta": -0.00115416666666666,
+        "coverage_final_delta_ci95": [
+          -0.0022541666666666496,
+          -0.00013533333333333916
+        ],
+        "checkpoints_inspected_delta": 0.0,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "near_misses_delta": 0.16666666666666666,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.5
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 0.0,
+        "interventions_delta_ci95": [
+          -0.5,
+          0.5
+        ]
+      },
+      "learned_v51": {
+        "pairs": 6,
+        "utility_delta": -4.105379970333345,
+        "utility_delta_ci95": [
+          -22.261707940000022,
+          9.246007328666664
+        ],
+        "distance_m_delta": -60.24896016666668,
+        "distance_m_delta_ci95": [
+          -112.22495189166668,
+          -23.67929000000002
+        ],
+        "yield_wait_min_delta": -0.19722200000000023,
+        "yield_wait_min_delta_ci95": [
+          -5.351457999999999,
+          6.463888999999999
+        ],
+        "coverage_final_delta": 0.005015833333333349,
+        "coverage_final_delta_ci95": [
+          -0.007650833333333311,
+          0.015831204166666682
+        ],
+        "checkpoints_inspected_delta": -0.3333333333333333,
+        "checkpoints_inspected_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "near_misses_delta": 0.16666666666666666,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.5
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -0.16666666666666666,
+        "interventions_delta_ci95": [
+          -1.0041666666666664,
+          0.5041666666666629
+        ]
+      }
+    },
+    "validation_procedural": {
+      "nearest_wait": {
+        "pairs": 12,
+        "utility_delta": -31.02186473566667,
+        "utility_delta_ci95": [
+          -102.42710973815835,
+          11.816129819729131
+        ],
+        "distance_m_delta": -177.63019283333335,
+        "distance_m_delta_ci95": [
+          -266.0808202354167,
+          -98.13273282291674
+        ],
+        "yield_wait_min_delta": 1.5229165,
+        "yield_wait_min_delta_ci95": [
+          -2.8389586895833325,
+          5.9669790791666655
+        ],
+        "coverage_final_delta": -0.02849691666666666,
+        "coverage_final_delta_ci95": [
+          -0.0783176375,
+          0.008074139583333348
+        ],
+        "checkpoints_inspected_delta": -0.3333333333333333,
+        "checkpoints_inspected_delta_ci95": [
+          -1.75,
+          0.5
+        ],
+        "near_misses_delta": -0.4166666666666667,
+        "near_misses_delta_ci95": [
+          -1.0833333333333333,
+          0.08333333333333333
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 0.4166666666666667,
+        "interventions_delta_ci95": [
+          -0.9166666666666666,
+          2.085416666666665
+        ]
+      },
+      "info_reroute": {
+        "pairs": 12,
+        "utility_delta": -5.4709772878333345,
+        "utility_delta_ci95": [
+          -22.487416094387523,
+          12.944783138833321
+        ],
+        "distance_m_delta": 290.9732752500001,
+        "distance_m_delta_ci95": [
+          199.92248911666672,
+          389.27501355416666
+        ],
+        "yield_wait_min_delta": -3.9500000000000006,
+        "yield_wait_min_delta_ci95": [
+          -7.4937498666666675,
+          -0.9284027208333332
+        ],
+        "coverage_final_delta": 0.0024635000000000165,
+        "coverage_final_delta_ci95": [
+          -0.008345470833333325,
+          0.01437971250000004
+        ],
+        "checkpoints_inspected_delta": 0.16666666666666666,
+        "checkpoints_inspected_delta_ci95": [
+          -0.8333333333333334,
+          1.25
+        ],
+        "near_misses_delta": 0.5,
+        "near_misses_delta_ci95": [
+          -0.3333333333333333,
+          1.5833333333333333
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -0.16666666666666666,
+        "interventions_delta_ci95": [
+          -0.9187499999999998,
+          0.5833333333333334
+        ]
+      },
+      "risk_adaptive": {
+        "pairs": 12,
+        "utility_delta": -45.620793350666666,
+        "utility_delta_ci95": [
+          -100.40716908565416,
+          -5.038140512900005
+        ],
+        "distance_m_delta": -102.90962075,
+        "distance_m_delta_ci95": [
+          -282.08522441875004,
+          108.44285911249989
+        ],
+        "yield_wait_min_delta": 0.8333330833333333,
+        "yield_wait_min_delta_ci95": [
+          -4.131041945833333,
+          5.873176910416668
+        ],
+        "coverage_final_delta": -0.085021,
+        "coverage_final_delta_ci95": [
+          -0.16089881249999996,
+          -0.02225711458333333
+        ],
+        "checkpoints_inspected_delta": -1.4166666666666667,
+        "checkpoints_inspected_delta_ci95": [
+          -2.8333333333333335,
+          -0.25
+        ],
+        "near_misses_delta": -0.08333333333333333,
+        "near_misses_delta_ci95": [
+          -0.5833333333333334,
+          0.4166666666666667
+        ],
+        "collisions_delta": 0.08333333333333333,
+        "collisions_delta_ci95": [
+          0.0,
+          0.25
+        ],
+        "interventions_delta": 0.9166666666666666,
+        "interventions_delta_ci95": [
+          -0.16666666666666666,
+          2.5833333333333335
+        ]
+      },
+      "hybrid_v52": {
+        "pairs": 12,
+        "utility_delta": -11.782255939166674,
+        "utility_delta_ci95": [
+          -31.166792591995854,
+          0.8668529820249938
+        ],
+        "distance_m_delta": 41.83829291666665,
+        "distance_m_delta_ci95": [
+          -38.17843628750001,
+          120.7883667458333
+        ],
+        "yield_wait_min_delta": 1.6916666666666673,
+        "yield_wait_min_delta_ci95": [
+          -3.150746579166667,
+          9.038524358333333
+        ],
+        "coverage_final_delta": -0.02307758333333333,
+        "coverage_final_delta_ci95": [
+          -0.058676591666666646,
+          -0.001849166666666661
+        ],
+        "checkpoints_inspected_delta": -0.5833333333333334,
+        "checkpoints_inspected_delta_ci95": [
+          -1.4166666666666667,
+          0.0
+        ],
+        "near_misses_delta": -0.4166666666666667,
+        "near_misses_delta_ci95": [
+          -0.9166666666666666,
+          0.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 0.5,
+        "interventions_delta_ci95": [
+          -0.3333333333333333,
+          1.75
+        ]
+      },
+      "learned_v51": {
+        "pairs": 12,
+        "utility_delta": -26.96732932233333,
+        "utility_delta_ci95": [
+          -65.53631159366667,
+          3.508168139670824
+        ],
+        "distance_m_delta": -201.55461449999999,
+        "distance_m_delta_ci95": [
+          -381.62956335208327,
+          -49.31170356875007
+        ],
+        "yield_wait_min_delta": 14.127083166666665,
+        "yield_wait_min_delta_ci95": [
+          4.770034258333334,
+          24.94635395
+        ],
+        "coverage_final_delta": -0.08045975000000001,
+        "coverage_final_delta_ci95": [
+          -0.25630992500000005,
+          0.01207589375
+        ],
+        "checkpoints_inspected_delta": -1.1666666666666667,
+        "checkpoints_inspected_delta_ci95": [
+          -3.5,
+          0.5833333333333334
+        ],
+        "near_misses_delta": -0.16666666666666666,
+        "near_misses_delta_ci95": [
+          -0.5833333333333334,
+          0.16666666666666666
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 0.6666666666666666,
+        "interventions_delta_ci95": [
+          -0.25,
+          1.5833333333333333
+        ]
+      }
+    },
+    "validation_stress_blockage": {
+      "nearest_wait": {
+        "pairs": 3,
+        "utility_delta": -1.732364151999987,
+        "utility_delta_ci95": [
+          -5.86397169999999,
+          4.553692790000014
+        ],
+        "distance_m_delta": -25.027607666666665,
+        "distance_m_delta_ci95": [
+          -161.57102,
+          57.567999999999984
+        ],
+        "yield_wait_min_delta": -20.980555666666664,
+        "yield_wait_min_delta_ci95": [
+          -59.92499999999999,
+          -0.9666669999999997
+        ],
+        "coverage_final_delta": -0.04369266666666668,
+        "coverage_final_delta_ci95": [
+          -0.13048899999999997,
+          0.010664000000000007
+        ],
+        "checkpoints_inspected_delta": 0.6666666666666666,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          2.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          -1.0,
+          1.0
+        ],
+        "collisions_delta": 0.3333333333333333,
+        "collisions_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "interventions_delta": 0.3333333333333333,
+        "interventions_delta_ci95": [
+          0.0,
+          1.0
+        ]
+      },
+      "info_reroute": {
+        "pairs": 3,
+        "utility_delta": -46.78454422333334,
+        "utility_delta_ci95": [
+          -90.99447747000004,
+          1.5968299619999868
+        ],
+        "distance_m_delta": 1.2385566666666723,
+        "distance_m_delta_ci95": [
+          -92.48273999999998,
+          185.05572599999996
+        ],
+        "yield_wait_min_delta": -7.741666333333331,
+        "yield_wait_min_delta_ci95": [
+          -21.833333,
+          1.3916670000000053
+        ],
+        "coverage_final_delta": -0.051457333333333376,
+        "coverage_final_delta_ci95": [
+          -0.10052500000000009,
+          0.03900099999999995
+        ],
+        "checkpoints_inspected_delta": -0.6666666666666666,
+        "checkpoints_inspected_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "collisions_delta": 0.3333333333333333,
+        "collisions_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "interventions_delta": 1.0,
+        "interventions_delta_ci95": [
+          0.0,
+          2.0
+        ]
+      },
+      "risk_adaptive": {
+        "pairs": 3,
+        "utility_delta": 0.7889007320000125,
+        "utility_delta_ci95": [
+          -0.2921974560000251,
+          1.61690315600001
+        ],
+        "distance_m_delta": 206.73545433333334,
+        "distance_m_delta_ci95": [
+          -1.216842000000014,
+          538.108192
+        ],
+        "yield_wait_min_delta": -6.338888999999999,
+        "yield_wait_min_delta_ci95": [
+          -19.325,
+          1.0583329999999997
+        ],
+        "coverage_final_delta": 0.0003713333333333531,
+        "coverage_final_delta_ci95": [
+          -0.0010000000000000009,
+          0.002742000000000022
+        ],
+        "checkpoints_inspected_delta": 0.0,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 0.0,
+        "interventions_delta_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "hybrid_v52": {
+        "pairs": 3,
+        "utility_delta": -15.627679861999999,
+        "utility_delta_ci95": [
+          -46.883039585999995,
+          0.0
+        ],
+        "distance_m_delta": 36.851044,
+        "distance_m_delta_ci95": [
+          0.0,
+          110.553132
+        ],
+        "yield_wait_min_delta": -6.772222333333333,
+        "yield_wait_min_delta_ci95": [
+          -20.316667,
+          0.0
+        ],
+        "coverage_final_delta": 0.03809299999999997,
+        "coverage_final_delta_ci95": [
+          0.0,
+          0.11427899999999991
+        ],
+        "checkpoints_inspected_delta": 1.3333333333333333,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          4.0
+        ],
+        "near_misses_delta": 0.3333333333333333,
+        "near_misses_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "collisions_delta": 0.3333333333333333,
+        "collisions_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "interventions_delta": 0.3333333333333333,
+        "interventions_delta_ci95": [
+          0.0,
+          1.0
+        ]
+      },
+      "learned_v51": {
+        "pairs": 3,
+        "utility_delta": 63.70853973266667,
+        "utility_delta_ci95": [
+          -11.78334218400002,
+          202.10633387
+        ],
+        "distance_m_delta": 117.99933133333336,
+        "distance_m_delta_ci95": [
+          -33.518036999999936,
+          336.83329000000003
+        ],
+        "yield_wait_min_delta": -20.369444333333334,
+        "yield_wait_min_delta_ci95": [
+          -58.958333,
+          -0.8083330000000011
+        ],
+        "coverage_final_delta": 0.17301333333333332,
+        "coverage_final_delta_ci95": [
+          -0.00375100000000006,
+          0.519134
+        ],
+        "checkpoints_inspected_delta": 4.333333333333333,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          13.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          -1.0,
+          1.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 0.6666666666666666,
+        "interventions_delta_ci95": [
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "validation_stress_combined": {
+      "nearest_wait": {
+        "pairs": 3,
+        "utility_delta": 36.73675016933333,
+        "utility_delta_ci95": [
+          -77.464188138,
+          107.572874108
+        ],
+        "distance_m_delta": -19.950611999999996,
+        "distance_m_delta_ci95": [
+          -262.24416399999996,
+          271.880684
+        ],
+        "yield_wait_min_delta": 18.369444,
+        "yield_wait_min_delta_ci95": [
+          -32.816666999999995,
+          58.916666
+        ],
+        "coverage_final_delta": 0.0005136666666666437,
+        "coverage_final_delta_ci95": [
+          -0.21694100000000005,
+          0.170435
+        ],
+        "checkpoints_inspected_delta": 0.0,
+        "checkpoints_inspected_delta_ci95": [
+          -6.0,
+          6.0
+        ],
+        "near_misses_delta": -0.6666666666666666,
+        "near_misses_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -3.6666666666666665,
+        "interventions_delta_ci95": [
+          -10.0,
+          2.0
+        ]
+      },
+      "info_reroute": {
+        "pairs": 3,
+        "utility_delta": 47.19288055333332,
+        "utility_delta_ci95": [
+          5.107863977999955,
+          97.37595042200002
+        ],
+        "distance_m_delta": 183.69337333333337,
+        "distance_m_delta_ci95": [
+          -124.967245,
+          627.7944209999999
+        ],
+        "yield_wait_min_delta": 6.6972220000000044,
+        "yield_wait_min_delta_ci95": [
+          -48.574999999999996,
+          73.20833300000001
+        ],
+        "coverage_final_delta": 0.06718199999999998,
+        "coverage_final_delta_ci95": [
+          -0.13762400000000005,
+          0.39609900000000003
+        ],
+        "checkpoints_inspected_delta": 1.6666666666666667,
+        "checkpoints_inspected_delta_ci95": [
+          -4.0,
+          9.0
+        ],
+        "near_misses_delta": 1.6666666666666667,
+        "near_misses_delta_ci95": [
+          0.0,
+          3.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -3.0,
+        "interventions_delta_ci95": [
+          -10.0,
+          3.0
+        ]
+      },
+      "risk_adaptive": {
+        "pairs": 3,
+        "utility_delta": -36.071741302666666,
+        "utility_delta_ci95": [
+          -139.101006368,
+          58.458756745999985
+        ],
+        "distance_m_delta": 78.55353366666668,
+        "distance_m_delta_ci95": [
+          -110.71437800000001,
+          346.52740300000005
+        ],
+        "yield_wait_min_delta": -7.6138889999999995,
+        "yield_wait_min_delta_ci95": [
+          -31.45,
+          8.783332999999999
+        ],
+        "coverage_final_delta": 0.08436499999999997,
+        "coverage_final_delta_ci95": [
+          -0.0012190000000000811,
+          0.254314
+        ],
+        "checkpoints_inspected_delta": 1.0,
+        "checkpoints_inspected_delta_ci95": [
+          -2.0,
+          5.0
+        ],
+        "near_misses_delta": -0.6666666666666666,
+        "near_misses_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 1.0,
+        "interventions_delta_ci95": [
+          0.0,
+          3.0
+        ]
+      },
+      "hybrid_v52": {
+        "pairs": 3,
+        "utility_delta": 20.57801393466665,
+        "utility_delta_ci95": [
+          0.0,
+          57.58492694599999
+        ],
+        "distance_m_delta": 65.43287233333335,
+        "distance_m_delta_ci95": [
+          -140.46471099999997,
+          336.763328
+        ],
+        "yield_wait_min_delta": -11.522222333333332,
+        "yield_wait_min_delta_ci95": [
+          -29.616666999999993,
+          0.0
+        ],
+        "coverage_final_delta": 0.06686333333333333,
+        "coverage_final_delta_ci95": [
+          -0.003960999999999992,
+          0.204551
+        ],
+        "checkpoints_inspected_delta": 1.6666666666666667,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          5.0
+        ],
+        "near_misses_delta": 0.6666666666666666,
+        "near_misses_delta_ci95": [
+          0.0,
+          2.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 0.6666666666666666,
+        "interventions_delta_ci95": [
+          0.0,
+          1.0
+        ]
+      },
+      "learned_v51": {
+        "pairs": 3,
+        "utility_delta": 79.15310732733333,
+        "utility_delta_ci95": [
+          -67.19496711399998,
+          248.389344272
+        ],
+        "distance_m_delta": 294.325832,
+        "distance_m_delta_ci95": [
+          -72.89533199999994,
+          644.203096
+        ],
+        "yield_wait_min_delta": -5.213888999999999,
+        "yield_wait_min_delta_ci95": [
+          -29.799999999999997,
+          11.158332999999999
+        ],
+        "coverage_final_delta": 0.18656399999999995,
+        "coverage_final_delta_ci95": [
+          -0.12431400000000004,
+          0.45294799999999996
+        ],
+        "checkpoints_inspected_delta": 3.6666666666666665,
+        "checkpoints_inspected_delta_ci95": [
+          -4.0,
+          10.0
+        ],
+        "near_misses_delta": 1.3333333333333333,
+        "near_misses_delta_ci95": [
+          0.0,
+          3.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -2.6666666666666665,
+        "interventions_delta_ci95": [
+          -10.0,
+          3.0
+        ]
+      }
+    },
+    "validation_stress_high_humans": {
+      "nearest_wait": {
+        "pairs": 3,
+        "utility_delta": 22.041206410666675,
+        "utility_delta_ci95": [
+          -71.05097140799997,
+          162.55660340599997
+        ],
+        "distance_m_delta": -106.76454799999999,
+        "distance_m_delta_ci95": [
+          -445.43214400000005,
+          311.230363
+        ],
+        "yield_wait_min_delta": 23.588888666666666,
+        "yield_wait_min_delta_ci95": [
+          11.241666,
+          36.925
+        ],
+        "coverage_final_delta": 0.04047133333333336,
+        "coverage_final_delta_ci95": [
+          -0.27101699999999995,
+          0.446362
+        ],
+        "checkpoints_inspected_delta": 0.0,
+        "checkpoints_inspected_delta_ci95": [
+          -5.0,
+          8.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          -2.0,
+          1.3499999999999848
+        ],
+        "collisions_delta": -0.3333333333333333,
+        "collisions_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "interventions_delta": -1.0,
+        "interventions_delta_ci95": [
+          -4.0,
+          2.0
+        ]
+      },
+      "info_reroute": {
+        "pairs": 3,
+        "utility_delta": 1.1226169513333464,
+        "utility_delta_ci95": [
+          -213.557256154,
+          174.11489656800003
+        ],
+        "distance_m_delta": 36.55213566666672,
+        "distance_m_delta_ci95": [
+          -603.393197,
+          721.7418540000002
+        ],
+        "yield_wait_min_delta": 25.69444466666667,
+        "yield_wait_min_delta_ci95": [
+          -8.3,
+          77.20833400000001
+        ],
+        "coverage_final_delta": -0.08686533333333334,
+        "coverage_final_delta_ci95": [
+          -0.711732,
+          0.449613
+        ],
+        "checkpoints_inspected_delta": -1.6666666666666667,
+        "checkpoints_inspected_delta_ci95": [
+          -15.0,
+          9.0
+        ],
+        "near_misses_delta": 0.3333333333333333,
+        "near_misses_delta_ci95": [
+          -2.0,
+          2.0
+        ],
+        "collisions_delta": -0.3333333333333333,
+        "collisions_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "interventions_delta": -2.0,
+        "interventions_delta_ci95": [
+          -4.0,
+          0.0
+        ]
+      },
+      "risk_adaptive": {
+        "pairs": 3,
+        "utility_delta": 56.26372253266669,
+        "utility_delta_ci95": [
+          -21.899467029999983,
+          166.84039823
+        ],
+        "distance_m_delta": 60.71139800000001,
+        "distance_m_delta_ci95": [
+          -176.21016499999996,
+          448.450095
+        ],
+        "yield_wait_min_delta": 10.188889000000001,
+        "yield_wait_min_delta_ci95": [
+          3.941666999999999,
+          16.675
+        ],
+        "coverage_final_delta": 0.14654033333333333,
+        "coverage_final_delta_ci95": [
+          -0.01736799999999994,
+          0.40335099999999996
+        ],
+        "checkpoints_inspected_delta": 2.6666666666666665,
+        "checkpoints_inspected_delta_ci95": [
+          -0.6999999999999981,
+          8.0
+        ],
+        "near_misses_delta": 1.0,
+        "near_misses_delta_ci95": [
+          0.0,
+          2.0
+        ],
+        "collisions_delta": -0.3333333333333333,
+        "collisions_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "interventions_delta": -0.3333333333333333,
+        "interventions_delta_ci95": [
+          -2.0,
+          0.6749999999999924
+        ]
+      },
+      "hybrid_v52": {
+        "pairs": 3,
+        "utility_delta": -38.48408407799999,
+        "utility_delta_ci95": [
+          -187.68079259399997,
+          65.57675749399999
+        ],
+        "distance_m_delta": -69.63421900000002,
+        "distance_m_delta_ci95": [
+          -370.210617,
+          291.291247
+        ],
+        "yield_wait_min_delta": 33.65833333333333,
+        "yield_wait_min_delta_ci95": [
+          2.9666659999999982,
+          55.833334
+        ],
+        "coverage_final_delta": -0.10861899999999998,
+        "coverage_final_delta_ci95": [
+          -0.46016399999999996,
+          0.13278399999999996
+        ],
+        "checkpoints_inspected_delta": -3.0,
+        "checkpoints_inspected_delta_ci95": [
+          -11.0,
+          2.0
+        ],
+        "near_misses_delta": 2.3333333333333335,
+        "near_misses_delta_ci95": [
+          0.0,
+          6.0
+        ],
+        "collisions_delta": -0.3333333333333333,
+        "collisions_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "interventions_delta": 0.3333333333333333,
+        "interventions_delta_ci95": [
+          -1.0,
+          1.0
+        ]
+      },
+      "learned_v51": {
+        "pairs": 3,
+        "utility_delta": -2.8615783753333113,
+        "utility_delta_ci95": [
+          -37.353420691999986,
+          51.023754626000006
+        ],
+        "distance_m_delta": 24.555279000000002,
+        "distance_m_delta_ci95": [
+          -132.634056,
+          271.458073
+        ],
+        "yield_wait_min_delta": 18.183333333333334,
+        "yield_wait_min_delta_ci95": [
+          4.5416659999999975,
+          41.15
+        ],
+        "coverage_final_delta": 0.04022366666666671,
+        "coverage_final_delta_ci95": [
+          0.0024370000000000225,
+          0.11352900000000005
+        ],
+        "checkpoints_inspected_delta": 1.0,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          2.0
+        ],
+        "near_misses_delta": 1.3333333333333333,
+        "near_misses_delta_ci95": [
+          0.0,
+          3.0
+        ],
+        "collisions_delta": -0.3333333333333333,
+        "collisions_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "interventions_delta": 3.0,
+        "interventions_delta_ci95": [
+          2.0,
+          5.0
+        ]
+      }
+    },
+    "validation_stress_localization": {
+      "nearest_wait": {
+        "pairs": 3,
+        "utility_delta": 15.246230263333336,
+        "utility_delta_ci95": [
+          -121.72880087199998,
+          172.05644574400003
+        ],
+        "distance_m_delta": 112.6878316666667,
+        "distance_m_delta_ci95": [
+          -265.25641599999994,
+          616.901142
+        ],
+        "yield_wait_min_delta": 16.988888666666668,
+        "yield_wait_min_delta_ci95": [
+          -0.35833399999999993,
+          44.89166600000001
+        ],
+        "coverage_final_delta": 0.024442333333333288,
+        "coverage_final_delta_ci95": [
+          -0.38017600000000007,
+          0.45411299999999993
+        ],
+        "checkpoints_inspected_delta": 0.6666666666666666,
+        "checkpoints_inspected_delta_ci95": [
+          -7.0,
+          9.0
+        ],
+        "near_misses_delta": 0.3333333333333333,
+        "near_misses_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "collisions_delta": -0.3333333333333333,
+        "collisions_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "interventions_delta": 0.3333333333333333,
+        "interventions_delta_ci95": [
+          0.0,
+          1.0
+        ]
+      },
+      "info_reroute": {
+        "pairs": 3,
+        "utility_delta": 79.73711027733333,
+        "utility_delta_ci95": [
+          -10.745519033999983,
+          255.98954983400003
+        ],
+        "distance_m_delta": 358.62349866666665,
+        "distance_m_delta_ci95": [
+          184.450931,
+          568.446292
+        ],
+        "yield_wait_min_delta": 0.5833333333333334,
+        "yield_wait_min_delta_ci95": [
+          -0.266667,
+          1.9666670000000002
+        ],
+        "coverage_final_delta": 0.1777023333333333,
+        "coverage_final_delta_ci95": [
+          -0.0043920000000000625,
+          0.529882
+        ],
+        "checkpoints_inspected_delta": 4.666666666666667,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          14.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "collisions_delta": -0.3333333333333333,
+        "collisions_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "interventions_delta": -0.3333333333333333,
+        "interventions_delta_ci95": [
+          -1.0,
+          0.0
+        ]
+      },
+      "risk_adaptive": {
+        "pairs": 3,
+        "utility_delta": 53.19298877000002,
+        "utility_delta_ci95": [
+          -11.878243704000027,
+          167.94548749800003
+        ],
+        "distance_m_delta": 250.09939500000004,
+        "distance_m_delta_ci95": [
+          -132.79938199999998,
+          746.005314
+        ],
+        "yield_wait_min_delta": 3.4888886666666665,
+        "yield_wait_min_delta_ci95": [
+          0.14166600000000001,
+          6.6166670000000005
+        ],
+        "coverage_final_delta": 0.13876166666666664,
+        "coverage_final_delta_ci95": [
+          -0.026662999999999992,
+          0.41735399999999995
+        ],
+        "checkpoints_inspected_delta": 3.0,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          9.0
+        ],
+        "near_misses_delta": 0.3333333333333333,
+        "near_misses_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "collisions_delta": -0.3333333333333333,
+        "collisions_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "interventions_delta": 0.3333333333333333,
+        "interventions_delta_ci95": [
+          0.0,
+          1.0
+        ]
+      },
+      "hybrid_v52": {
+        "pairs": 3,
+        "utility_delta": 0.0,
+        "utility_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "distance_m_delta": 0.0,
+        "distance_m_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "yield_wait_min_delta": 0.0,
+        "yield_wait_min_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "coverage_final_delta": 0.0,
+        "coverage_final_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "checkpoints_inspected_delta": 0.0,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 0.0,
+        "interventions_delta_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "learned_v51": {
+        "pairs": 3,
+        "utility_delta": 38.48204423466668,
+        "utility_delta_ci95": [
+          -40.800599293999966,
+          173.54593969400003
+        ],
+        "distance_m_delta": 286.63796900000006,
+        "distance_m_delta_ci95": [
+          51.86802700000004,
+          448.04036700000006
+        ],
+        "yield_wait_min_delta": 7.405555666666667,
+        "yield_wait_min_delta_ci95": [
+          -0.36666699999999985,
+          19.408334
+        ],
+        "coverage_final_delta": 0.12101333333333329,
+        "coverage_final_delta_ci95": [
+          -0.031054000000000026,
+          0.41085199999999994
+        ],
+        "checkpoints_inspected_delta": 3.0,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          9.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "collisions_delta": -0.3333333333333333,
+        "collisions_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "interventions_delta": 1.3333333333333333,
+        "interventions_delta_ci95": [
+          0.0,
+          3.0
+        ]
+      }
+    },
+    "validation_stress_sensor": {
+      "nearest_wait": {
+        "pairs": 3,
+        "utility_delta": -21.08706135133329,
+        "utility_delta_ci95": [
+          -61.16901877199999,
+          7.145139120000039
+        ],
+        "distance_m_delta": -88.70493733333338,
+        "distance_m_delta_ci95": [
+          -153.17901500000005,
+          -17.14249600000005
+        ],
+        "yield_wait_min_delta": 6.2416670000000005,
+        "yield_wait_min_delta_ci95": [
+          -0.641667,
+          17.183334000000002
+        ],
+        "coverage_final_delta": -0.05644133333333334,
+        "coverage_final_delta_ci95": [
+          -0.13833099999999998,
+          0.0010000000000000009
+        ],
+        "checkpoints_inspected_delta": -1.3333333333333333,
+        "checkpoints_inspected_delta_ci95": [
+          -4.0,
+          0.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 0.0,
+        "interventions_delta_ci95": [
+          -1.0,
+          1.0
+        ]
+      },
+      "info_reroute": {
+        "pairs": 3,
+        "utility_delta": -211.14077115,
+        "utility_delta_ci95": [
+          -646.811759606,
+          9.672811596000003
+        ],
+        "distance_m_delta": -213.34759833333337,
+        "distance_m_delta_ci95": [
+          -796.295783,
+          163.19158500000003
+        ],
+        "yield_wait_min_delta": -1.3638886666666667,
+        "yield_wait_min_delta_ci95": [
+          -2.1583330000000003,
+          0.083334
+        ],
+        "coverage_final_delta": -0.267861,
+        "coverage_final_delta_ci95": [
+          -0.8077169999999999,
+          0.03825999999999996
+        ],
+        "checkpoints_inspected_delta": -6.0,
+        "checkpoints_inspected_delta_ci95": [
+          -19.0,
+          1.0
+        ],
+        "near_misses_delta": 0.3333333333333333,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.6666666666666666
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 5.0,
+        "interventions_delta_ci95": [
+          0.0,
+          15.0
+        ]
+      },
+      "risk_adaptive": {
+        "pairs": 3,
+        "utility_delta": -3.3103397413333178,
+        "utility_delta_ci95": [
+          -24.832427609999996,
+          11.675260835999978
+        ],
+        "distance_m_delta": 60.887692666666645,
+        "distance_m_delta_ci95": [
+          -27.375601999999958,
+          191.65799499999991
+        ],
+        "yield_wait_min_delta": -1.8472219999999997,
+        "yield_wait_min_delta_ci95": [
+          -3.0999999999999996,
+          0.483334
+        ],
+        "coverage_final_delta": -0.01564033333333333,
+        "coverage_final_delta_ci95": [
+          -0.03808699999999998,
+          -0.0035009999999999764
+        ],
+        "checkpoints_inspected_delta": -0.3333333333333333,
+        "checkpoints_inspected_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 0.3333333333333333,
+        "interventions_delta_ci95": [
+          0.0,
+          1.0
+        ]
+      },
+      "hybrid_v52": {
+        "pairs": 3,
+        "utility_delta": 2.3509057480000024,
+        "utility_delta_ci95": [
+          0.0,
+          7.052717244000007
+        ],
+        "distance_m_delta": -5.11204433333334,
+        "distance_m_delta_ci95": [
+          -15.336133000000018,
+          0.0
+        ],
+        "yield_wait_min_delta": -0.23888900000000005,
+        "yield_wait_min_delta_ci95": [
+          -0.7166670000000002,
+          0.0
+        ],
+        "coverage_final_delta": -0.0001666666666666853,
+        "coverage_final_delta_ci95": [
+          -0.000500000000000056,
+          0.0
+        ],
+        "checkpoints_inspected_delta": 0.0,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -0.3333333333333333,
+        "interventions_delta_ci95": [
+          -1.0,
+          0.0
+        ]
+      },
+      "learned_v51": {
+        "pairs": 3,
+        "utility_delta": -93.47447495666665,
+        "utility_delta_ci95": [
+          -202.98708368400003,
+          -19.729804315999985
+        ],
+        "distance_m_delta": -359.65726,
+        "distance_m_delta_ci95": [
+          -637.111112,
+          43.312220000000025
+        ],
+        "yield_wait_min_delta": 32.163889000000005,
+        "yield_wait_min_delta_ci95": [
+          12.491667,
+          64.40833400000001
+        ],
+        "coverage_final_delta": -0.23157233333333335,
+        "coverage_final_delta_ci95": [
+          -0.636763,
+          -0.0025000000000000577
+        ],
+        "checkpoints_inspected_delta": -5.0,
+        "checkpoints_inspected_delta_ci95": [
+          -13.0,
+          0.0
+        ],
+        "near_misses_delta": 0.6666666666666666,
+        "near_misses_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 2.0,
+        "interventions_delta_ci95": [
+          1.0,
+          3.0
+        ]
+      }
+    }
+  },
+  "paired_vs_learned_v51": {
+    "validation_ood": {
+      "nearest_wait": {
+        "pairs": 6,
+        "utility_delta": 9.72358296433334,
+        "utility_delta_ci95": [
+          -1.399013386333318,
+          25.367866632333346
+        ],
+        "distance_m_delta": -94.48994866666665,
+        "distance_m_delta_ci95": [
+          -166.0172888333333,
+          -33.70993034583335
+        ],
+        "yield_wait_min_delta": 0.6069445000000006,
+        "yield_wait_min_delta_ci95": [
+          -1.8938192208333327,
+          3.275590224999997
+        ],
+        "coverage_final_delta": -0.0067956666666666625,
+        "coverage_final_delta_ci95": [
+          -0.014022666666666647,
+          0.0005764999999999983
+        ],
+        "checkpoints_inspected_delta": 0.3333333333333333,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          -0.5,
+          0.5
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -0.5,
+        "interventions_delta_ci95": [
+          -0.8333333333333334,
+          -0.16666666666666666
+        ]
+      },
+      "info_reroute": {
+        "pairs": 6,
+        "utility_delta": 1.6992297513333388,
+        "utility_delta_ci95": [
+          -12.08592957833335,
+          18.278991631000025
+        ],
+        "distance_m_delta": 168.78044983333334,
+        "distance_m_delta_ci95": [
+          114.6336066666667,
+          233.87219416666667
+        ],
+        "yield_wait_min_delta": -2.2111111666666665,
+        "yield_wait_min_delta_ci95": [
+          -7.4358333375,
+          2.1221874958333284
+        ],
+        "coverage_final_delta": -0.00404666666666668,
+        "coverage_final_delta_ci95": [
+          -0.02103283333333335,
+          0.015246499999999977
+        ],
+        "checkpoints_inspected_delta": 0.3333333333333333,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 0.16666666666666666,
+        "interventions_delta_ci95": [
+          -0.6666666666666666,
+          1.0
+        ]
+      },
+      "risk_adaptive": {
+        "pairs": 6,
+        "utility_delta": -85.43486873533332,
+        "utility_delta_ci95": [
+          -221.3095161744583,
+          18.372716047849988
+        ],
+        "distance_m_delta": -88.942476,
+        "distance_m_delta_ci95": [
+          -168.7306303375,
+          -0.8502414916666733
+        ],
+        "yield_wait_min_delta": 5.791666666666667,
+        "yield_wait_min_delta_ci95": [
+          -8.065277833333333,
+          24.793055166666665
+        ],
+        "coverage_final_delta": -0.13095166666666666,
+        "coverage_final_delta_ci95": [
+          -0.2746598416666667,
+          0.00632000000000003
+        ],
+        "checkpoints_inspected_delta": -2.8333333333333335,
+        "checkpoints_inspected_delta_ci95": [
+          -6.5,
+          0.6666666666666666
+        ],
+        "near_misses_delta": 0.16666666666666666,
+        "near_misses_delta_ci95": [
+          -0.5,
+          1.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 1.8333333333333333,
+        "interventions_delta_ci95": [
+          -0.5,
+          4.666666666666667
+        ]
+      },
+      "hybrid_v51": {
+        "pairs": 6,
+        "utility_delta": 4.105379970333345,
+        "utility_delta_ci95": [
+          -9.645342933666655,
+          20.862468343525027
+        ],
+        "distance_m_delta": 60.24896016666668,
+        "distance_m_delta_ci95": [
+          22.219286666666676,
+          111.86165030833334
+        ],
+        "yield_wait_min_delta": 0.19722200000000023,
+        "yield_wait_min_delta_ci95": [
+          -6.5958335,
+          4.994895445833333
+        ],
+        "coverage_final_delta": -0.005015833333333349,
+        "coverage_final_delta_ci95": [
+          -0.015734166666666678,
+          0.007780270833333292
+        ],
+        "checkpoints_inspected_delta": 0.3333333333333333,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "near_misses_delta": -0.16666666666666666,
+        "near_misses_delta_ci95": [
+          -0.5,
+          0.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 0.16666666666666666,
+        "interventions_delta_ci95": [
+          -0.6666666666666666,
+          1.1666666666666667
+        ]
+      },
+      "hybrid_v52": {
+        "pairs": 6,
+        "utility_delta": 2.715537993666653,
+        "utility_delta_ci95": [
+          -11.757531506658353,
+          21.595388699999972
+        ],
+        "distance_m_delta": 110.56733933333335,
+        "distance_m_delta_ci95": [
+          35.480185833333344,
+          201.31115480416648
+        ],
+        "yield_wait_min_delta": -0.5083334999999997,
+        "yield_wait_min_delta_ci95": [
+          -6.918055666666665,
+          3.6980553333333326
+        ],
+        "coverage_final_delta": -0.006170000000000009,
+        "coverage_final_delta_ci95": [
+          -0.016627804166666683,
+          0.005749499999999981
+        ],
+        "checkpoints_inspected_delta": 0.3333333333333333,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          -0.33749999999999974,
+          0.5
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 0.16666666666666666,
+        "interventions_delta_ci95": [
+          -0.6666666666666666,
+          1.0
+        ]
+      }
+    },
+    "validation_procedural": {
+      "nearest_wait": {
+        "pairs": 12,
+        "utility_delta": -4.0545354133333396,
+        "utility_delta_ci95": [
+          -80.30551431412499,
+          53.56652589568748
+        ],
+        "distance_m_delta": 23.92442166666665,
+        "distance_m_delta_ci95": [
+          -135.27863708541668,
+          177.70013938124995
+        ],
+        "yield_wait_min_delta": -12.604166666666666,
+        "yield_wait_min_delta_ci95": [
+          -20.022222277083333,
+          -6.156701254166667
+        ],
+        "coverage_final_delta": 0.05196283333333335,
+        "coverage_final_delta_ci95": [
+          -0.038896675,
+          0.18720189166666665
+        ],
+        "checkpoints_inspected_delta": 0.8333333333333334,
+        "checkpoints_inspected_delta_ci95": [
+          -1.4166666666666667,
+          3.5
+        ],
+        "near_misses_delta": -0.25,
+        "near_misses_delta_ci95": [
+          -0.8333333333333334,
+          0.3333333333333333
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -0.25,
+        "interventions_delta_ci95": [
+          -1.5,
+          1.25
+        ]
+      },
+      "info_reroute": {
+        "pairs": 12,
+        "utility_delta": 21.496352034500006,
+        "utility_delta_ci95": [
+          -9.224308545987514,
+          64.5768092522292
+        ],
+        "distance_m_delta": 492.52788975000004,
+        "distance_m_delta_ci95": [
+          300.9423650291667,
+          717.7552312458333
+        ],
+        "yield_wait_min_delta": -18.077083166666668,
+        "yield_wait_min_delta_ci95": [
+          -29.995329670833325,
+          -7.662777666666668
+        ],
+        "coverage_final_delta": 0.08292325000000002,
+        "coverage_final_delta_ci95": [
+          -0.0043327124999999736,
+          0.22411158333333334
+        ],
+        "checkpoints_inspected_delta": 1.3333333333333333,
+        "checkpoints_inspected_delta_ci95": [
+          -0.75,
+          4.168749999999998
+        ],
+        "near_misses_delta": 0.6666666666666666,
+        "near_misses_delta_ci95": [
+          -0.08333333333333333,
+          1.6687499999999982
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -0.8333333333333334,
+        "interventions_delta_ci95": [
+          -1.9166666666666667,
+          0.16666666666666666
+        ]
+      },
+      "risk_adaptive": {
+        "pairs": 12,
+        "utility_delta": -18.65346402833333,
+        "utility_delta_ci95": [
+          -80.58338875036247,
+          36.5032422199375
+        ],
+        "distance_m_delta": 98.64499375000001,
+        "distance_m_delta_ci95": [
+          -161.4202437125,
+          440.9070254520833
+        ],
+        "yield_wait_min_delta": -13.293750083333336,
+        "yield_wait_min_delta_ci95": [
+          -26.56611108541666,
+          -3.402118110416667
+        ],
+        "coverage_final_delta": -0.004561249999999989,
+        "coverage_final_delta_ci95": [
+          -0.08934709166666666,
+          0.0939623333333333
+        ],
+        "checkpoints_inspected_delta": -0.25,
+        "checkpoints_inspected_delta_ci95": [
+          -2.0833333333333335,
+          1.5854166666666647
+        ],
+        "near_misses_delta": 0.08333333333333333,
+        "near_misses_delta_ci95": [
+          -0.6666666666666666,
+          0.75
+        ],
+        "collisions_delta": 0.08333333333333333,
+        "collisions_delta_ci95": [
+          0.0,
+          0.25
+        ],
+        "interventions_delta": 0.25,
+        "interventions_delta_ci95": [
+          -0.9166666666666666,
+          1.5833333333333333
+        ]
+      },
+      "hybrid_v51": {
+        "pairs": 12,
+        "utility_delta": 26.96732932233333,
+        "utility_delta_ci95": [
+          -4.034088252866672,
+          64.00808812242916
+        ],
+        "distance_m_delta": 201.55461449999999,
+        "distance_m_delta_ci95": [
+          44.661001320833336,
+          383.5998445979167
+        ],
+        "yield_wait_min_delta": -14.127083166666665,
+        "yield_wait_min_delta_ci95": [
+          -25.111059025000003,
+          -4.542794777083336
+        ],
+        "coverage_final_delta": 0.08045975000000001,
+        "coverage_final_delta_ci95": [
+          -0.011719856249999985,
+          0.2313912833333333
+        ],
+        "checkpoints_inspected_delta": 1.1666666666666667,
+        "checkpoints_inspected_delta_ci95": [
+          -0.5833333333333334,
+          3.5
+        ],
+        "near_misses_delta": 0.16666666666666666,
+        "near_misses_delta_ci95": [
+          -0.25,
+          0.5833333333333334
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -0.6666666666666666,
+        "interventions_delta_ci95": [
+          -1.6666666666666667,
+          0.3333333333333333
+        ]
+      },
+      "hybrid_v52": {
+        "pairs": 12,
+        "utility_delta": 15.185073383166666,
+        "utility_delta_ci95": [
+          -23.710215249829172,
+          59.22301815112914
+        ],
+        "distance_m_delta": 243.39290741666665,
+        "distance_m_delta_ci95": [
+          50.42901431666666,
+          474.025506375
+        ],
+        "yield_wait_min_delta": -12.4354165,
+        "yield_wait_min_delta_ci95": [
+          -25.770103893749997,
+          0.4183162770833287
+        ],
+        "coverage_final_delta": 0.05738216666666668,
+        "coverage_final_delta_ci95": [
+          -0.048729839583333316,
+          0.24177798750000004
+        ],
+        "checkpoints_inspected_delta": 0.5833333333333334,
+        "checkpoints_inspected_delta_ci95": [
+          -1.5020833333333332,
+          3.25
+        ],
+        "near_misses_delta": -0.25,
+        "near_misses_delta_ci95": [
+          -0.9166666666666666,
+          0.3333333333333333
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -0.16666666666666666,
+        "interventions_delta_ci95": [
+          -1.5,
+          1.3333333333333333
+        ]
+      }
+    },
+    "validation_stress_blockage": {
+      "nearest_wait": {
+        "pairs": 3,
+        "utility_delta": -65.44090388466665,
+        "utility_delta_ci95": [
+          -207.97030557000002,
+          7.896528638000035
+        ],
+        "distance_m_delta": -143.026939,
+        "distance_m_delta_ci95": [
+          -498.40431000000007,
+          62.438233999999966
+        ],
+        "yield_wait_min_delta": -0.6111113333333332,
+        "yield_wait_min_delta_ci95": [
+          -1.2416669999999996,
+          0.375
+        ],
+        "coverage_final_delta": -0.21670600000000004,
+        "coverage_final_delta_ci95": [
+          -0.6496230000000001,
+          0.0070069999999999855
+        ],
+        "checkpoints_inspected_delta": -3.6666666666666665,
+        "checkpoints_inspected_delta_ci95": [
+          -11.0,
+          0.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "collisions_delta": 0.3333333333333333,
+        "collisions_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "interventions_delta": -0.3333333333333333,
+        "interventions_delta_ci95": [
+          -1.0,
+          0.0
+        ]
+      },
+      "info_reroute": {
+        "pairs": 3,
+        "utility_delta": -110.493083956,
+        "utility_delta_ci95": [
+          -253.062319032,
+          0.7942024499999718
+        ],
+        "distance_m_delta": -116.76077466666668,
+        "distance_m_delta_ci95": [
+          -425.69060599999995,
+          134.37298500000003
+        ],
+        "yield_wait_min_delta": 12.627778000000001,
+        "yield_wait_min_delta_ci95": [
+          -21.025,
+          60.35
+        ],
+        "coverage_final_delta": -0.2244706666666667,
+        "coverage_final_delta_ci95": [
+          -0.611982,
+          0.03534399999999993
+        ],
+        "checkpoints_inspected_delta": -5.0,
+        "checkpoints_inspected_delta_ci95": [
+          -14.0,
+          0.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          -1.0,
+          1.0
+        ],
+        "collisions_delta": 0.3333333333333333,
+        "collisions_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "interventions_delta": 0.3333333333333333,
+        "interventions_delta_ci95": [
+          0.0,
+          1.0
+        ]
+      },
+      "risk_adaptive": {
+        "pairs": 3,
+        "utility_delta": -62.919639000666656,
+        "utility_delta_ci95": [
+          -200.489430714,
+          11.491144727999995
+        ],
+        "distance_m_delta": 88.73612299999996,
+        "distance_m_delta_ci95": [
+          -338.0501320000001,
+          571.626229
+        ],
+        "yield_wait_min_delta": 14.030555333333332,
+        "yield_wait_min_delta_ci95": [
+          -18.516666999999998,
+          58.208333
+        ],
+        "coverage_final_delta": -0.172642,
+        "coverage_final_delta_ci95": [
+          -0.5197620000000001,
+          0.002751000000000059
+        ],
+        "checkpoints_inspected_delta": -4.333333333333333,
+        "checkpoints_inspected_delta_ci95": [
+          -13.0,
+          0.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          -1.0,
+          1.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -0.6666666666666666,
+        "interventions_delta_ci95": [
+          -1.0,
+          0.0
+        ]
+      },
+      "hybrid_v51": {
+        "pairs": 3,
+        "utility_delta": -63.70853973266667,
+        "utility_delta_ci95": [
+          -202.10633387,
+          11.78334218400002
+        ],
+        "distance_m_delta": -117.99933133333336,
+        "distance_m_delta_ci95": [
+          -336.83329000000003,
+          33.518036999999936
+        ],
+        "yield_wait_min_delta": 20.369444333333334,
+        "yield_wait_min_delta_ci95": [
+          0.8083330000000011,
+          58.958333
+        ],
+        "coverage_final_delta": -0.17301333333333332,
+        "coverage_final_delta_ci95": [
+          -0.519134,
+          0.00375100000000006
+        ],
+        "checkpoints_inspected_delta": -4.333333333333333,
+        "checkpoints_inspected_delta_ci95": [
+          -13.0,
+          0.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          -1.0,
+          1.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -0.6666666666666666,
+        "interventions_delta_ci95": [
+          -1.0,
+          0.0
+        ]
+      },
+      "hybrid_v52": {
+        "pairs": 3,
+        "utility_delta": -79.33621959466667,
+        "utility_delta_ci95": [
+          -202.10633387,
+          -0.802627512000015
+        ],
+        "distance_m_delta": -81.14828733333336,
+        "distance_m_delta_ci95": [
+          -336.83329000000003,
+          144.07116899999994
+        ],
+        "yield_wait_min_delta": 13.597222,
+        "yield_wait_min_delta_ci95": [
+          -19.508333999999998,
+          58.958333
+        ],
+        "coverage_final_delta": -0.13492033333333334,
+        "coverage_final_delta_ci95": [
+          -0.519134,
+          0.11802999999999997
+        ],
+        "checkpoints_inspected_delta": -3.0,
+        "checkpoints_inspected_delta_ci95": [
+          -13.0,
+          4.0
+        ],
+        "near_misses_delta": 0.3333333333333333,
+        "near_misses_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "collisions_delta": 0.3333333333333333,
+        "collisions_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "interventions_delta": -0.3333333333333333,
+        "interventions_delta_ci95": [
+          -1.0,
+          0.0
+        ]
+      }
+    },
+    "validation_stress_combined": {
+      "nearest_wait": {
+        "pairs": 3,
+        "utility_delta": -42.41635715800001,
+        "utility_delta_ci95": [
+          -140.816470164,
+          23.836619713999994
+        ],
+        "distance_m_delta": -314.276444,
+        "distance_m_delta_ci95": [
+          -713.691452,
+          -39.78904799999998
+        ],
+        "yield_wait_min_delta": 23.583333,
+        "yield_wait_min_delta_ci95": [
+          -3.016666999999998,
+          55.916666
+        ],
+        "coverage_final_delta": -0.18605033333333335,
+        "coverage_final_delta_ci95": [
+          -0.527289,
+          0.010301000000000005
+        ],
+        "checkpoints_inspected_delta": -3.6666666666666665,
+        "checkpoints_inspected_delta_ci95": [
+          -10.0,
+          1.0
+        ],
+        "near_misses_delta": -2.0,
+        "near_misses_delta_ci95": [
+          -4.0,
+          -1.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -1.0,
+        "interventions_delta_ci95": [
+          -2.0,
+          0.0
+        ]
+      },
+      "info_reroute": {
+        "pairs": 3,
+        "utility_delta": -31.960226774000017,
+        "utility_delta_ci95": [
+          -125.82600947533332,
+          72.30283109199993
+        ],
+        "distance_m_delta": -110.63245866666666,
+        "distance_m_delta_ci95": [
+          -769.170341,
+          316.124689
+        ],
+        "yield_wait_min_delta": 11.911111000000005,
+        "yield_wait_min_delta_ci95": [
+          -18.775,
+          70.20833300000001
+        ],
+        "coverage_final_delta": -0.11938199999999995,
+        "coverage_final_delta_ci95": [
+          -0.3981513333333333,
+          0.16504100000000005
+        ],
+        "checkpoints_inspected_delta": -2.0,
+        "checkpoints_inspected_delta_ci95": [
+          -14.0,
+          4.0
+        ],
+        "near_misses_delta": 0.3333333333333333,
+        "near_misses_delta_ci95": [
+          -1.0,
+          3.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -0.3333333333333333,
+        "interventions_delta_ci95": [
+          -1.0,
+          0.0
+        ]
+      },
+      "risk_adaptive": {
+        "pairs": 3,
+        "utility_delta": -115.22484863,
+        "utility_delta_ci95": [
+          -387.4903506399999,
+          39.621992827999975
+        ],
+        "distance_m_delta": -215.7722983333334,
+        "distance_m_delta_ci95": [
+          -644.3555200000001,
+          34.85767100000004
+        ],
+        "yield_wait_min_delta": -2.399999999999999,
+        "yield_wait_min_delta_ci95": [
+          -3.174999999999999,
+          -1.6499999999999986
+        ],
+        "coverage_final_delta": -0.102199,
+        "coverage_final_delta_ci95": [
+          -0.45294799999999996,
+          0.12309499999999995
+        ],
+        "checkpoints_inspected_delta": -2.6666666666666665,
+        "checkpoints_inspected_delta_ci95": [
+          -10.0,
+          2.0
+        ],
+        "near_misses_delta": -2.0,
+        "near_misses_delta_ci95": [
+          -4.0,
+          -1.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 3.6666666666666665,
+        "interventions_delta_ci95": [
+          0.0,
+          10.0
+        ]
+      },
+      "hybrid_v51": {
+        "pairs": 3,
+        "utility_delta": -79.15310732733333,
+        "utility_delta_ci95": [
+          -248.389344272,
+          67.19496711399998
+        ],
+        "distance_m_delta": -294.325832,
+        "distance_m_delta_ci95": [
+          -644.203096,
+          72.89533199999994
+        ],
+        "yield_wait_min_delta": 5.213888999999999,
+        "yield_wait_min_delta_ci95": [
+          -11.158332999999999,
+          29.799999999999997
+        ],
+        "coverage_final_delta": -0.18656399999999995,
+        "coverage_final_delta_ci95": [
+          -0.45294799999999996,
+          0.12431400000000004
+        ],
+        "checkpoints_inspected_delta": -3.6666666666666665,
+        "checkpoints_inspected_delta_ci95": [
+          -10.0,
+          4.0
+        ],
+        "near_misses_delta": -1.3333333333333333,
+        "near_misses_delta_ci95": [
+          -3.0,
+          0.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 2.6666666666666665,
+        "interventions_delta_ci95": [
+          -1.6666666666666667,
+          10.0
+        ]
+      },
+      "hybrid_v52": {
+        "pairs": 3,
+        "utility_delta": -58.57509339266668,
+        "utility_delta_ci95": [
+          -248.389344272,
+          71.34408197199994
+        ],
+        "distance_m_delta": -228.89295966666666,
+        "distance_m_delta_ci95": [
+          -644.203096,
+          25.093596000000048
+        ],
+        "yield_wait_min_delta": -6.30833333333333,
+        "yield_wait_min_delta_ci95": [
+          -16.108333,
+          0.18333300000000463
+        ],
+        "coverage_final_delta": -0.11970066666666664,
+        "coverage_final_delta_ci95": [
+          -0.45294799999999996,
+          0.12035300000000004
+        ],
+        "checkpoints_inspected_delta": -2.0,
+        "checkpoints_inspected_delta_ci95": [
+          -10.0,
+          4.0
+        ],
+        "near_misses_delta": -0.6666666666666666,
+        "near_misses_delta_ci95": [
+          -3.0,
+          2.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 3.3333333333333335,
+        "interventions_delta_ci95": [
+          -2.0,
+          10.0
+        ]
+      }
+    },
+    "validation_stress_high_humans": {
+      "nearest_wait": {
+        "pairs": 3,
+        "utility_delta": 24.902784785999987,
+        "utility_delta_ci95": [
+          -33.69755071599998,
+          111.53284877999995
+        ],
+        "distance_m_delta": -131.319827,
+        "distance_m_delta_ci95": [
+          -312.798088,
+          39.77229
+        ],
+        "yield_wait_min_delta": 5.405555333333333,
+        "yield_wait_min_delta_ci95": [
+          -18.55,
+          28.066665999999998
+        ],
+        "coverage_final_delta": 0.00024766666666664605,
+        "coverage_final_delta_ci95": [
+          -0.275722,
+          0.33283299999999993
+        ],
+        "checkpoints_inspected_delta": -1.0,
+        "checkpoints_inspected_delta_ci95": [
+          -6.0,
+          6.0
+        ],
+        "near_misses_delta": -1.3333333333333333,
+        "near_misses_delta_ci95": [
+          -3.0,
+          0.024999999999977263
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -4.0,
+        "interventions_delta_ci95": [
+          -6.0,
+          0.0
+        ]
+      },
+      "info_reroute": {
+        "pairs": 3,
+        "utility_delta": 3.98419532666666,
+        "utility_delta_ci95": [
+          -176.203835462,
+          123.091141942
+        ],
+        "distance_m_delta": 11.996856666666702,
+        "distance_m_delta_ci95": [
+          -470.759141,
+          450.28378100000003
+        ],
+        "yield_wait_min_delta": 7.511111333333332,
+        "yield_wait_min_delta_ci95": [
+          -32.975,
+          68.35
+        ],
+        "coverage_final_delta": -0.127089,
+        "coverage_final_delta_ci95": [
+          -0.716437,
+          0.3360839999999999
+        ],
+        "checkpoints_inspected_delta": -2.6666666666666665,
+        "checkpoints_inspected_delta_ci95": [
+          -16.0,
+          7.0
+        ],
+        "near_misses_delta": -1.0,
+        "near_misses_delta_ci95": [
+          -2.0,
+          0.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -5.0,
+        "interventions_delta_ci95": [
+          -7.0,
+          -2.0
+        ]
+      },
+      "risk_adaptive": {
+        "pairs": 3,
+        "utility_delta": 59.12530090800001,
+        "utility_delta_ci95": [
+          0.3556020299999716,
+          115.81664360400002
+        ],
+        "distance_m_delta": 36.15611900000001,
+        "distance_m_delta_ci95": [
+          -111.05198499999995,
+          176.992022
+        ],
+        "yield_wait_min_delta": -7.994444333333333,
+        "yield_wait_min_delta_ci95": [
+          -24.475000000000005,
+          5.4083340000000035
+        ],
+        "coverage_final_delta": 0.10631666666666661,
+        "coverage_final_delta_ci95": [
+          -0.01980499999999996,
+          0.2898219999999999
+        ],
+        "checkpoints_inspected_delta": 1.6666666666666667,
+        "checkpoints_inspected_delta_ci95": [
+          -1.0249999999999986,
+          6.0
+        ],
+        "near_misses_delta": -0.3333333333333333,
+        "near_misses_delta_ci95": [
+          -2.0,
+          1.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -3.3333333333333335,
+        "interventions_delta_ci95": [
+          -4.0,
+          -2.0
+        ]
+      },
+      "hybrid_v51": {
+        "pairs": 3,
+        "utility_delta": 2.8615783753333113,
+        "utility_delta_ci95": [
+          -51.023754626000006,
+          37.353420691999986
+        ],
+        "distance_m_delta": -24.555279000000002,
+        "distance_m_delta_ci95": [
+          -271.458073,
+          132.634056
+        ],
+        "yield_wait_min_delta": -18.183333333333334,
+        "yield_wait_min_delta_ci95": [
+          -41.15,
+          -4.5416659999999975
+        ],
+        "coverage_final_delta": -0.04022366666666671,
+        "coverage_final_delta_ci95": [
+          -0.11352900000000005,
+          -0.0024370000000000225
+        ],
+        "checkpoints_inspected_delta": -1.0,
+        "checkpoints_inspected_delta_ci95": [
+          -2.0,
+          0.0
+        ],
+        "near_misses_delta": -1.3333333333333333,
+        "near_misses_delta_ci95": [
+          -3.0,
+          0.0
+        ],
+        "collisions_delta": 0.3333333333333333,
+        "collisions_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "interventions_delta": -3.0,
+        "interventions_delta_ci95": [
+          -5.0,
+          -2.0
+        ]
+      },
+      "hybrid_v52": {
+        "pairs": 3,
+        "utility_delta": -35.62250570266667,
+        "utility_delta_ci95": [
+          -150.32737190199998,
+          28.906851925999973
+        ],
+        "distance_m_delta": -94.18949800000001,
+        "distance_m_delta_ci95": [
+          -237.576561,
+          19.833173999999985
+        ],
+        "yield_wait_min_delta": 15.475,
+        "yield_wait_min_delta_ci95": [
+          -1.5749999999999993,
+          46.975
+        ],
+        "coverage_final_delta": -0.1488426666666667,
+        "coverage_final_delta_ci95": [
+          -0.46486900000000003,
+          0.01925499999999991
+        ],
+        "checkpoints_inspected_delta": -4.0,
+        "checkpoints_inspected_delta_ci95": [
+          -12.0,
+          0.0
+        ],
+        "near_misses_delta": 1.0,
+        "near_misses_delta_ci95": [
+          0.0,
+          3.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -2.6666666666666665,
+        "interventions_delta_ci95": [
+          -4.0,
+          -1.0
+        ]
+      }
+    },
+    "validation_stress_localization": {
+      "nearest_wait": {
+        "pairs": 3,
+        "utility_delta": -23.235813971333343,
+        "utility_delta_ci95": [
+          -80.92820157800001,
+          12.710253613999981
+        ],
+        "distance_m_delta": -173.95013733333334,
+        "distance_m_delta_ci95": [
+          -625.261929,
+          168.860775
+        ],
+        "yield_wait_min_delta": 9.583333,
+        "yield_wait_min_delta_ci95": [
+          -12.975,
+          41.716666
+        ],
+        "coverage_final_delta": -0.096571,
+        "coverage_final_delta_ci95": [
+          -0.3491220000000001,
+          0.043260999999999994
+        ],
+        "checkpoints_inspected_delta": -2.3333333333333335,
+        "checkpoints_inspected_delta_ci95": [
+          -7.0,
+          0.0
+        ],
+        "near_misses_delta": 0.3333333333333333,
+        "near_misses_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -1.0,
+        "interventions_delta_ci95": [
+          -2.0,
+          0.0
+        ]
+      },
+      "info_reroute": {
+        "pairs": 3,
+        "utility_delta": 41.25506604266665,
+        "utility_delta_ci95": [
+          11.266507727999993,
+          82.44361013999998
+        ],
+        "distance_m_delta": 71.98552966666664,
+        "distance_m_delta_ci95": [
+          -37.03224,
+          132.58290399999998
+        ],
+        "yield_wait_min_delta": -6.8222223333333325,
+        "yield_wait_min_delta_ci95": [
+          -17.441667,
+          0.09999999999999987
+        ],
+        "coverage_final_delta": 0.056689000000000024,
+        "coverage_final_delta_ci95": [
+          0.024375000000000036,
+          0.11903000000000008
+        ],
+        "checkpoints_inspected_delta": 1.6666666666666667,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          5.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -1.6666666666666667,
+        "interventions_delta_ci95": [
+          -3.0,
+          -1.0
+        ]
+      },
+      "risk_adaptive": {
+        "pairs": 3,
+        "utility_delta": 14.710944535333331,
+        "utility_delta_ci95": [
+          -5.60045219600002,
+          44.312321810000014
+        ],
+        "distance_m_delta": -36.53857400000006,
+        "distance_m_delta_ci95": [
+          -492.80489500000004,
+          297.96494699999994
+        ],
+        "yield_wait_min_delta": -3.916666999999999,
+        "yield_wait_min_delta_ci95": [
+          -12.791666999999999,
+          4.075
+        ],
+        "coverage_final_delta": 0.017748333333333366,
+        "coverage_final_delta_ci95": [
+          0.004391000000000034,
+          0.042352000000000056
+        ],
+        "checkpoints_inspected_delta": 0.0,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "near_misses_delta": 0.3333333333333333,
+        "near_misses_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -1.0,
+        "interventions_delta_ci95": [
+          -3.0,
+          1.0
+        ]
+      },
+      "hybrid_v51": {
+        "pairs": 3,
+        "utility_delta": -38.48204423466668,
+        "utility_delta_ci95": [
+          -173.54593969400003,
+          40.800599293999966
+        ],
+        "distance_m_delta": -286.63796900000006,
+        "distance_m_delta_ci95": [
+          -448.04036700000006,
+          -51.86802700000004
+        ],
+        "yield_wait_min_delta": -7.405555666666667,
+        "yield_wait_min_delta_ci95": [
+          -19.408334,
+          0.36666699999999985
+        ],
+        "coverage_final_delta": -0.12101333333333329,
+        "coverage_final_delta_ci95": [
+          -0.41085199999999994,
+          0.031054000000000026
+        ],
+        "checkpoints_inspected_delta": -3.0,
+        "checkpoints_inspected_delta_ci95": [
+          -9.0,
+          0.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "collisions_delta": 0.3333333333333333,
+        "collisions_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "interventions_delta": -1.3333333333333333,
+        "interventions_delta_ci95": [
+          -3.0,
+          0.0
+        ]
+      },
+      "hybrid_v52": {
+        "pairs": 3,
+        "utility_delta": -38.48204423466668,
+        "utility_delta_ci95": [
+          -173.54593969400003,
+          40.800599293999966
+        ],
+        "distance_m_delta": -286.63796900000006,
+        "distance_m_delta_ci95": [
+          -448.04036700000006,
+          -51.86802700000004
+        ],
+        "yield_wait_min_delta": -7.405555666666667,
+        "yield_wait_min_delta_ci95": [
+          -19.408334,
+          0.36666699999999985
+        ],
+        "coverage_final_delta": -0.12101333333333329,
+        "coverage_final_delta_ci95": [
+          -0.41085199999999994,
+          0.031054000000000026
+        ],
+        "checkpoints_inspected_delta": -3.0,
+        "checkpoints_inspected_delta_ci95": [
+          -9.0,
+          0.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "collisions_delta": 0.3333333333333333,
+        "collisions_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "interventions_delta": -1.3333333333333333,
+        "interventions_delta_ci95": [
+          -3.0,
+          0.0
+        ]
+      }
+    },
+    "validation_stress_sensor": {
+      "nearest_wait": {
+        "pairs": 3,
+        "utility_delta": 72.38741360533336,
+        "utility_delta_ci95": [
+          26.874943436000024,
+          141.81806491200004
+        ],
+        "distance_m_delta": 270.9523226666666,
+        "distance_m_delta_ci95": [
+          -139.10552100000007,
+          619.9686159999999
+        ],
+        "yield_wait_min_delta": -25.922222000000005,
+        "yield_wait_min_delta_ci95": [
+          -47.225,
+          -10.308333000000001
+        ],
+        "coverage_final_delta": 0.175131,
+        "coverage_final_delta_ci95": [
+          0.0035000000000000586,
+          0.498432
+        ],
+        "checkpoints_inspected_delta": 3.6666666666666665,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          9.0
+        ],
+        "near_misses_delta": -0.6666666666666666,
+        "near_misses_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -2.0,
+        "interventions_delta_ci95": [
+          -3.0,
+          -1.0
+        ]
+      },
+      "info_reroute": {
+        "pairs": 3,
+        "utility_delta": -117.66629619333332,
+        "utility_delta_ci95": [
+          -443.8246759219999,
+          61.42317143
+        ],
+        "distance_m_delta": 146.30966166666664,
+        "distance_m_delta_ci95": [
+          -159.184671,
+          478.2342909999999
+        ],
+        "yield_wait_min_delta": -33.52777766666667,
+        "yield_wait_min_delta_ci95": [
+          -64.325,
+          -14.65
+        ],
+        "coverage_final_delta": -0.036288666666666664,
+        "coverage_final_delta_ci95": [
+          -0.17095400000000002,
+          0.04076000000000002
+        ],
+        "checkpoints_inspected_delta": -1.0,
+        "checkpoints_inspected_delta_ci95": [
+          -6.0,
+          2.0
+        ],
+        "near_misses_delta": -0.3333333333333333,
+        "near_misses_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 3.0,
+        "interventions_delta_ci95": [
+          -3.0,
+          14.0
+        ]
+      },
+      "risk_adaptive": {
+        "pairs": 3,
+        "utility_delta": 90.16413521533333,
+        "utility_delta_ci95": [
+          31.405065151999963,
+          178.15465607400003
+        ],
+        "distance_m_delta": 420.54495266666663,
+        "distance_m_delta_ci95": [
+          -24.931535000000054,
+          828.7691069999997
+        ],
+        "yield_wait_min_delta": -34.01111100000001,
+        "yield_wait_min_delta_ci95": [
+          -63.925000000000004,
+          -15.416666999999999
+        ],
+        "coverage_final_delta": 0.215932,
+        "coverage_final_delta_ci95": [
+          -0.0010009999999999186,
+          0.6314299999999999
+        ],
+        "checkpoints_inspected_delta": 4.666666666666667,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          12.0
+        ],
+        "near_misses_delta": -0.6666666666666666,
+        "near_misses_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -1.6666666666666667,
+        "interventions_delta_ci95": [
+          -3.0,
+          0.0
+        ]
+      },
+      "hybrid_v51": {
+        "pairs": 3,
+        "utility_delta": 93.47447495666665,
+        "utility_delta_ci95": [
+          19.729804315999985,
+          202.98708368400003
+        ],
+        "distance_m_delta": 359.65726,
+        "distance_m_delta_ci95": [
+          -43.312220000000025,
+          637.111112
+        ],
+        "yield_wait_min_delta": -32.163889000000005,
+        "yield_wait_min_delta_ci95": [
+          -64.40833400000001,
+          -12.491667
+        ],
+        "coverage_final_delta": 0.23157233333333335,
+        "coverage_final_delta_ci95": [
+          0.0025000000000000577,
+          0.636763
+        ],
+        "checkpoints_inspected_delta": 5.0,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          13.0
+        ],
+        "near_misses_delta": -0.6666666666666666,
+        "near_misses_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -2.0,
+        "interventions_delta_ci95": [
+          -3.0,
+          -1.0
+        ]
+      },
+      "hybrid_v52": {
+        "pairs": 3,
+        "utility_delta": 95.82538070466666,
+        "utility_delta_ci95": [
+          26.782521559999992,
+          202.98708368400003
+        ],
+        "distance_m_delta": 354.5452156666666,
+        "distance_m_delta_ci95": [
+          -43.312220000000025,
+          637.111112
+        ],
+        "yield_wait_min_delta": -32.402778000000005,
+        "yield_wait_min_delta_ci95": [
+          -64.40833400000001,
+          -12.491667
+        ],
+        "coverage_final_delta": 0.23140566666666665,
+        "coverage_final_delta_ci95": [
+          0.0020000000000000018,
+          0.636763
+        ],
+        "checkpoints_inspected_delta": 5.0,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          13.0
+        ],
+        "near_misses_delta": -0.6666666666666666,
+        "near_misses_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -2.3333333333333335,
+        "interventions_delta_ci95": [
+          -3.0,
+          -1.0
+        ]
+      }
+    }
+  },
+  "paired_vs_hybrid_v51": {
+    "validation_ood": {
+      "nearest_wait": {
+        "pairs": 6,
+        "utility_delta": 5.618202993999996,
+        "utility_delta_ci95": [
+          0.6754137549999749,
+          10.049578695333338
+        ],
+        "distance_m_delta": -154.73890883333334,
+        "distance_m_delta_ci95": [
+          -224.87947499999996,
+          -89.56620433333335
+        ],
+        "yield_wait_min_delta": 0.40972250000000016,
+        "yield_wait_min_delta_ci95": [
+          -4.594444166666666,
+          5.8458336666666675
+        ],
+        "coverage_final_delta": -0.0017798333333333138,
+        "coverage_final_delta_ci95": [
+          -0.011033775000000003,
+          0.008441054166666693
+        ],
+        "checkpoints_inspected_delta": 0.0,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "near_misses_delta": 0.16666666666666666,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.5
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -0.6666666666666666,
+        "interventions_delta_ci95": [
+          -1.3333333333333333,
+          0.0
+        ]
+      },
+      "info_reroute": {
+        "pairs": 6,
+        "utility_delta": -2.4061502190000064,
+        "utility_delta_ci95": [
+          -3.509341729733354,
+          -1.409402705000005
+        ],
+        "distance_m_delta": 108.53148966666667,
+        "distance_m_delta_ci95": [
+          84.501959,
+          135.50783904999994
+        ],
+        "yield_wait_min_delta": -2.408333166666667,
+        "yield_wait_min_delta_ci95": [
+          -4.5115623875,
+          -0.6819443333333336
+        ],
+        "coverage_final_delta": 0.0009691666666666691,
+        "coverage_final_delta_ci95": [
+          -0.00993632916666668,
+          0.011566333333333364
+        ],
+        "checkpoints_inspected_delta": 0.0,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "near_misses_delta": 0.16666666666666666,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.5
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 0.0,
+        "interventions_delta_ci95": [
+          -0.8333333333333334,
+          0.6666666666666666
+        ]
+      },
+      "risk_adaptive": {
+        "pairs": 6,
+        "utility_delta": -89.54024870566667,
+        "utility_delta_ci95": [
+          -219.46999869899994,
+          5.065120425724958
+        ],
+        "distance_m_delta": -149.19143616666665,
+        "distance_m_delta_ci95": [
+          -220.66644766666664,
+          -80.67694506250004
+        ],
+        "yield_wait_min_delta": 5.594444666666667,
+        "yield_wait_min_delta_ci95": [
+          -3.120832833333333,
+          20.148784887500003
+        ],
+        "coverage_final_delta": -0.1259358333333333,
+        "coverage_final_delta_ci95": [
+          -0.2654166083333333,
+          0.006693666666666709
+        ],
+        "checkpoints_inspected_delta": -3.1666666666666665,
+        "checkpoints_inspected_delta_ci95": [
+          -6.5,
+          0.0
+        ],
+        "near_misses_delta": 0.3333333333333333,
+        "near_misses_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 1.6666666666666667,
+        "interventions_delta_ci95": [
+          0.16666666666666666,
+          4.0
+        ]
+      },
+      "hybrid_v52": {
+        "pairs": 6,
+        "utility_delta": -1.3898419766666923,
+        "utility_delta_ci95": [
+          -3.966116512300029,
+          0.653422871333305
+        ],
+        "distance_m_delta": 50.31837916666666,
+        "distance_m_delta_ci95": [
+          11.720187833333332,
+          95.27179349999997
+        ],
+        "yield_wait_min_delta": -0.7055555000000001,
+        "yield_wait_min_delta_ci95": [
+          -2.162499833333334,
+          0.39999999999999974
+        ],
+        "coverage_final_delta": -0.00115416666666666,
+        "coverage_final_delta_ci95": [
+          -0.0022541666666666496,
+          -0.00013533333333333916
+        ],
+        "checkpoints_inspected_delta": 0.0,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "near_misses_delta": 0.16666666666666666,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.5
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 0.0,
+        "interventions_delta_ci95": [
+          -0.5,
+          0.5
+        ]
+      },
+      "learned_v51": {
+        "pairs": 6,
+        "utility_delta": -4.105379970333345,
+        "utility_delta_ci95": [
+          -22.261707940000022,
+          9.246007328666664
+        ],
+        "distance_m_delta": -60.24896016666668,
+        "distance_m_delta_ci95": [
+          -112.22495189166668,
+          -23.67929000000002
+        ],
+        "yield_wait_min_delta": -0.19722200000000023,
+        "yield_wait_min_delta_ci95": [
+          -5.351457999999999,
+          6.463888999999999
+        ],
+        "coverage_final_delta": 0.005015833333333349,
+        "coverage_final_delta_ci95": [
+          -0.007650833333333311,
+          0.015831204166666682
+        ],
+        "checkpoints_inspected_delta": -0.3333333333333333,
+        "checkpoints_inspected_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "near_misses_delta": 0.16666666666666666,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.5
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -0.16666666666666666,
+        "interventions_delta_ci95": [
+          -1.0041666666666664,
+          0.5041666666666629
+        ]
+      }
+    },
+    "validation_procedural": {
+      "nearest_wait": {
+        "pairs": 12,
+        "utility_delta": -31.02186473566667,
+        "utility_delta_ci95": [
+          -102.42710973815835,
+          11.816129819729131
+        ],
+        "distance_m_delta": -177.63019283333335,
+        "distance_m_delta_ci95": [
+          -266.0808202354167,
+          -98.13273282291674
+        ],
+        "yield_wait_min_delta": 1.5229165,
+        "yield_wait_min_delta_ci95": [
+          -2.8389586895833325,
+          5.9669790791666655
+        ],
+        "coverage_final_delta": -0.02849691666666666,
+        "coverage_final_delta_ci95": [
+          -0.0783176375,
+          0.008074139583333348
+        ],
+        "checkpoints_inspected_delta": -0.3333333333333333,
+        "checkpoints_inspected_delta_ci95": [
+          -1.75,
+          0.5
+        ],
+        "near_misses_delta": -0.4166666666666667,
+        "near_misses_delta_ci95": [
+          -1.0833333333333333,
+          0.08333333333333333
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 0.4166666666666667,
+        "interventions_delta_ci95": [
+          -0.9166666666666666,
+          2.085416666666665
+        ]
+      },
+      "info_reroute": {
+        "pairs": 12,
+        "utility_delta": -5.4709772878333345,
+        "utility_delta_ci95": [
+          -22.487416094387523,
+          12.944783138833321
+        ],
+        "distance_m_delta": 290.9732752500001,
+        "distance_m_delta_ci95": [
+          199.92248911666672,
+          389.27501355416666
+        ],
+        "yield_wait_min_delta": -3.9500000000000006,
+        "yield_wait_min_delta_ci95": [
+          -7.4937498666666675,
+          -0.9284027208333332
+        ],
+        "coverage_final_delta": 0.0024635000000000165,
+        "coverage_final_delta_ci95": [
+          -0.008345470833333325,
+          0.01437971250000004
+        ],
+        "checkpoints_inspected_delta": 0.16666666666666666,
+        "checkpoints_inspected_delta_ci95": [
+          -0.8333333333333334,
+          1.25
+        ],
+        "near_misses_delta": 0.5,
+        "near_misses_delta_ci95": [
+          -0.3333333333333333,
+          1.5833333333333333
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -0.16666666666666666,
+        "interventions_delta_ci95": [
+          -0.9187499999999998,
+          0.5833333333333334
+        ]
+      },
+      "risk_adaptive": {
+        "pairs": 12,
+        "utility_delta": -45.620793350666666,
+        "utility_delta_ci95": [
+          -100.40716908565416,
+          -5.038140512900005
+        ],
+        "distance_m_delta": -102.90962075,
+        "distance_m_delta_ci95": [
+          -282.08522441875004,
+          108.44285911249989
+        ],
+        "yield_wait_min_delta": 0.8333330833333333,
+        "yield_wait_min_delta_ci95": [
+          -4.131041945833333,
+          5.873176910416668
+        ],
+        "coverage_final_delta": -0.085021,
+        "coverage_final_delta_ci95": [
+          -0.16089881249999996,
+          -0.02225711458333333
+        ],
+        "checkpoints_inspected_delta": -1.4166666666666667,
+        "checkpoints_inspected_delta_ci95": [
+          -2.8333333333333335,
+          -0.25
+        ],
+        "near_misses_delta": -0.08333333333333333,
+        "near_misses_delta_ci95": [
+          -0.5833333333333334,
+          0.4166666666666667
+        ],
+        "collisions_delta": 0.08333333333333333,
+        "collisions_delta_ci95": [
+          0.0,
+          0.25
+        ],
+        "interventions_delta": 0.9166666666666666,
+        "interventions_delta_ci95": [
+          -0.16666666666666666,
+          2.5833333333333335
+        ]
+      },
+      "hybrid_v52": {
+        "pairs": 12,
+        "utility_delta": -11.782255939166674,
+        "utility_delta_ci95": [
+          -31.166792591995854,
+          0.8668529820249938
+        ],
+        "distance_m_delta": 41.83829291666665,
+        "distance_m_delta_ci95": [
+          -38.17843628750001,
+          120.7883667458333
+        ],
+        "yield_wait_min_delta": 1.6916666666666673,
+        "yield_wait_min_delta_ci95": [
+          -3.150746579166667,
+          9.038524358333333
+        ],
+        "coverage_final_delta": -0.02307758333333333,
+        "coverage_final_delta_ci95": [
+          -0.058676591666666646,
+          -0.001849166666666661
+        ],
+        "checkpoints_inspected_delta": -0.5833333333333334,
+        "checkpoints_inspected_delta_ci95": [
+          -1.4166666666666667,
+          0.0
+        ],
+        "near_misses_delta": -0.4166666666666667,
+        "near_misses_delta_ci95": [
+          -0.9166666666666666,
+          0.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 0.5,
+        "interventions_delta_ci95": [
+          -0.3333333333333333,
+          1.75
+        ]
+      },
+      "learned_v51": {
+        "pairs": 12,
+        "utility_delta": -26.96732932233333,
+        "utility_delta_ci95": [
+          -65.53631159366667,
+          3.508168139670824
+        ],
+        "distance_m_delta": -201.55461449999999,
+        "distance_m_delta_ci95": [
+          -381.62956335208327,
+          -49.31170356875007
+        ],
+        "yield_wait_min_delta": 14.127083166666665,
+        "yield_wait_min_delta_ci95": [
+          4.770034258333334,
+          24.94635395
+        ],
+        "coverage_final_delta": -0.08045975000000001,
+        "coverage_final_delta_ci95": [
+          -0.25630992500000005,
+          0.01207589375
+        ],
+        "checkpoints_inspected_delta": -1.1666666666666667,
+        "checkpoints_inspected_delta_ci95": [
+          -3.5,
+          0.5833333333333334
+        ],
+        "near_misses_delta": -0.16666666666666666,
+        "near_misses_delta_ci95": [
+          -0.5833333333333334,
+          0.16666666666666666
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 0.6666666666666666,
+        "interventions_delta_ci95": [
+          -0.25,
+          1.5833333333333333
+        ]
+      }
+    },
+    "validation_stress_blockage": {
+      "nearest_wait": {
+        "pairs": 3,
+        "utility_delta": -1.732364151999987,
+        "utility_delta_ci95": [
+          -5.86397169999999,
+          4.553692790000014
+        ],
+        "distance_m_delta": -25.027607666666665,
+        "distance_m_delta_ci95": [
+          -161.57102,
+          57.567999999999984
+        ],
+        "yield_wait_min_delta": -20.980555666666664,
+        "yield_wait_min_delta_ci95": [
+          -59.92499999999999,
+          -0.9666669999999997
+        ],
+        "coverage_final_delta": -0.04369266666666668,
+        "coverage_final_delta_ci95": [
+          -0.13048899999999997,
+          0.010664000000000007
+        ],
+        "checkpoints_inspected_delta": 0.6666666666666666,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          2.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          -1.0,
+          1.0
+        ],
+        "collisions_delta": 0.3333333333333333,
+        "collisions_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "interventions_delta": 0.3333333333333333,
+        "interventions_delta_ci95": [
+          0.0,
+          1.0
+        ]
+      },
+      "info_reroute": {
+        "pairs": 3,
+        "utility_delta": -46.78454422333334,
+        "utility_delta_ci95": [
+          -90.99447747000004,
+          1.5968299619999868
+        ],
+        "distance_m_delta": 1.2385566666666723,
+        "distance_m_delta_ci95": [
+          -92.48273999999998,
+          185.05572599999996
+        ],
+        "yield_wait_min_delta": -7.741666333333331,
+        "yield_wait_min_delta_ci95": [
+          -21.833333,
+          1.3916670000000053
+        ],
+        "coverage_final_delta": -0.051457333333333376,
+        "coverage_final_delta_ci95": [
+          -0.10052500000000009,
+          0.03900099999999995
+        ],
+        "checkpoints_inspected_delta": -0.6666666666666666,
+        "checkpoints_inspected_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "collisions_delta": 0.3333333333333333,
+        "collisions_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "interventions_delta": 1.0,
+        "interventions_delta_ci95": [
+          0.0,
+          2.0
+        ]
+      },
+      "risk_adaptive": {
+        "pairs": 3,
+        "utility_delta": 0.7889007320000125,
+        "utility_delta_ci95": [
+          -0.2921974560000251,
+          1.61690315600001
+        ],
+        "distance_m_delta": 206.73545433333334,
+        "distance_m_delta_ci95": [
+          -1.216842000000014,
+          538.108192
+        ],
+        "yield_wait_min_delta": -6.338888999999999,
+        "yield_wait_min_delta_ci95": [
+          -19.325,
+          1.0583329999999997
+        ],
+        "coverage_final_delta": 0.0003713333333333531,
+        "coverage_final_delta_ci95": [
+          -0.0010000000000000009,
+          0.002742000000000022
+        ],
+        "checkpoints_inspected_delta": 0.0,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 0.0,
+        "interventions_delta_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "hybrid_v52": {
+        "pairs": 3,
+        "utility_delta": -15.627679861999999,
+        "utility_delta_ci95": [
+          -46.883039585999995,
+          0.0
+        ],
+        "distance_m_delta": 36.851044,
+        "distance_m_delta_ci95": [
+          0.0,
+          110.553132
+        ],
+        "yield_wait_min_delta": -6.772222333333333,
+        "yield_wait_min_delta_ci95": [
+          -20.316667,
+          0.0
+        ],
+        "coverage_final_delta": 0.03809299999999997,
+        "coverage_final_delta_ci95": [
+          0.0,
+          0.11427899999999991
+        ],
+        "checkpoints_inspected_delta": 1.3333333333333333,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          4.0
+        ],
+        "near_misses_delta": 0.3333333333333333,
+        "near_misses_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "collisions_delta": 0.3333333333333333,
+        "collisions_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "interventions_delta": 0.3333333333333333,
+        "interventions_delta_ci95": [
+          0.0,
+          1.0
+        ]
+      },
+      "learned_v51": {
+        "pairs": 3,
+        "utility_delta": 63.70853973266667,
+        "utility_delta_ci95": [
+          -11.78334218400002,
+          202.10633387
+        ],
+        "distance_m_delta": 117.99933133333336,
+        "distance_m_delta_ci95": [
+          -33.518036999999936,
+          336.83329000000003
+        ],
+        "yield_wait_min_delta": -20.369444333333334,
+        "yield_wait_min_delta_ci95": [
+          -58.958333,
+          -0.8083330000000011
+        ],
+        "coverage_final_delta": 0.17301333333333332,
+        "coverage_final_delta_ci95": [
+          -0.00375100000000006,
+          0.519134
+        ],
+        "checkpoints_inspected_delta": 4.333333333333333,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          13.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          -1.0,
+          1.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 0.6666666666666666,
+        "interventions_delta_ci95": [
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "validation_stress_combined": {
+      "nearest_wait": {
+        "pairs": 3,
+        "utility_delta": 36.73675016933333,
+        "utility_delta_ci95": [
+          -77.464188138,
+          107.572874108
+        ],
+        "distance_m_delta": -19.950611999999996,
+        "distance_m_delta_ci95": [
+          -262.24416399999996,
+          271.880684
+        ],
+        "yield_wait_min_delta": 18.369444,
+        "yield_wait_min_delta_ci95": [
+          -32.816666999999995,
+          58.916666
+        ],
+        "coverage_final_delta": 0.0005136666666666437,
+        "coverage_final_delta_ci95": [
+          -0.21694100000000005,
+          0.170435
+        ],
+        "checkpoints_inspected_delta": 0.0,
+        "checkpoints_inspected_delta_ci95": [
+          -6.0,
+          6.0
+        ],
+        "near_misses_delta": -0.6666666666666666,
+        "near_misses_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -3.6666666666666665,
+        "interventions_delta_ci95": [
+          -10.0,
+          2.0
+        ]
+      },
+      "info_reroute": {
+        "pairs": 3,
+        "utility_delta": 47.19288055333332,
+        "utility_delta_ci95": [
+          5.107863977999955,
+          97.37595042200002
+        ],
+        "distance_m_delta": 183.69337333333337,
+        "distance_m_delta_ci95": [
+          -124.967245,
+          627.7944209999999
+        ],
+        "yield_wait_min_delta": 6.6972220000000044,
+        "yield_wait_min_delta_ci95": [
+          -48.574999999999996,
+          73.20833300000001
+        ],
+        "coverage_final_delta": 0.06718199999999998,
+        "coverage_final_delta_ci95": [
+          -0.13762400000000005,
+          0.39609900000000003
+        ],
+        "checkpoints_inspected_delta": 1.6666666666666667,
+        "checkpoints_inspected_delta_ci95": [
+          -4.0,
+          9.0
+        ],
+        "near_misses_delta": 1.6666666666666667,
+        "near_misses_delta_ci95": [
+          0.0,
+          3.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -3.0,
+        "interventions_delta_ci95": [
+          -10.0,
+          3.0
+        ]
+      },
+      "risk_adaptive": {
+        "pairs": 3,
+        "utility_delta": -36.071741302666666,
+        "utility_delta_ci95": [
+          -139.101006368,
+          58.458756745999985
+        ],
+        "distance_m_delta": 78.55353366666668,
+        "distance_m_delta_ci95": [
+          -110.71437800000001,
+          346.52740300000005
+        ],
+        "yield_wait_min_delta": -7.6138889999999995,
+        "yield_wait_min_delta_ci95": [
+          -31.45,
+          8.783332999999999
+        ],
+        "coverage_final_delta": 0.08436499999999997,
+        "coverage_final_delta_ci95": [
+          -0.0012190000000000811,
+          0.254314
+        ],
+        "checkpoints_inspected_delta": 1.0,
+        "checkpoints_inspected_delta_ci95": [
+          -2.0,
+          5.0
+        ],
+        "near_misses_delta": -0.6666666666666666,
+        "near_misses_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 1.0,
+        "interventions_delta_ci95": [
+          0.0,
+          3.0
+        ]
+      },
+      "hybrid_v52": {
+        "pairs": 3,
+        "utility_delta": 20.57801393466665,
+        "utility_delta_ci95": [
+          0.0,
+          57.58492694599999
+        ],
+        "distance_m_delta": 65.43287233333335,
+        "distance_m_delta_ci95": [
+          -140.46471099999997,
+          336.763328
+        ],
+        "yield_wait_min_delta": -11.522222333333332,
+        "yield_wait_min_delta_ci95": [
+          -29.616666999999993,
+          0.0
+        ],
+        "coverage_final_delta": 0.06686333333333333,
+        "coverage_final_delta_ci95": [
+          -0.003960999999999992,
+          0.204551
+        ],
+        "checkpoints_inspected_delta": 1.6666666666666667,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          5.0
+        ],
+        "near_misses_delta": 0.6666666666666666,
+        "near_misses_delta_ci95": [
+          0.0,
+          2.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 0.6666666666666666,
+        "interventions_delta_ci95": [
+          0.0,
+          1.0
+        ]
+      },
+      "learned_v51": {
+        "pairs": 3,
+        "utility_delta": 79.15310732733333,
+        "utility_delta_ci95": [
+          -67.19496711399998,
+          248.389344272
+        ],
+        "distance_m_delta": 294.325832,
+        "distance_m_delta_ci95": [
+          -72.89533199999994,
+          644.203096
+        ],
+        "yield_wait_min_delta": -5.213888999999999,
+        "yield_wait_min_delta_ci95": [
+          -29.799999999999997,
+          11.158332999999999
+        ],
+        "coverage_final_delta": 0.18656399999999995,
+        "coverage_final_delta_ci95": [
+          -0.12431400000000004,
+          0.45294799999999996
+        ],
+        "checkpoints_inspected_delta": 3.6666666666666665,
+        "checkpoints_inspected_delta_ci95": [
+          -4.0,
+          10.0
+        ],
+        "near_misses_delta": 1.3333333333333333,
+        "near_misses_delta_ci95": [
+          0.0,
+          3.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -2.6666666666666665,
+        "interventions_delta_ci95": [
+          -10.0,
+          3.0
+        ]
+      }
+    },
+    "validation_stress_high_humans": {
+      "nearest_wait": {
+        "pairs": 3,
+        "utility_delta": 22.041206410666675,
+        "utility_delta_ci95": [
+          -71.05097140799997,
+          162.55660340599997
+        ],
+        "distance_m_delta": -106.76454799999999,
+        "distance_m_delta_ci95": [
+          -445.43214400000005,
+          311.230363
+        ],
+        "yield_wait_min_delta": 23.588888666666666,
+        "yield_wait_min_delta_ci95": [
+          11.241666,
+          36.925
+        ],
+        "coverage_final_delta": 0.04047133333333336,
+        "coverage_final_delta_ci95": [
+          -0.27101699999999995,
+          0.446362
+        ],
+        "checkpoints_inspected_delta": 0.0,
+        "checkpoints_inspected_delta_ci95": [
+          -5.0,
+          8.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          -2.0,
+          1.3499999999999848
+        ],
+        "collisions_delta": -0.3333333333333333,
+        "collisions_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "interventions_delta": -1.0,
+        "interventions_delta_ci95": [
+          -4.0,
+          2.0
+        ]
+      },
+      "info_reroute": {
+        "pairs": 3,
+        "utility_delta": 1.1226169513333464,
+        "utility_delta_ci95": [
+          -213.557256154,
+          174.11489656800003
+        ],
+        "distance_m_delta": 36.55213566666672,
+        "distance_m_delta_ci95": [
+          -603.393197,
+          721.7418540000002
+        ],
+        "yield_wait_min_delta": 25.69444466666667,
+        "yield_wait_min_delta_ci95": [
+          -8.3,
+          77.20833400000001
+        ],
+        "coverage_final_delta": -0.08686533333333334,
+        "coverage_final_delta_ci95": [
+          -0.711732,
+          0.449613
+        ],
+        "checkpoints_inspected_delta": -1.6666666666666667,
+        "checkpoints_inspected_delta_ci95": [
+          -15.0,
+          9.0
+        ],
+        "near_misses_delta": 0.3333333333333333,
+        "near_misses_delta_ci95": [
+          -2.0,
+          2.0
+        ],
+        "collisions_delta": -0.3333333333333333,
+        "collisions_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "interventions_delta": -2.0,
+        "interventions_delta_ci95": [
+          -4.0,
+          0.0
+        ]
+      },
+      "risk_adaptive": {
+        "pairs": 3,
+        "utility_delta": 56.26372253266669,
+        "utility_delta_ci95": [
+          -21.899467029999983,
+          166.84039823
+        ],
+        "distance_m_delta": 60.71139800000001,
+        "distance_m_delta_ci95": [
+          -176.21016499999996,
+          448.450095
+        ],
+        "yield_wait_min_delta": 10.188889000000001,
+        "yield_wait_min_delta_ci95": [
+          3.941666999999999,
+          16.675
+        ],
+        "coverage_final_delta": 0.14654033333333333,
+        "coverage_final_delta_ci95": [
+          -0.01736799999999994,
+          0.40335099999999996
+        ],
+        "checkpoints_inspected_delta": 2.6666666666666665,
+        "checkpoints_inspected_delta_ci95": [
+          -0.6999999999999981,
+          8.0
+        ],
+        "near_misses_delta": 1.0,
+        "near_misses_delta_ci95": [
+          0.0,
+          2.0
+        ],
+        "collisions_delta": -0.3333333333333333,
+        "collisions_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "interventions_delta": -0.3333333333333333,
+        "interventions_delta_ci95": [
+          -2.0,
+          0.6749999999999924
+        ]
+      },
+      "hybrid_v52": {
+        "pairs": 3,
+        "utility_delta": -38.48408407799999,
+        "utility_delta_ci95": [
+          -187.68079259399997,
+          65.57675749399999
+        ],
+        "distance_m_delta": -69.63421900000002,
+        "distance_m_delta_ci95": [
+          -370.210617,
+          291.291247
+        ],
+        "yield_wait_min_delta": 33.65833333333333,
+        "yield_wait_min_delta_ci95": [
+          2.9666659999999982,
+          55.833334
+        ],
+        "coverage_final_delta": -0.10861899999999998,
+        "coverage_final_delta_ci95": [
+          -0.46016399999999996,
+          0.13278399999999996
+        ],
+        "checkpoints_inspected_delta": -3.0,
+        "checkpoints_inspected_delta_ci95": [
+          -11.0,
+          2.0
+        ],
+        "near_misses_delta": 2.3333333333333335,
+        "near_misses_delta_ci95": [
+          0.0,
+          6.0
+        ],
+        "collisions_delta": -0.3333333333333333,
+        "collisions_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "interventions_delta": 0.3333333333333333,
+        "interventions_delta_ci95": [
+          -1.0,
+          1.0
+        ]
+      },
+      "learned_v51": {
+        "pairs": 3,
+        "utility_delta": -2.8615783753333113,
+        "utility_delta_ci95": [
+          -37.353420691999986,
+          51.023754626000006
+        ],
+        "distance_m_delta": 24.555279000000002,
+        "distance_m_delta_ci95": [
+          -132.634056,
+          271.458073
+        ],
+        "yield_wait_min_delta": 18.183333333333334,
+        "yield_wait_min_delta_ci95": [
+          4.5416659999999975,
+          41.15
+        ],
+        "coverage_final_delta": 0.04022366666666671,
+        "coverage_final_delta_ci95": [
+          0.0024370000000000225,
+          0.11352900000000005
+        ],
+        "checkpoints_inspected_delta": 1.0,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          2.0
+        ],
+        "near_misses_delta": 1.3333333333333333,
+        "near_misses_delta_ci95": [
+          0.0,
+          3.0
+        ],
+        "collisions_delta": -0.3333333333333333,
+        "collisions_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "interventions_delta": 3.0,
+        "interventions_delta_ci95": [
+          2.0,
+          5.0
+        ]
+      }
+    },
+    "validation_stress_localization": {
+      "nearest_wait": {
+        "pairs": 3,
+        "utility_delta": 15.246230263333336,
+        "utility_delta_ci95": [
+          -121.72880087199998,
+          172.05644574400003
+        ],
+        "distance_m_delta": 112.6878316666667,
+        "distance_m_delta_ci95": [
+          -265.25641599999994,
+          616.901142
+        ],
+        "yield_wait_min_delta": 16.988888666666668,
+        "yield_wait_min_delta_ci95": [
+          -0.35833399999999993,
+          44.89166600000001
+        ],
+        "coverage_final_delta": 0.024442333333333288,
+        "coverage_final_delta_ci95": [
+          -0.38017600000000007,
+          0.45411299999999993
+        ],
+        "checkpoints_inspected_delta": 0.6666666666666666,
+        "checkpoints_inspected_delta_ci95": [
+          -7.0,
+          9.0
+        ],
+        "near_misses_delta": 0.3333333333333333,
+        "near_misses_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "collisions_delta": -0.3333333333333333,
+        "collisions_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "interventions_delta": 0.3333333333333333,
+        "interventions_delta_ci95": [
+          0.0,
+          1.0
+        ]
+      },
+      "info_reroute": {
+        "pairs": 3,
+        "utility_delta": 79.73711027733333,
+        "utility_delta_ci95": [
+          -10.745519033999983,
+          255.98954983400003
+        ],
+        "distance_m_delta": 358.62349866666665,
+        "distance_m_delta_ci95": [
+          184.450931,
+          568.446292
+        ],
+        "yield_wait_min_delta": 0.5833333333333334,
+        "yield_wait_min_delta_ci95": [
+          -0.266667,
+          1.9666670000000002
+        ],
+        "coverage_final_delta": 0.1777023333333333,
+        "coverage_final_delta_ci95": [
+          -0.0043920000000000625,
+          0.529882
+        ],
+        "checkpoints_inspected_delta": 4.666666666666667,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          14.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "collisions_delta": -0.3333333333333333,
+        "collisions_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "interventions_delta": -0.3333333333333333,
+        "interventions_delta_ci95": [
+          -1.0,
+          0.0
+        ]
+      },
+      "risk_adaptive": {
+        "pairs": 3,
+        "utility_delta": 53.19298877000002,
+        "utility_delta_ci95": [
+          -11.878243704000027,
+          167.94548749800003
+        ],
+        "distance_m_delta": 250.09939500000004,
+        "distance_m_delta_ci95": [
+          -132.79938199999998,
+          746.005314
+        ],
+        "yield_wait_min_delta": 3.4888886666666665,
+        "yield_wait_min_delta_ci95": [
+          0.14166600000000001,
+          6.6166670000000005
+        ],
+        "coverage_final_delta": 0.13876166666666664,
+        "coverage_final_delta_ci95": [
+          -0.026662999999999992,
+          0.41735399999999995
+        ],
+        "checkpoints_inspected_delta": 3.0,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          9.0
+        ],
+        "near_misses_delta": 0.3333333333333333,
+        "near_misses_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "collisions_delta": -0.3333333333333333,
+        "collisions_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "interventions_delta": 0.3333333333333333,
+        "interventions_delta_ci95": [
+          0.0,
+          1.0
+        ]
+      },
+      "hybrid_v52": {
+        "pairs": 3,
+        "utility_delta": 0.0,
+        "utility_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "distance_m_delta": 0.0,
+        "distance_m_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "yield_wait_min_delta": 0.0,
+        "yield_wait_min_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "coverage_final_delta": 0.0,
+        "coverage_final_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "checkpoints_inspected_delta": 0.0,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 0.0,
+        "interventions_delta_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "learned_v51": {
+        "pairs": 3,
+        "utility_delta": 38.48204423466668,
+        "utility_delta_ci95": [
+          -40.800599293999966,
+          173.54593969400003
+        ],
+        "distance_m_delta": 286.63796900000006,
+        "distance_m_delta_ci95": [
+          51.86802700000004,
+          448.04036700000006
+        ],
+        "yield_wait_min_delta": 7.405555666666667,
+        "yield_wait_min_delta_ci95": [
+          -0.36666699999999985,
+          19.408334
+        ],
+        "coverage_final_delta": 0.12101333333333329,
+        "coverage_final_delta_ci95": [
+          -0.031054000000000026,
+          0.41085199999999994
+        ],
+        "checkpoints_inspected_delta": 3.0,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          9.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "collisions_delta": -0.3333333333333333,
+        "collisions_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "interventions_delta": 1.3333333333333333,
+        "interventions_delta_ci95": [
+          0.0,
+          3.0
+        ]
+      }
+    },
+    "validation_stress_sensor": {
+      "nearest_wait": {
+        "pairs": 3,
+        "utility_delta": -21.08706135133329,
+        "utility_delta_ci95": [
+          -61.16901877199999,
+          7.145139120000039
+        ],
+        "distance_m_delta": -88.70493733333338,
+        "distance_m_delta_ci95": [
+          -153.17901500000005,
+          -17.14249600000005
+        ],
+        "yield_wait_min_delta": 6.2416670000000005,
+        "yield_wait_min_delta_ci95": [
+          -0.641667,
+          17.183334000000002
+        ],
+        "coverage_final_delta": -0.05644133333333334,
+        "coverage_final_delta_ci95": [
+          -0.13833099999999998,
+          0.0010000000000000009
+        ],
+        "checkpoints_inspected_delta": -1.3333333333333333,
+        "checkpoints_inspected_delta_ci95": [
+          -4.0,
+          0.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 0.0,
+        "interventions_delta_ci95": [
+          -1.0,
+          1.0
+        ]
+      },
+      "info_reroute": {
+        "pairs": 3,
+        "utility_delta": -211.14077115,
+        "utility_delta_ci95": [
+          -646.811759606,
+          9.672811596000003
+        ],
+        "distance_m_delta": -213.34759833333337,
+        "distance_m_delta_ci95": [
+          -796.295783,
+          163.19158500000003
+        ],
+        "yield_wait_min_delta": -1.3638886666666667,
+        "yield_wait_min_delta_ci95": [
+          -2.1583330000000003,
+          0.083334
+        ],
+        "coverage_final_delta": -0.267861,
+        "coverage_final_delta_ci95": [
+          -0.8077169999999999,
+          0.03825999999999996
+        ],
+        "checkpoints_inspected_delta": -6.0,
+        "checkpoints_inspected_delta_ci95": [
+          -19.0,
+          1.0
+        ],
+        "near_misses_delta": 0.3333333333333333,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.6666666666666666
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 5.0,
+        "interventions_delta_ci95": [
+          0.0,
+          15.0
+        ]
+      },
+      "risk_adaptive": {
+        "pairs": 3,
+        "utility_delta": -3.3103397413333178,
+        "utility_delta_ci95": [
+          -24.832427609999996,
+          11.675260835999978
+        ],
+        "distance_m_delta": 60.887692666666645,
+        "distance_m_delta_ci95": [
+          -27.375601999999958,
+          191.65799499999991
+        ],
+        "yield_wait_min_delta": -1.8472219999999997,
+        "yield_wait_min_delta_ci95": [
+          -3.0999999999999996,
+          0.483334
+        ],
+        "coverage_final_delta": -0.01564033333333333,
+        "coverage_final_delta_ci95": [
+          -0.03808699999999998,
+          -0.0035009999999999764
+        ],
+        "checkpoints_inspected_delta": -0.3333333333333333,
+        "checkpoints_inspected_delta_ci95": [
+          -1.0,
+          0.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 0.3333333333333333,
+        "interventions_delta_ci95": [
+          0.0,
+          1.0
+        ]
+      },
+      "hybrid_v52": {
+        "pairs": 3,
+        "utility_delta": 2.3509057480000024,
+        "utility_delta_ci95": [
+          0.0,
+          7.052717244000007
+        ],
+        "distance_m_delta": -5.11204433333334,
+        "distance_m_delta_ci95": [
+          -15.336133000000018,
+          0.0
+        ],
+        "yield_wait_min_delta": -0.23888900000000005,
+        "yield_wait_min_delta_ci95": [
+          -0.7166670000000002,
+          0.0
+        ],
+        "coverage_final_delta": -0.0001666666666666853,
+        "coverage_final_delta_ci95": [
+          -0.000500000000000056,
+          0.0
+        ],
+        "checkpoints_inspected_delta": 0.0,
+        "checkpoints_inspected_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "near_misses_delta": 0.0,
+        "near_misses_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": -0.3333333333333333,
+        "interventions_delta_ci95": [
+          -1.0,
+          0.0
+        ]
+      },
+      "learned_v51": {
+        "pairs": 3,
+        "utility_delta": -93.47447495666665,
+        "utility_delta_ci95": [
+          -202.98708368400003,
+          -19.729804315999985
+        ],
+        "distance_m_delta": -359.65726,
+        "distance_m_delta_ci95": [
+          -637.111112,
+          43.312220000000025
+        ],
+        "yield_wait_min_delta": 32.163889000000005,
+        "yield_wait_min_delta_ci95": [
+          12.491667,
+          64.40833400000001
+        ],
+        "coverage_final_delta": -0.23157233333333335,
+        "coverage_final_delta_ci95": [
+          -0.636763,
+          -0.0025000000000000577
+        ],
+        "checkpoints_inspected_delta": -5.0,
+        "checkpoints_inspected_delta_ci95": [
+          -13.0,
+          0.0
+        ],
+        "near_misses_delta": 0.6666666666666666,
+        "near_misses_delta_ci95": [
+          0.0,
+          1.0
+        ],
+        "collisions_delta": 0.0,
+        "collisions_delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "interventions_delta": 2.0,
+        "interventions_delta_ci95": [
+          1.0,
+          3.0
+        ]
+      }
+    }
+  },
+  "evaluation_runtime_s": 533.4226400852203,
+  "missions": 198,
+  "mode": "validation-baselines",
+  "checkpoint": "/home/hatch/workspace/github/niharsrikantappa/autonomous-site-inspection-simulator/checkpoints/v5_2/distance_preserving.pt"
+}

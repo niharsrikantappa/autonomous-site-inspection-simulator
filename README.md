@@ -9,6 +9,70 @@ The question is how safely and efficiently it can build belief, discover
 inspection work, adapt, and transition from exploration to productive
 operation.
 
+## Simulation v5.2: congestion-aware wait-reduction experiment
+
+V5.2 tests whether congestion-diverse candidates, route-congestion
+features, earlier reroute/defer timing, anti-wait masking, targeted
+counterfactual data, and a validation-selected congestion prior can reduce
+learned-policy wait without weakening safety. It preserves V1-V5.1, the
+V5.1 candidate safety filter, and the independent V4 physical safety hard
+gate. Speed factor, yield distance, desired human distance, dynamic
+inflation, TTC logic, swept-path checks, and collision definitions are
+unchanged.
+
+The result is negative as a generalization claim. Learned V5.2 retained
+zero observed collisions in all 144 final missions, but across the full
+1,008-mission paired benchmark it waited longer, travelled farther,
+covered less, inspected fewer checkpoints, and recorded more near misses
+than learned V5.1. Validation suggested a wait reduction; final reused and
+fresh suites did not confirm it. No final-suite result was used to tune the
+selected checkpoint or controller.
+
+Held-out procedural in-distribution, 18 paired missions per policy:
+
+| Policy | Utility | Coverage | Inspected | Distance | Wait | Near misses | Collisions/mission |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Nearest + wait | 109.4 | 82.2% | 14.3 | 473 m | 19.9 min | 0.39 | 0.056 |
+| Max info + reroute | 134.5 | 91.0% | 16.1 | 760 m | 13.1 min | 2.22 | 0.000 |
+| Risk-aware | 106.8 | 85.8% | 15.1 | 567 m | 11.8 min | 0.78 | 0.056 |
+| Hybrid V5.1 | 100.8 | 82.1% | 14.7 | 678 m | 8.7 min | 0.44 | 0.056 |
+| Hybrid V5.2 | 84.3 | 80.2% | 13.9 | 747 m | 11.6 min | 1.17 | 0.056 |
+| Learned V5.1 | 154.1 | 89.3% | 15.6 | 453 m | 26.2 min | 1.39 | 0.000 |
+| Learned V5.2 | 86.6 | 76.7% | 13.3 | 741 m | 24.5 min | 1.06 | 0.000 |
+
+On this suite V5.2 wait was 1.8 minutes lower paired, but the 95% CI was
+-9.0 to +5.9 minutes, while utility fell 67.5 points paired (CI -118.5 to
+-25.9) and distance rose 288 m (CI +94 to +514). Across all 144 missions
+per policy, learned V5.2 versus V5.1 changed utility by -40.2 (CI -52.0 to
+-28.7), coverage by -7.6 percentage points, inspected checkpoints by -1.4,
+distance by +229 m, wait by +1.1 minutes (CI -1.0 to +3.4), and near
+misses by +0.63/mission (CI +0.34 to +0.91). Collisions remained zero for
+both learned policies. Zero observed collisions is not proof of zero risk,
+and shielded performance is not intrinsic model safety.
+
+![V5.2 policy comparison](media/v5_2/policy-comparison.png)
+
+![V5.2 distance wait frontier](media/v5_2/distance-wait-frontier.png)
+
+![V5.2 generalization](media/v5_2/generalization.png)
+
+Run V5.2:
+
+```bash
+.venv/bin/python src/run_v52.py run --family warehouse --seed 960000 --checkpoint checkpoints/v5_2/best_model.pt
+.venv/bin/python src/run_v52.py pipeline --config configs/v5_2.yaml
+.venv/bin/python src/run_v52.py select --config configs/v5_2.yaml
+.venv/bin/python src/run_v52.py evaluate --config configs/v5_2.yaml --checkpoint checkpoints/v5_2/best_model.pt
+```
+
+V5.2 outputs: [`docs/v5-2-experiment-report.md`](docs/v5-2-experiment-report.md),
+[`docs/v5-2-model-card.md`](docs/v5-2-model-card.md),
+[`dashboard_v5_2.html`](dashboard_v5_2.html),
+[`Autonomous_Site_Inspection_Deployment_Simulator_v5_2.pdf`](Autonomous_Site_Inspection_Deployment_Simulator_v5_2.pdf),
+`results/v5_2/`, `media/v5_2/`, and `checkpoints/v5_2/best_model.pt`.
+Generated dataset and evaluation shards are local artifacts; committed
+manifests, mission CSVs, summaries, and failure analysis record the result.
+
 ## Simulation v5.1: wait/reroute and stress-safety iteration
 
 V5.1 audits why the V5 learned policy waited and why stress collisions still
@@ -39,7 +103,7 @@ Held-out procedural in-distribution, 18 paired missions per policy:
 | Hybrid V5 | 84.1 | 82.6% | 14.6 | 541 m | 13.2 min | 0.72 | 0.056 |
 | Hybrid V5.1 | 100.8 | 82.1% | 14.7 | 678 m | 8.7 min | 0.44 | 0.056 |
 | Learned V5 rerun | 126.9 | 88.5% | 13.8 | 456 m | 31.4 min | 0.72 | 0.111 |
-| Learned V5.1 | 154.1 | 89.3% | 14.8 | 453 m | 26.2 min | 1.39 | 0.000 |
+| Learned V5.1 | 154.1 | 89.3% | 15.6 | 453 m | 26.2 min | 1.39 | 0.000 |
 
 Learned V5.1 improves the frontier versus the V5 learned rerun: utility
 +27.3 paired (95% CI -5.5 to +59.7), wait -5.2 min (CI -14.3 to +3.5),

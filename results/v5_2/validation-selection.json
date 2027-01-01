@@ -1,0 +1,359 @@
+{
+  "selected": "ft_new",
+  "variants": {
+    "scratch_distance_preserving": {
+      "score": 170.13519836672728,
+      "missions": 33,
+      "aggregate": {
+        "utility": 109.35422801309092,
+        "coverage_final": 0.7741769393939394,
+        "checkpoints_inspected": 14.090909090909092,
+        "distance_m": 875.2745094242425,
+        "yield_wait_min": 19.644444454545454,
+        "near_misses": 0.7575757575757576,
+        "collisions": 0.0,
+        "interventions": 2.9393939393939394,
+        "unsafe_actions_rejected": 86.0,
+        "model_fallbacks": 1.121212121212121,
+        "learned_decisions": 136.4848484848485,
+        "pull_aside_events": 14.969696969696969,
+        "checkpoint_deferrals": 10.848484848484848,
+        "safety_stops": 17.060606060606062
+      },
+      "checkpoint": "/home/hatch/workspace/github/niharsrikantappa/autonomous-site-inspection-simulator/checkpoints/v5_2/scratch_distance_preserving.pt",
+      "validation_ranking": {
+        "mae": 14.205036163330078,
+        "rmse": 21.841623306274414,
+        "bias": 2.9166769981384277,
+        "correlation": 0.2823510880946018,
+        "decision_groups": 288,
+        "pairwise_ranking_accuracy": 0.5635252013122577,
+        "top_action_agreement": 0.2465277777777778,
+        "mean_decision_regret": 7.49524717565045,
+        "median_decision_regret": 1.2420363229156983,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 136,
+            "mae": 17.137537002563477
+          },
+          "ESCALATE": {
+            "n": 66,
+            "mae": 12.312054634094238
+          },
+          "EXPLORE": {
+            "n": 928,
+            "mae": 13.923433303833008
+          },
+          "INSPECT": {
+            "n": 126,
+            "mae": 14.156977653503418
+          },
+          "PULL_ASIDE": {
+            "n": 91,
+            "mae": 14.001120567321777
+          },
+          "REROUTE": {
+            "n": 526,
+            "mae": 13.774920463562012
+          },
+          "REVISIT": {
+            "n": 8,
+            "mae": 12.206609725952148
+          },
+          "STOP": {
+            "n": 57,
+            "mae": 13.199801445007324
+          },
+          "WAIT": {
+            "n": 73,
+            "mae": 15.939519882202148
+          },
+          "YIELD": {
+            "n": 96,
+            "mae": 16.131755828857422
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 640,
+            "mae": 15.731056213378906
+          },
+          "industrial": {
+            "n": 790,
+            "mae": 12.718025207519531
+          },
+          "warehouse": {
+            "n": 677,
+            "mae": 14.497631072998047
+          }
+        }
+      }
+    },
+    "ft_new": {
+      "score": 234.54015334127277,
+      "missions": 33,
+      "aggregate": {
+        "utility": 150.47167444975761,
+        "coverage_final": 0.8316445454545455,
+        "checkpoints_inspected": 15.93939393939394,
+        "distance_m": 690.3519783636365,
+        "yield_wait_min": 17.33080815151515,
+        "near_misses": 0.8484848484848485,
+        "collisions": 0.0,
+        "interventions": 2.0606060606060606,
+        "unsafe_actions_rejected": 91.84848484848484,
+        "model_fallbacks": 4.515151515151516,
+        "learned_decisions": 128.84848484848484,
+        "pull_aside_events": 14.424242424242424,
+        "checkpoint_deferrals": 7.121212121212121,
+        "safety_stops": 12.121212121212121
+      },
+      "checkpoint": "/home/hatch/workspace/github/niharsrikantappa/autonomous-site-inspection-simulator/checkpoints/v5_2/ft_new.pt",
+      "validation_ranking": {
+        "mae": 14.100400924682617,
+        "rmse": 21.57306480407715,
+        "bias": -0.5810694098472595,
+        "correlation": 0.25111203049198455,
+        "decision_groups": 288,
+        "pairwise_ranking_accuracy": 0.570832090665076,
+        "top_action_agreement": 0.34375,
+        "mean_decision_regret": 7.349881409507656,
+        "median_decision_regret": 0.6558233916048426,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 136,
+            "mae": 16.392183303833008
+          },
+          "ESCALATE": {
+            "n": 66,
+            "mae": 12.79246711730957
+          },
+          "EXPLORE": {
+            "n": 928,
+            "mae": 13.87142562866211
+          },
+          "INSPECT": {
+            "n": 126,
+            "mae": 15.591450691223145
+          },
+          "PULL_ASIDE": {
+            "n": 91,
+            "mae": 14.171042442321777
+          },
+          "REROUTE": {
+            "n": 526,
+            "mae": 14.100005149841309
+          },
+          "REVISIT": {
+            "n": 8,
+            "mae": 13.04020881652832
+          },
+          "STOP": {
+            "n": 57,
+            "mae": 10.16564655303955
+          },
+          "WAIT": {
+            "n": 73,
+            "mae": 13.721892356872559
+          },
+          "YIELD": {
+            "n": 96,
+            "mae": 14.656978607177734
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 640,
+            "mae": 15.435037612915039
+          },
+          "industrial": {
+            "n": 790,
+            "mae": 14.089774131774902
+          },
+          "warehouse": {
+            "n": 677,
+            "mae": 12.851106643676758
+          }
+        }
+      }
+    },
+    "ft_new_rank15": {
+      "score": 216.6588506315152,
+      "missions": 33,
+      "aggregate": {
+        "utility": 140.97039033151518,
+        "coverage_final": 0.8245419090909092,
+        "checkpoints_inspected": 15.696969696969697,
+        "distance_m": 730.7792384848485,
+        "yield_wait_min": 17.963636424242424,
+        "near_misses": 1.3636363636363635,
+        "collisions": 0.0,
+        "interventions": 2.303030303030303,
+        "unsafe_actions_rejected": 92.0909090909091,
+        "model_fallbacks": 7.696969696969697,
+        "learned_decisions": 128.15151515151516,
+        "pull_aside_events": 15.545454545454545,
+        "checkpoint_deferrals": 9.363636363636363,
+        "safety_stops": 13.06060606060606
+      },
+      "checkpoint": "/home/hatch/workspace/github/niharsrikantappa/autonomous-site-inspection-simulator/checkpoints/v5_2/ft_new_rank15.pt",
+      "validation_ranking": {
+        "mae": 14.118925094604492,
+        "rmse": 21.59473991394043,
+        "bias": -0.6329275965690613,
+        "correlation": 0.2475733261996199,
+        "decision_groups": 288,
+        "pairwise_ranking_accuracy": 0.5687444079928422,
+        "top_action_agreement": 0.3298611111111111,
+        "mean_decision_regret": 7.57279339913133,
+        "median_decision_regret": 0.7693650297753409,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 136,
+            "mae": 16.415006637573242
+          },
+          "ESCALATE": {
+            "n": 66,
+            "mae": 12.835708618164062
+          },
+          "EXPLORE": {
+            "n": 928,
+            "mae": 13.879977226257324
+          },
+          "INSPECT": {
+            "n": 126,
+            "mae": 15.598196029663086
+          },
+          "PULL_ASIDE": {
+            "n": 91,
+            "mae": 14.28955364227295
+          },
+          "REROUTE": {
+            "n": 526,
+            "mae": 14.122591972351074
+          },
+          "REVISIT": {
+            "n": 8,
+            "mae": 12.988658905029297
+          },
+          "STOP": {
+            "n": 57,
+            "mae": 10.177001953125
+          },
+          "WAIT": {
+            "n": 73,
+            "mae": 13.729622840881348
+          },
+          "YIELD": {
+            "n": 96,
+            "mae": 14.665539741516113
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 640,
+            "mae": 15.461721420288086
+          },
+          "industrial": {
+            "n": 790,
+            "mae": 14.10290241241455
+          },
+          "warehouse": {
+            "n": 677,
+            "mae": 12.86821174621582
+          }
+        }
+      }
+    },
+    "ft_new_lightprior": {
+      "score": 229.9417811160606,
+      "missions": 33,
+      "aggregate": {
+        "utility": 152.33823069333334,
+        "coverage_final": 0.8213158787878788,
+        "checkpoints_inspected": 15.818181818181818,
+        "distance_m": 658.979888939394,
+        "yield_wait_min": 19.34797978787879,
+        "near_misses": 1.0909090909090908,
+        "collisions": 0.0,
+        "interventions": 1.878787878787879,
+        "unsafe_actions_rejected": 98.21212121212122,
+        "model_fallbacks": 0.8181818181818182,
+        "learned_decisions": 135.06060606060606,
+        "pull_aside_events": 13.909090909090908,
+        "checkpoint_deferrals": 3.9393939393939394,
+        "safety_stops": 10.545454545454545
+      },
+      "checkpoint": "/home/hatch/workspace/github/niharsrikantappa/autonomous-site-inspection-simulator/checkpoints/v5_2/ft_new_lightprior.pt",
+      "validation_ranking": {
+        "mae": 14.100400924682617,
+        "rmse": 21.57306480407715,
+        "bias": -0.5810694098472595,
+        "correlation": 0.25111203049198455,
+        "decision_groups": 288,
+        "pairwise_ranking_accuracy": 0.570832090665076,
+        "top_action_agreement": 0.34375,
+        "mean_decision_regret": 7.349881409507656,
+        "median_decision_regret": 0.6558233916048426,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 136,
+            "mae": 16.392183303833008
+          },
+          "ESCALATE": {
+            "n": 66,
+            "mae": 12.79246711730957
+          },
+          "EXPLORE": {
+            "n": 928,
+            "mae": 13.87142562866211
+          },
+          "INSPECT": {
+            "n": 126,
+            "mae": 15.591450691223145
+          },
+          "PULL_ASIDE": {
+            "n": 91,
+            "mae": 14.171042442321777
+          },
+          "REROUTE": {
+            "n": 526,
+            "mae": 14.100005149841309
+          },
+          "REVISIT": {
+            "n": 8,
+            "mae": 13.04020881652832
+          },
+          "STOP": {
+            "n": 57,
+            "mae": 10.16564655303955
+          },
+          "WAIT": {
+            "n": 73,
+            "mae": 13.721892356872559
+          },
+          "YIELD": {
+            "n": 96,
+            "mae": 14.656978607177734
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 640,
+            "mae": 15.435037612915039
+          },
+          "industrial": {
+            "n": 790,
+            "mae": 14.089774131774902
+          },
+          "warehouse": {
+            "n": 677,
+            "mae": 12.851106643676758
+          }
+        }
+      }
+    }
+  },
+  "selection_rule": "zero collisions first via -1000/collision, then utility -2*wait +80*coverage +5*inspected -0.03*distance -8*near_misses",
+  "validation_seeds": "procedural 950000, stress 951000, OOD 952000; disjoint from final suites"
+}

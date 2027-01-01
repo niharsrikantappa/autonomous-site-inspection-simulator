@@ -1,0 +1,40 @@
+dataset:
+  missions_by_split:
+    train: 240
+    validation: 45
+    test: 45
+    ood: 30
+  mission:
+    mission_minutes: 90
+    horizon_s: 180
+    decision_interval_s: 60
+    max_decisions: 16
+    max_candidates: 5
+  workers: 3
+  shard_missions: 10
+training:
+  epochs: 60
+  batch_size: 1024
+  learning_rate: 0.0005
+  weight_decay: 0.0001
+  ranking_weight: 1.0
+  hidden: [256, 256, 128]
+  seed: 20261231
+  label_clip: [-25, 35]
+evaluation:
+  original_replications: 4
+  procedural_per_family: 6
+  ood_per_family: 4
+  stress_per_family: 2
+  workers: 3
+reward_weights:
+  inspection: 12.0
+  information_m2: 0.035
+  time_min: 0.18
+  distance_m: 0.018
+  wait_min: 0.55
+  intervention: 4.0
+  near_miss: 2.5
+  deferral: 0.7
+  safety_stop: 1.2
+  collision: 100.0

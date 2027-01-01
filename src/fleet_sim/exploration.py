@@ -16,6 +16,7 @@ production perception stack, SLAM, physics, or learned world model.
 """
 from __future__ import annotations
 
+import copy
 import hashlib
 import heapq
 import math
@@ -114,6 +115,20 @@ POLICIES: dict[str, Policy] = {
         dynamic_inflation_cells=2,
     ),
 }
+POLICIES["hybrid"] = Policy(
+    name="hybrid", label="Rule-based context-adaptive hybrid",
+    frontier_weight=0.48, travel_weight=0.42, risk_weight=1.0,
+    checkpoint_radius_m=10.0, checkpoint_coverage_gate=0.72,
+    yield_distance_m=1.42, desired_human_distance_m=1.20,
+    wait_before_reroute_s=45.0, wait_before_defer_s=120.0,
+    speed_factor=1.0, dynamic_inflation_cells=2)
+POLICIES["learned_mlp"] = Policy(
+    name="learned_mlp", label="Learned MLP tactical policy",
+    frontier_weight=0.48, travel_weight=0.42, risk_weight=1.0,
+    checkpoint_radius_m=10.0, checkpoint_coverage_gate=0.72,
+    yield_distance_m=1.42, desired_human_distance_m=1.20,
+    wait_before_reroute_s=45.0, wait_before_defer_s=120.0,
+    speed_factor=1.0, dynamic_inflation_cells=2)
 POLICY_ORDER = ("nearest_wait", "info_reroute", "risk_adaptive")
 
 
@@ -183,6 +198,8 @@ class Target:
     route_distance_m: float = 0.0
     route_risk: float = 0.0
     created_s: float = 0.0
+    info_gain_m2: float = 0.0
+    priority: float = 0.0
 
 
 @dataclass
@@ -370,11 +387,12 @@ def _human_route(layout: Layout, rng: random.Random, kind: str,
     )
 
 
-@lru_cache(maxsize=256)
-def generate_latent(layout_id: str, replication: int,
-                    mission_minutes: float = MISSION_MINUTES) -> LatentScenario:
-    layout = get_layout(layout_id)
-    seed = _seed_for(layout_id, replication)
+def generate_latent_for_layout(
+        layout: Layout, replication: int,
+        mission_minutes: float = MISSION_MINUTES,
+        seed: int | None = None) -> LatentScenario:
+    layout_id = layout.layout_id
+    seed = _seed_for(layout_id, replication) if seed is None else int(seed)
     rng = random.Random(seed)
     kinds = ["crossing", "lingering", "head_on", "unpredictable",
              "crossing", "lingering", "head_on", "crossing",
@@ -426,6 +444,13 @@ def generate_latent(layout_id: str, replication: int,
         localization_increments=increments,
         checkpoint_priority=priorities,
     )
+
+
+@lru_cache(maxsize=256)
+def generate_latent(layout_id: str, replication: int,
+                    mission_minutes: float = MISSION_MINUTES) -> LatentScenario:
+    return generate_latent_for_layout(
+        get_layout(layout_id), replication, mission_minutes)
 
 
 class ExplorationSimulator:
@@ -512,6 +537,17 @@ class ExplorationSimulator:
         self.metrics = self._initial_metrics()
         self.trajectory: list[dict] = []
         self.frames: list[dict] = []
+        self.controller = None
+        self.decision_log: list[dict] = []
+        self.pose_uncertainty_m = 0.08
+        self.forced_wait_until = 0.0
+        self._run_initialized = False
+        self._step_index = 0
+        self._localization_errors: list[float] = []
+        self._finished = False
+        self._elapsed_s = int(config.mission_minutes * 60)
+        self._finalized = False
+        self._result: MissionResult | None = None
         self._ray_offsets = self._make_ray_offsets()
         self._unknown_offsets = self._make_circle_offsets(
             int(math.ceil(config.sensor_radius_m / CELL_M)))
@@ -589,6 +625,18 @@ class ExplorationSimulator:
             "deployment_ending_failure": 0,
             "safety_gate_pass": 1,
             "collision_stop_min": None,
+            "strategy_switches": 0,
+            "hybrid_decisions": 0,
+            "learned_decisions": 0,
+            "safety_overrides": 0,
+            "unsafe_actions_proposed": 0,
+            "unsafe_actions_rejected": 0,
+            "inference_latency_ms_mean": 0.0,
+            "inference_latency_ms_p95": 0.0,
+            "mode_nearest_wait_min": 0.0,
+            "mode_info_reroute_min": 0.0,
+            "mode_risk_adaptive_min": 0.0,
+            "mode_cautious_min": 0.0,
         }
 
     def _make_ray_offsets(self) -> list[list[Cell]]:
@@ -730,6 +778,10 @@ class ExplorationSimulator:
             if node.cell in observed_true_cells:
                 self.discovered.add(checkpoint_id)
         self._update_human_tracks(t)
+        # Observable pose-uncertainty proxy: sensing with confident local
+        # structure reduces uncertainty; it never reads true pose error.
+        self.pose_uncertainty_m = max(
+            0.05, min(0.85, self.pose_uncertainty_m * 0.94))
         self.last_sense_s = t
         self._sense_version += 1
 
@@ -1155,7 +1207,8 @@ class ExplorationSimulator:
         return (self._observed_reachable_count /
                 max(1, len(self.reachable_denominator)))
 
-    def _choose_target(self, t: float, avoid_humans: bool = False) -> Target | None:
+    def _candidate_targets(self, t: float, avoid_humans: bool = False,
+                           broad: bool = False) -> list[Target]:
         traversable = self._planning_grid(avoid_humans=avoid_humans)
         dist, parent = self._dijkstra(traversable)
         coverage = self.coverage()
@@ -1196,7 +1249,7 @@ class ExplorationSimulator:
                      - 5.0 * self.policy.risk_weight * risk)
             candidates.append(Target(
                 "checkpoint", cell, path, checkpoint_id, score,
-                route_dist, risk, t))
+                route_dist, risk, t, 0.0, priority))
         frontier_candidates: list[Target] = []
         for cluster in self._frontier_clusters():
             reachable = [(float(dist[y, x]), (x, y)) for x, y in cluster
@@ -1225,12 +1278,15 @@ class ExplorationSimulator:
                      + 0.12 * min(len(cluster), 30)
                      - self.policy.travel_weight * route_dist
                      - 7.0 * self.policy.risk_weight * risk
-                     - 3.0 * self.policy.risk_weight * self.localization_error)
+                     - 3.0 * self.policy.risk_weight * self.pose_uncertainty_m)
             frontier_candidates.append(Target(
-                "frontier", cell, path, None, score, route_dist, risk, t))
+                "frontier", cell, path, None, score, route_dist, risk, t,
+                gain, 0.0))
         # Policy phase rules keep the integrated strategies distinct.
         checkpoint_candidates = candidates
-        if self.policy.name == "info_reroute" and coverage < 0.88:
+        if broad:
+            pass
+        elif self.policy.name == "info_reroute" and coverage < 0.88:
             checkpoint_candidates = [c for c in candidates
                                      if c.route_distance_m <= 4.5]
         elif self.policy.name == "nearest_wait" and coverage < 0.55:
@@ -1286,7 +1342,7 @@ class ExplorationSimulator:
                          - 0.35 * route_cost)
                 fallback.append(Target(
                     "frontier", cell, path, None, score,
-                    route_cost, 1.0, t))
+                    route_cost, 1.0, t, gain, 0.0))
             for checkpoint_id in sorted(self.discovered - self.inspected):
                 if self.deferred_until.get(checkpoint_id, 0) > t:
                     continue
@@ -1296,11 +1352,66 @@ class ExplorationSimulator:
                     path = self._path_from_parent(parent2, cell)
                     fallback.append(Target(
                         "checkpoint", cell, path, checkpoint_id,
-                        10.0 - 0.25 * route_cost, route_cost, 1.0, t))
-            if fallback:
-                return max(fallback, key=lambda candidate: candidate.score)
+                        10.0 - 0.25 * route_cost, route_cost, 1.0, t,
+                        0.0, self.priority.get(checkpoint_id, 1.0)))
+            return fallback
+        return all_candidates
+
+    def _choose_target(self, t: float, avoid_humans: bool = False) -> Target | None:
+        if (not avoid_humans and self.controller is not None and
+                hasattr(self.controller, "choose_target")):
+            chosen = self.controller.choose_target(self, t)
+            if chosen is not None:
+                return chosen
+        candidates = self._candidate_targets(t, avoid_humans=avoid_humans)
+        if not candidates:
             return None
-        return max(all_candidates, key=lambda candidate: candidate.score)
+        return max(candidates, key=lambda candidate: candidate.score)
+
+    def clone(self) -> "ExplorationSimulator":
+        """Copy simulator state for counterfactual rollouts.
+
+        Immutable layout/latent/config/policy objects are shared.  Mutable
+        belief arrays, task/human/track state, metrics, caches that can be
+        replaced, and RNG state are copied.  Controllers/models are not
+        copied; callers attach the continuation controller explicitly.
+        Frames are dropped to bound memory.
+        """
+        cloned = object.__new__(ExplorationSimulator)
+        cloned.__dict__.update(self.__dict__)
+        for name in ("belief", "confidence", "visit_count", "_unknown_integral"):
+            value = getattr(self, name)
+            if value is not None:
+                setattr(cloned, name, value.copy())
+        for name in ("discovered", "inspected", "blocked_checkpoint_ids",
+                     "recovered_checkpoint_ids", "_escalated_checkpoints",
+                     "_stale_cells_seen", "true_blocked"):
+            setattr(cloned, name, set(getattr(self, name)))
+        for name in ("metrics", "priority", "deferred_until",
+                     "deferral_counts", "inspection_remaining_s",
+                     "inspection_interruptions", "_pull_aside_counts",
+                     "_safety_blocked_until", "_prev_human_pos"):
+            setattr(cloned, name, dict(getattr(self, name)))
+        cloned.tracks = {key: copy.copy(value)
+                         for key, value in self.tracks.items()}
+        cloned.humans = [copy.copy(human) for human in self.humans]
+        for name in ("frontier_cooldown", "trajectory", "decision_log",
+                     "debug_events", "_localization_errors"):
+            setattr(cloned, name, list(getattr(self, name)))
+        for name in ("target", "_suspended_target"):
+            value = getattr(self, name)
+            if value is not None:
+                copied = copy.copy(value)
+                copied.path = list(value.path)
+                setattr(cloned, name, copied)
+        cloned.rng = random.Random()
+        cloned.rng.setstate(self.rng.getstate())
+        cloned.controller = None
+        cloned.frames = []
+        cloned.record_frames = False
+        cloned._result = None
+        cloned._finalized = False
+        return cloned
 
     def _set_target(self, target: Target | None, t: float) -> None:
         self.target = target
@@ -1486,6 +1597,8 @@ class ExplorationSimulator:
             "nearest_wait": 60.0,
             "info_reroute": 20.0,
             "risk_adaptive": 30.0,
+            "hybrid": 30.0,
+            "learned_mlp": 30.0,
         }[self.policy.name]
         if conflict is not None:
             conflict_distance = math.hypot(conflict.x - self.x,
@@ -1811,27 +1924,48 @@ class ExplorationSimulator:
                 "localization_error_m": self.localization_error,
             })
 
-    def run(self) -> MissionResult:
+    @property
+    def current_time_s(self) -> float:
+        dt = min(0.5, max(0.05, self.config.motion_dt_s))
+        return self._step_index * dt
+
+    @property
+    def finished(self) -> bool:
+        return self._finished
+
+    def run_until(self, end_s: float) -> None:
+        """Advance simulation to end_s; safe to call repeatedly/clone."""
+        if self._finished:
+            return
         total_seconds = int(self.config.mission_minutes * 60)
-        localization_errors: list[float] = []
-        self.sense(0.0)
-        self._record_trajectory(0.0)
-        self._record_frame(0.0)
-        elapsed = total_seconds
         dt = min(0.5, max(0.05, self.config.motion_dt_s))
         total_steps = int(math.ceil(total_seconds / dt))
-        self._prev_robot_pos = (self.x, self.y)
-        self._prev_human_pos = {
-            human.spec.human_id: (human.x, human.y) for human in self.humans}
-        for step_index in range(total_steps):
+        if not self._run_initialized:
+            self.sense(0.0)
+            self._record_trajectory(0.0)
+            self._record_frame(0.0)
+            self._prev_robot_pos = (self.x, self.y)
+            self._prev_human_pos = {
+                human.spec.human_id: (human.x, human.y)
+                for human in self.humans}
+            self._run_initialized = True
+        end_s = min(float(end_s), float(total_seconds))
+        while self._step_index < total_steps:
+            step_index = self._step_index
             t = step_index * dt
+            if t >= end_s - 1e-9:
+                return
+            self._step_index += 1
             self._current_time_s = t
             second = int(t)
+            if self.controller is not None and abs(t % 10.0) < 1e-9:
+                self.controller.update(self, t)
             if step_index:
                 self._record_swept_safety(t)
                 if self._collision_stop:
-                    elapsed = int(t)
-                    break
+                    self._elapsed_s = int(t)
+                    self._finished = True
+                    return
             self._prev_robot_pos = (self.x, self.y)
             self._prev_human_pos = {
                 human.spec.human_id: (human.x, human.y)
@@ -1857,12 +1991,16 @@ class ExplorationSimulator:
                     scale = 0.85 / self.localization_error
                     self.error_x *= scale
                     self.error_y *= scale
-                localization_errors.append(self.localization_error)
+                self._localization_errors.append(self.localization_error)
+                self.pose_uncertainty_m = max(
+                    0.05, min(0.85, self.pose_uncertainty_m +
+                              0.0015 * self.config.localization_drift))
             if abs(t % self.config.sense_interval_s) < 1e-9:
                 self.sense(t)
             if len(self.inspected) == len(self.checkpoints) and self.coverage() >= 0.95:
-                elapsed = int(t)
-                break
+                self._elapsed_s = int(t)
+                self._finished = True
+                return
             if self.inspection_until is not None:
                 self.robot_vx = self.robot_vy = 0.0
                 conflict, conflict_distance, conflict_ttc = self._human_conflict(t)
@@ -1919,6 +2057,13 @@ class ExplorationSimulator:
                 if self._handle_wait_decision(t, conflict):
                     self._maybe_record(second, t)
                     continue
+            if self.forced_wait_until > t:
+                if conflict_distance > self.policy.desired_human_distance_m + 0.15:
+                    self.metrics["yield_wait_min"] += dt / 60.0
+                    self.metrics["idle_min"] += dt / 60.0
+                    self._maybe_record(second, t)
+                    continue
+                self.forced_wait_until = t
             if self._suspended_target is not None and self.target is None:
                 if t < self._refuge_until or conflict_distance <= self.policy.desired_human_distance_m + 0.15:
                     self.metrics["idle_min"] += dt / 60.0
@@ -1967,7 +2112,13 @@ class ExplorationSimulator:
                     continue
             # Re-evaluate periodically so newly discovered checkpoints and
             # stale routes can change the plan.
-            if ((self.target is None and
+            controller_due = (
+                self.controller is not None and self.target is not None and
+                self.wait_started is None and
+                t - getattr(self.controller, "last_decision_s", -999.0) >=
+                getattr(self.controller, "decision_interval_s", 1e18))
+            if (controller_due or
+                    (self.target is None and
                     t - self.last_failed_decision_s >= 15) or
                     (self.target is not None and
                      self.target.kind == "frontier" and
@@ -1981,6 +2132,10 @@ class ExplorationSimulator:
                              new_target.checkpoint_id != self.target.checkpoint_id)):
                         self.metrics["replans"] += 1
                     self._set_target(new_target, t)
+                elif self.target is None and self.forced_wait_until > t:
+                    self.metrics["idle_min"] += dt / 60.0
+                    self._maybe_record(second, t)
+                    continue
                 elif self.target is None:
                     self.last_failed_decision_s = t
                     revisit = self._revisit_target(t)
@@ -2093,7 +2248,8 @@ class ExplorationSimulator:
                 if speed < 0.92 * base_speed:
                     self.metrics["safety_slowdown_min"] += dt / 60.0
             if self.localization_error > 0.45:
-                speed *= 0.82 if self.policy.name == "risk_adaptive" else 0.90
+                speed *= (0.82 if self.policy.name in
+                          ("risk_adaptive", "hybrid", "learned_mlp") else 0.90)
             next_cell = self.target.path[self.path_index]
             if self.belief[next_cell[1], next_cell[0]] == UNKNOWN:
                 speed *= 0.55
@@ -2154,8 +2310,9 @@ class ExplorationSimulator:
                     self.metrics["safety_gate_pass"] = 0
                     self.metrics["collision_stop_min"] = t / 60.0
                     self._collision_stop = True
-                    elapsed = int(t)
-                    break
+                    self._elapsed_s = int(t)
+                    self._finished = True
+                    return
                 elif (self._safety_stop_streak >= 3 and
                         t >= self.escalation_cooldown_until):
                     self.metrics["interventions"] += 1
@@ -2204,13 +2361,23 @@ class ExplorationSimulator:
                 self.last_progress_pos = (self.x, self.y)
                 self.last_progress_s = t
             self._maybe_record(second, t)
+        self._elapsed_s = total_seconds
+        self._finished = True
+
+    def finish(self) -> MissionResult:
+        if self._result is not None:
+            return self._result
+        if not self._finished:
+            self.run_until(self.config.mission_minutes * 60)
+        elapsed = self._elapsed_s
         self._record_swept_safety(float(elapsed))
         self._end_yield(float(elapsed))
         self.sense(float(elapsed))
         self._record_trajectory(float(elapsed))
         self._record_frame(float(elapsed))
-        self._finalize_metrics(elapsed, localization_errors)
-        return MissionResult(
+        self._finalize_metrics(elapsed, self._localization_errors)
+        self._finalized = True
+        self._result = MissionResult(
             layout_id=self.layout.layout_id,
             replication=self.latent.replication,
             seed=self.latent.seed,
@@ -2230,6 +2397,10 @@ class ExplorationSimulator:
             trajectory=self.trajectory,
             frames=self.frames,
         )
+        return self._result
+
+    def run(self) -> MissionResult:
+        return self.finish()
 
     def _maybe_record(self, second: int, t: float) -> None:
         if t > 0 and abs(t % 60.0) < 1e-9:
@@ -2299,6 +2470,24 @@ def simulate_mission(layout_id: str, replication: int, policy_name: str,
         get_layout(layout_id), latent, POLICIES[policy_name], config,
         record_frames=record_frames)
     return simulator.run()
+
+
+def simulate_layout_mission(layout: Layout, latent: LatentScenario,
+                            policy_name: str,
+                            config: ExplorationConfig | None = None,
+                            controller=None,
+                            record_frames: bool = False) -> MissionResult:
+    config = config or ExplorationConfig()
+    simulator = ExplorationSimulator(
+        layout, latent, POLICIES[policy_name], config,
+        record_frames=record_frames)
+    simulator.controller = controller
+    result = simulator.run()
+    # Controller-managed policies report their own label even though the
+    # physical safety parameters come from a named Policy object.
+    if controller is not None and getattr(controller, "policy_label", None):
+        result.policy = controller.policy_label
+    return result
 
 
 def _bootstrap_mean(values: list[float], seed: int,

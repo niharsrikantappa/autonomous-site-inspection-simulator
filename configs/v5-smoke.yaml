@@ -1,0 +1,8 @@
+dataset:
+  missions_by_split: {train: 8, validation: 3, test: 3, ood: 2}
+  mission: {mission_minutes: 45, horizon_s: 120, decision_interval_s: 60, max_decisions: 10, max_candidates: 5}
+  workers: 3
+  shard_missions: 4
+training: {epochs: 8, batch_size: 256, learning_rate: 0.001, weight_decay: 0.0001, ranking_weight: 0.35, hidden: [128, 128, 64], seed: 20261231}
+evaluation: {original_replications: 1, procedural_per_family: 1, ood_per_family: 1, stress_per_family: 0, workers: 3}
+reward_weights: {inspection: 12.0, information_m2: 0.035, time_min: 0.18, distance_m: 0.018, wait_min: 0.55, intervention: 4.0, near_miss: 2.5, deferral: 0.7, safety_stop: 1.2, collision: 100.0}

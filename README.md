@@ -9,6 +9,67 @@ The question is how safely and efficiently it can build belief, discover
 inspection work, adapt, and transition from exploration to productive
 operation.
 
+## Simulation v5: learned adaptive autonomy
+
+V5 adds procedural warehouse, construction, and industrial environments, a
+rule-based hybrid supervisor with hysteresis, minimum dwell time, cooldown,
+and target commitment, and an action-conditioned PyTorch MLP trained from
+counterfactual simulator rollouts. The model scores candidate explore,
+inspect, wait, defer, escalate, and stop actions from observable belief,
+track, task, route, and history features only. An independent safety filter
+and the v4 physical safety layer remain authoritative; any collision stops
+the mission and fails the hard safety gate.
+
+Dataset: **22,859 counterfactual examples**, 5,203 decision groups, 359
+unique environments/missions, split by environment/scenario seed range.
+Model: **85 -> 256 -> 256 -> 128 -> 1**, 121,345 parameters. Test pairwise
+ranking accuracy is 0.623 and OOD-layout ranking accuracy is 0.648.
+
+Held-out procedural in-distribution evaluation, 18 paired missions per policy:
+
+| Policy | Utility | Coverage | Inspected | Distance | Wait | Collisions/mission |
+|---|---:|---:|---:|---:|---:|---:|
+| Nearest + wait | 109.4 | 82.2% | 14.3 | 473 m | 19.9 min | 0.056 |
+| Max info + reroute | 134.5 | 91.0% | 16.1 | 760 m | 13.1 min | 0.000 |
+| Risk-aware | 106.8 | 85.8% | 15.1 | 567 m | 11.8 min | 0.056 |
+| Hybrid | 84.1 | 82.6% | 14.6 | 541 m | 13.2 min | 0.056 |
+| Learned MLP | 146.1 | 88.4% | 14.8 | 446 m | 31.8 min | 0.000 |
+
+The learned policy saves 314 m versus maximum-information reroute-first in
+paired comparison, but waits 18.7 minutes longer; the utility difference is
+not statistically resolved at this sample size. It underperforms heuristics
+on OOD structural layouts, original v4 layouts, and stress suites, and
+collisions still occur under localization and sensor stress. V5 is therefore
+a mixed result: learned tactical scoring can improve the distance side of
+the frontier, but the current model is wait-heavy and not yet a general
+replacement for the strongest heuristic.
+
+![V5 policy comparison](media/v5/policy-comparison.png)
+
+![V5 distance wait frontier](media/v5/distance-wait-frontier.png)
+
+![V5 generalization](media/v5/generalization.png)
+
+Run V5:
+
+```bash
+python3 -m venv --system-site-packages .venv
+.venv/bin/python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+.venv/bin/python -m pip install -r requirements-v5.txt
+.venv/bin/python src/run_v5.py smoke
+.venv/bin/python src/run_v5.py pipeline --config configs/v5.yaml
+.venv/bin/python src/run_v5.py run --family warehouse --seed 500000 --checkpoint checkpoints/v5/best_model.pt
+```
+
+V5 outputs: [`docs/v5-architecture.md`](docs/v5-architecture.md),
+[`docs/v5-experiment-report.md`](docs/v5-experiment-report.md),
+[`docs/v5-model-card.md`](docs/v5-model-card.md),
+[`dashboard_v5.html`](dashboard_v5.html),
+[`Autonomous_Site_Inspection_Deployment_Simulator_v5.pdf`](Autonomous_Site_Inspection_Deployment_Simulator_v5.pdf),
+`results/v5/`, `media/v5/`, and `checkpoints/v5/best_model.pt`.
+Generated dataset shards are local artifacts; the committed manifest records
+schema, splits, counts, config hash, and throughput.
+
 **Simulation v4 headline:** 3 layouts x 15 paired 90-minute missions per
 layout x 3 exploration/human-response policies = **45 missions per
 policy**, 135 missions in total. Warehouse, construction, and industrial

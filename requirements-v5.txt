@@ -1,0 +1,10 @@
+# CPU-only V5 dependencies. Install PyTorch from the CPU wheel index:
+# pip install torch --index-url https://download.pytorch.org/whl/cpu
+numpy>=1.26
+pandas>=2.2
+PyYAML>=6.0
+matplotlib>=3.9
+Pillow>=10.0
+torch>=2.2
+scikit-learn>=1.4
+pyarrow>=15.0

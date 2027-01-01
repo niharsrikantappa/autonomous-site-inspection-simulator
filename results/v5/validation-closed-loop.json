@@ -1,0 +1,38 @@
+{
+  "info": {
+    "missions": 9,
+    "utility": 43.875724472,
+    "coverage": 0.902847,
+    "inspected": 13.11111111111111,
+    "distance_m": 851.4823826666667,
+    "wait_min": 15.212037111111112,
+    "collisions": 0
+  },
+  "hybrid": {
+    "missions": 9,
+    "utility": 95.17045350288889,
+    "coverage": 0.8890663333333333,
+    "inspected": 13.666666666666666,
+    "distance_m": 733.786527,
+    "wait_min": 27.42500022222222,
+    "collisions": 0
+  },
+  "learned_v1": {
+    "missions": 9,
+    "utility": 139.45562334244445,
+    "coverage": 0.8722762222222222,
+    "inspected": 14.666666666666666,
+    "distance_m": 391.960744,
+    "wait_min": 39.961111,
+    "collisions": 0
+  },
+  "learned_v2": {
+    "missions": 9,
+    "utility": 154.59684871422223,
+    "coverage": 0.8982473333333333,
+    "inspected": 15.555555555555555,
+    "distance_m": 476.14008822222223,
+    "wait_min": 32.93518533333333,
+    "collisions": 0
+  }
+}

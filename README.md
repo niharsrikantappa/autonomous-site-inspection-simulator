@@ -9,6 +9,42 @@ The question is how safely and efficiently it can build belief, discover
 inspection work, adapt, and transition from exploration to productive
 operation.
 
+## Simulation v5.3: trajectory-aware champion/challenger experiment
+
+V5.3 reverses V5.2 candidate expansion. It freezes the V5.1 candidate set
+and safety shield, prunes movement candidates by predicted human-trajectory
+exposure, adds 24 observable trajectory features (109 total), denoises
+counterfactual labels across 60/180/300 second horizons and continuation
+policies, and uses a three-member ensemble with uncertainty fallback.
+Safety parameters and collision definitions are unchanged.
+
+Result: qualified improvement. Across 144 paired final missions per policy,
+learned V5.3 kept zero observed collisions, matched V5.1 near misses at
+1.05/mission, improved coverage to 88.3% and inspections to 15.4, and cut
+wait from 25.7 to 22.3 minutes, with utility tied at about 146. Distance
+regressed from 457 m to 523 m, so V5.1 remains the distance/utility
+champion and V5.3 is the wait/coverage challenger. Rejected candidates
+fell to 33.8/mission and uncertainty fallbacks were 6.1/mission.
+
+![V5.3 policy comparison](media/v5_3/policy-comparison.png)
+
+![V5.3 distance wait frontier](media/v5_3/distance-wait-frontier.png)
+
+Run V5.3:
+
+```bash
+.venv/bin/python src/run_v53.py run --family warehouse --seed 1021000 --checkpoint checkpoints/v5_3/best_model.pt
+.venv/bin/python src/run_v53.py generate --config configs/v5_3.yaml
+.venv/bin/python src/run_v53.py select --config configs/v5_3.yaml
+.venv/bin/python src/run_v53.py evaluate --config configs/v5_3.yaml --checkpoint checkpoints/v5_3/best_model.pt
+```
+
+V5.3 outputs: [`docs/v5-3-experiment-report.md`](docs/v5-3-experiment-report.md),
+[`docs/v5-3-model-card.md`](docs/v5-3-model-card.md),
+[`dashboard_v5_3.html`](dashboard_v5_3.html),
+[`Autonomous_Site_Inspection_Deployment_Simulator_v5_3.pdf`](Autonomous_Site_Inspection_Deployment_Simulator_v5_3.pdf),
+`results/v5_3/`, `media/v5_3/`, and `checkpoints/v5_3/best_model.pt`.
+
 ## Simulation v5.2: congestion-aware wait-reduction experiment
 
 V5.2 tests whether congestion-diverse candidates, route-congestion

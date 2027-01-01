@@ -1,0 +1,803 @@
+{
+  "selected": "first_last_light",
+  "variants": {
+    "ensemble_default": {
+      "score": -55.9669331121905,
+      "missions": 63,
+      "aggregate": {
+        "utility": 100.18220746939681,
+        "coverage_final": 0.7607072698412698,
+        "checkpoints_inspected": 13.126984126984127,
+        "distance_m": 431.1325788253968,
+        "yield_wait_min": 33.25529104761905,
+        "near_misses": 1.7936507936507937,
+        "collisions": 0.0,
+        "interventions": 3.8412698412698414,
+        "unsafe_actions_rejected": 40.476190476190474,
+        "model_fallbacks": 14.380952380952381,
+        "uncertainty_fallbacks": 14.380952380952381,
+        "ood_fallbacks": 0.0,
+        "pruned_candidates": 73.95238095238095,
+        "learned_decisions": 106.3015873015873,
+        "pull_aside_events": 31.761904761904763,
+        "checkpoint_deferrals": 13.777777777777779,
+        "safety_stops": 7.174603174603175
+      },
+      "champion_aggregate": {
+        "utility": 128.4256319644762,
+        "coverage_final": 0.8025289682539682,
+        "checkpoints_inspected": 14.238095238095237,
+        "distance_m": 423.1092169206349,
+        "yield_wait_min": 28.142195793650796,
+        "near_misses": 1.6349206349206349,
+        "collisions": 0.0,
+        "interventions": 3.142857142857143,
+        "unsafe_actions_rejected": 73.44444444444444,
+        "model_fallbacks": 6.650793650793651,
+        "uncertainty_fallbacks": 0.0,
+        "ood_fallbacks": 0.0,
+        "pruned_candidates": 0.0,
+        "learned_decisions": 116.71428571428571,
+        "pull_aside_events": 30.476190476190474,
+        "checkpoint_deferrals": 8.428571428571429,
+        "safety_stops": 4.396825396825397
+      },
+      "checkpoint": "checkpoints/v5_3/ensemble_default.pt",
+      "validation_ranking": {
+        "mae": 7.935647964477539,
+        "rmse": 15.268012046813965,
+        "bias": 1.3548426628112793,
+        "correlation": 0.264319522786821,
+        "decision_groups": 288,
+        "pairwise_ranking_accuracy": 0.6684989429175475,
+        "top_action_agreement": 0.4444444444444444,
+        "mean_decision_regret": 2.693380278708109,
+        "median_decision_regret": 0.05275866259801809,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 165,
+            "mae": 8.352252960205078
+          },
+          "ESCALATE": {
+            "n": 133,
+            "mae": 6.932104587554932
+          },
+          "EXPLORE": {
+            "n": 530,
+            "mae": 7.985623359680176
+          },
+          "INSPECT": {
+            "n": 114,
+            "mae": 8.146032333374023
+          },
+          "PULL_ASIDE": {
+            "n": 53,
+            "mae": 8.977741241455078
+          },
+          "REROUTE": {
+            "n": 49,
+            "mae": 11.762486457824707
+          },
+          "REVISIT": {
+            "n": 3,
+            "mae": 12.003108024597168
+          },
+          "STOP": {
+            "n": 62,
+            "mae": 6.715139865875244
+          },
+          "WAIT": {
+            "n": 102,
+            "mae": 7.057077407836914
+          },
+          "YIELD": {
+            "n": 112,
+            "mae": 7.262418270111084
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 423,
+            "mae": 10.125223159790039
+          },
+          "industrial": {
+            "n": 423,
+            "mae": 6.311989784240723
+          },
+          "warehouse": {
+            "n": 477,
+            "mae": 7.433797359466553
+          }
+        },
+        "mean_member_disagreement": 0.10339877754449844
+      }
+    },
+    "robust_ood": {
+      "score": -54.93582832860311,
+      "missions": 63,
+      "aggregate": {
+        "utility": 97.16040806441274,
+        "coverage_final": 0.7661783492063493,
+        "checkpoints_inspected": 13.11111111111111,
+        "distance_m": 434.5736713333333,
+        "yield_wait_min": 33.267063444444446,
+        "near_misses": 1.873015873015873,
+        "collisions": 0.015873015873015872,
+        "interventions": 3.6984126984126986,
+        "unsafe_actions_rejected": 48.76190476190476,
+        "model_fallbacks": 0.3333333333333333,
+        "uncertainty_fallbacks": 0.3333333333333333,
+        "ood_fallbacks": 0.0,
+        "pruned_candidates": 96.04761904761905,
+        "learned_decisions": 118.11111111111111,
+        "pull_aside_events": 31.317460317460316,
+        "checkpoint_deferrals": 21.444444444444443,
+        "safety_stops": 4.222222222222222
+      },
+      "champion_aggregate": {
+        "utility": 128.4256319644762,
+        "coverage_final": 0.8025289682539682,
+        "checkpoints_inspected": 14.238095238095237,
+        "distance_m": 423.1092169206349,
+        "yield_wait_min": 28.142195793650796,
+        "near_misses": 1.6349206349206349,
+        "collisions": 0.0,
+        "interventions": 3.142857142857143,
+        "unsafe_actions_rejected": 73.44444444444444,
+        "model_fallbacks": 6.650793650793651,
+        "uncertainty_fallbacks": 0.0,
+        "ood_fallbacks": 0.0,
+        "pruned_candidates": 0.0,
+        "learned_decisions": 116.71428571428571,
+        "pull_aside_events": 30.476190476190474,
+        "checkpoint_deferrals": 8.428571428571429,
+        "safety_stops": 4.396825396825397
+      },
+      "checkpoint": "checkpoints/v5_3/robust_ood.pt",
+      "validation_ranking": {
+        "mae": 7.935647964477539,
+        "rmse": 15.268012046813965,
+        "bias": 1.3548426628112793,
+        "correlation": 0.264319522786821,
+        "decision_groups": 288,
+        "pairwise_ranking_accuracy": 0.6684989429175475,
+        "top_action_agreement": 0.4444444444444444,
+        "mean_decision_regret": 2.693380278708109,
+        "median_decision_regret": 0.05275866259801809,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 165,
+            "mae": 8.352252960205078
+          },
+          "ESCALATE": {
+            "n": 133,
+            "mae": 6.932104587554932
+          },
+          "EXPLORE": {
+            "n": 530,
+            "mae": 7.985623359680176
+          },
+          "INSPECT": {
+            "n": 114,
+            "mae": 8.146032333374023
+          },
+          "PULL_ASIDE": {
+            "n": 53,
+            "mae": 8.977741241455078
+          },
+          "REROUTE": {
+            "n": 49,
+            "mae": 11.762486457824707
+          },
+          "REVISIT": {
+            "n": 3,
+            "mae": 12.003108024597168
+          },
+          "STOP": {
+            "n": 62,
+            "mae": 6.715139865875244
+          },
+          "WAIT": {
+            "n": 102,
+            "mae": 7.057077407836914
+          },
+          "YIELD": {
+            "n": 112,
+            "mae": 7.262418270111084
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 423,
+            "mae": 10.125223159790039
+          },
+          "industrial": {
+            "n": 423,
+            "mae": 6.311989784240723
+          },
+          "warehouse": {
+            "n": 477,
+            "mae": 7.433797359466553
+          }
+        },
+        "mean_member_disagreement": 0.10339877754449844
+      }
+    },
+    "prune_strict": {
+      "score": -78.30538520498408,
+      "missions": 63,
+      "aggregate": {
+        "utility": 77.50491772390477,
+        "coverage_final": 0.7456805396825397,
+        "checkpoints_inspected": 12.841269841269842,
+        "distance_m": 449.2485446507937,
+        "yield_wait_min": 32.64179895238095,
+        "near_misses": 1.6984126984126984,
+        "collisions": 0.015873015873015872,
+        "interventions": 4.158730158730159,
+        "unsafe_actions_rejected": 46.65079365079365,
+        "model_fallbacks": 1.0317460317460319,
+        "uncertainty_fallbacks": 1.0317460317460319,
+        "ood_fallbacks": 0.0,
+        "pruned_candidates": 98.07936507936508,
+        "learned_decisions": 123.87301587301587,
+        "pull_aside_events": 30.61904761904762,
+        "checkpoint_deferrals": 29.333333333333332,
+        "safety_stops": 11.507936507936508
+      },
+      "champion_aggregate": {
+        "utility": 128.4256319644762,
+        "coverage_final": 0.8025289682539681,
+        "checkpoints_inspected": 14.238095238095237,
+        "distance_m": 423.1092169206349,
+        "yield_wait_min": 28.142195793650796,
+        "near_misses": 1.6349206349206349,
+        "collisions": 0.0,
+        "interventions": 3.142857142857143,
+        "unsafe_actions_rejected": 73.44444444444444,
+        "model_fallbacks": 6.650793650793651,
+        "uncertainty_fallbacks": 0.0,
+        "ood_fallbacks": 0.0,
+        "pruned_candidates": 0.0,
+        "learned_decisions": 116.71428571428571,
+        "pull_aside_events": 30.476190476190474,
+        "checkpoint_deferrals": 8.428571428571429,
+        "safety_stops": 4.396825396825397
+      },
+      "checkpoint": "checkpoints/v5_3/prune_strict.pt",
+      "validation_ranking": {
+        "mae": 7.935647964477539,
+        "rmse": 15.268012046813965,
+        "bias": 1.3548426628112793,
+        "correlation": 0.264319522786821,
+        "decision_groups": 288,
+        "pairwise_ranking_accuracy": 0.6684989429175475,
+        "top_action_agreement": 0.4444444444444444,
+        "mean_decision_regret": 2.693380278708109,
+        "median_decision_regret": 0.05275866259801809,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 165,
+            "mae": 8.352252960205078
+          },
+          "ESCALATE": {
+            "n": 133,
+            "mae": 6.932104587554932
+          },
+          "EXPLORE": {
+            "n": 530,
+            "mae": 7.985623359680176
+          },
+          "INSPECT": {
+            "n": 114,
+            "mae": 8.146032333374023
+          },
+          "PULL_ASIDE": {
+            "n": 53,
+            "mae": 8.977741241455078
+          },
+          "REROUTE": {
+            "n": 49,
+            "mae": 11.762486457824707
+          },
+          "REVISIT": {
+            "n": 3,
+            "mae": 12.003108024597168
+          },
+          "STOP": {
+            "n": 62,
+            "mae": 6.715139865875244
+          },
+          "WAIT": {
+            "n": 102,
+            "mae": 7.057077407836914
+          },
+          "YIELD": {
+            "n": 112,
+            "mae": 7.262418270111084
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 423,
+            "mae": 10.125223159790039
+          },
+          "industrial": {
+            "n": 423,
+            "mae": 6.311989784240723
+          },
+          "warehouse": {
+            "n": 477,
+            "mae": 7.433797359466553
+          }
+        },
+        "mean_member_disagreement": 0.10339877754449844
+      }
+    },
+    "prune_light": {
+      "score": -15.581391493301512,
+      "missions": 63,
+      "aggregate": {
+        "utility": 109.29621876765081,
+        "coverage_final": 0.7714148888888891,
+        "checkpoints_inspected": 13.492063492063492,
+        "distance_m": 437.23917120634917,
+        "yield_wait_min": 33.52539674603175,
+        "near_misses": 1.619047619047619,
+        "collisions": 0.0,
+        "interventions": 3.3174603174603177,
+        "unsafe_actions_rejected": 50.476190476190474,
+        "model_fallbacks": 0.047619047619047616,
+        "uncertainty_fallbacks": 0.047619047619047616,
+        "ood_fallbacks": 0.0,
+        "pruned_candidates": 85.42857142857143,
+        "learned_decisions": 117.68253968253968,
+        "pull_aside_events": 31.365079365079364,
+        "checkpoint_deferrals": 16.523809523809526,
+        "safety_stops": 3.6825396825396823
+      },
+      "champion_aggregate": {
+        "utility": 128.4256319644762,
+        "coverage_final": 0.8025289682539682,
+        "checkpoints_inspected": 14.238095238095237,
+        "distance_m": 423.1092169206349,
+        "yield_wait_min": 28.142195793650792,
+        "near_misses": 1.6349206349206349,
+        "collisions": 0.0,
+        "interventions": 3.142857142857143,
+        "unsafe_actions_rejected": 73.44444444444444,
+        "model_fallbacks": 6.650793650793651,
+        "uncertainty_fallbacks": 0.0,
+        "ood_fallbacks": 0.0,
+        "pruned_candidates": 0.0,
+        "learned_decisions": 116.71428571428571,
+        "pull_aside_events": 30.476190476190474,
+        "checkpoint_deferrals": 8.428571428571429,
+        "safety_stops": 4.396825396825397
+      },
+      "checkpoint": "checkpoints/v5_3/prune_light.pt",
+      "validation_ranking": {
+        "mae": 7.935647964477539,
+        "rmse": 15.268012046813965,
+        "bias": 1.3548426628112793,
+        "correlation": 0.264319522786821,
+        "decision_groups": 288,
+        "pairwise_ranking_accuracy": 0.6684989429175475,
+        "top_action_agreement": 0.4444444444444444,
+        "mean_decision_regret": 2.693380278708109,
+        "median_decision_regret": 0.05275866259801809,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 165,
+            "mae": 8.352252960205078
+          },
+          "ESCALATE": {
+            "n": 133,
+            "mae": 6.932104587554932
+          },
+          "EXPLORE": {
+            "n": 530,
+            "mae": 7.985623359680176
+          },
+          "INSPECT": {
+            "n": 114,
+            "mae": 8.146032333374023
+          },
+          "PULL_ASIDE": {
+            "n": 53,
+            "mae": 8.977741241455078
+          },
+          "REROUTE": {
+            "n": 49,
+            "mae": 11.762486457824707
+          },
+          "REVISIT": {
+            "n": 3,
+            "mae": 12.003108024597168
+          },
+          "STOP": {
+            "n": 62,
+            "mae": 6.715139865875244
+          },
+          "WAIT": {
+            "n": 102,
+            "mae": 7.057077407836914
+          },
+          "YIELD": {
+            "n": 112,
+            "mae": 7.262418270111084
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 423,
+            "mae": 10.125223159790039
+          },
+          "industrial": {
+            "n": 423,
+            "mae": 6.311989784240723
+          },
+          "warehouse": {
+            "n": 477,
+            "mae": 7.433797359466553
+          }
+        },
+        "mean_member_disagreement": 0.10339877754449844
+      }
+    },
+    "first_last": {
+      "score": -48.37059643200001,
+      "missions": 63,
+      "aggregate": {
+        "utility": 121.63296668038095,
+        "coverage_final": 0.8068162539682538,
+        "checkpoints_inspected": 14.126984126984127,
+        "distance_m": 479.8886837619048,
+        "yield_wait_min": 27.827116365079366,
+        "near_misses": 1.5555555555555556,
+        "collisions": 0.0,
+        "interventions": 3.2857142857142856,
+        "unsafe_actions_rejected": 28.238095238095237,
+        "model_fallbacks": 44.507936507936506,
+        "uncertainty_fallbacks": 44.507936507936506,
+        "ood_fallbacks": 0.0,
+        "pruned_candidates": 54.666666666666664,
+        "learned_decisions": 108.7936507936508,
+        "pull_aside_events": 29.58730158730159,
+        "checkpoint_deferrals": 11.238095238095237,
+        "safety_stops": 6.396825396825397
+      },
+      "champion_aggregate": {
+        "utility": 128.4256319644762,
+        "coverage_final": 0.8025289682539681,
+        "checkpoints_inspected": 14.238095238095237,
+        "distance_m": 423.1092169206349,
+        "yield_wait_min": 28.142195793650796,
+        "near_misses": 1.6349206349206349,
+        "collisions": 0.0,
+        "interventions": 3.142857142857143,
+        "unsafe_actions_rejected": 73.44444444444444,
+        "model_fallbacks": 6.650793650793651,
+        "uncertainty_fallbacks": 0.0,
+        "ood_fallbacks": 0.0,
+        "pruned_candidates": 0.0,
+        "learned_decisions": 116.71428571428571,
+        "pull_aside_events": 30.476190476190474,
+        "checkpoint_deferrals": 8.428571428571429,
+        "safety_stops": 4.396825396825397
+      },
+      "checkpoint": "checkpoints/v5_3/first_last.pt",
+      "validation_ranking": {
+        "mae": 7.662856578826904,
+        "rmse": 15.017316818237305,
+        "bias": 0.7361719012260437,
+        "correlation": 0.29805284071202537,
+        "decision_groups": 288,
+        "pairwise_ranking_accuracy": 0.6697674418604651,
+        "top_action_agreement": 0.46875,
+        "mean_decision_regret": 3.304150455214259,
+        "median_decision_regret": 0.004632525408613031,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 165,
+            "mae": 8.086114883422852
+          },
+          "ESCALATE": {
+            "n": 133,
+            "mae": 6.7088799476623535
+          },
+          "EXPLORE": {
+            "n": 530,
+            "mae": 7.6336894035339355
+          },
+          "INSPECT": {
+            "n": 114,
+            "mae": 8.089849472045898
+          },
+          "PULL_ASIDE": {
+            "n": 53,
+            "mae": 8.859745025634766
+          },
+          "REROUTE": {
+            "n": 49,
+            "mae": 11.251288414001465
+          },
+          "REVISIT": {
+            "n": 3,
+            "mae": 12.0697021484375
+          },
+          "STOP": {
+            "n": 62,
+            "mae": 6.422985076904297
+          },
+          "WAIT": {
+            "n": 102,
+            "mae": 6.891489028930664
+          },
+          "YIELD": {
+            "n": 112,
+            "mae": 7.010037422180176
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 423,
+            "mae": 9.755755424499512
+          },
+          "industrial": {
+            "n": 423,
+            "mae": 6.094811916351318
+          },
+          "warehouse": {
+            "n": 477,
+            "mae": 7.197417259216309
+          }
+        },
+        "mean_member_disagreement": 0.7816357016563416
+      }
+    },
+    "first_last_light": {
+      "score": 10.252341031365098,
+      "missions": 63,
+      "aggregate": {
+        "utility": 114.30498762692065,
+        "coverage_final": 0.8046737936507935,
+        "checkpoints_inspected": 14.031746031746032,
+        "distance_m": 468.2824323492063,
+        "yield_wait_min": 26.81547622222222,
+        "near_misses": 1.3650793650793651,
+        "collisions": 0.0,
+        "interventions": 3.3968253968253967,
+        "unsafe_actions_rejected": 42.55555555555556,
+        "model_fallbacks": 2.6825396825396823,
+        "uncertainty_fallbacks": 2.6825396825396823,
+        "ood_fallbacks": 0.0,
+        "pruned_candidates": 68.06349206349206,
+        "learned_decisions": 121.0,
+        "pull_aside_events": 29.50793650793651,
+        "checkpoint_deferrals": 18.793650793650794,
+        "safety_stops": 7.714285714285714
+      },
+      "champion_aggregate": {
+        "utility": 128.4256319644762,
+        "coverage_final": 0.8025289682539681,
+        "checkpoints_inspected": 14.238095238095237,
+        "distance_m": 423.1092169206349,
+        "yield_wait_min": 28.142195793650796,
+        "near_misses": 1.6349206349206349,
+        "collisions": 0.0,
+        "interventions": 3.142857142857143,
+        "unsafe_actions_rejected": 73.44444444444444,
+        "model_fallbacks": 6.650793650793651,
+        "uncertainty_fallbacks": 0.0,
+        "ood_fallbacks": 0.0,
+        "pruned_candidates": 0.0,
+        "learned_decisions": 116.71428571428571,
+        "pull_aside_events": 30.476190476190474,
+        "checkpoint_deferrals": 8.428571428571429,
+        "safety_stops": 4.396825396825397
+      },
+      "checkpoint": "checkpoints/v5_3/first_last_light.pt",
+      "validation_ranking": {
+        "mae": 7.662856578826904,
+        "rmse": 15.017316818237305,
+        "bias": 0.7361719012260437,
+        "correlation": 0.29805284071202537,
+        "decision_groups": 288,
+        "pairwise_ranking_accuracy": 0.6697674418604651,
+        "top_action_agreement": 0.46875,
+        "mean_decision_regret": 3.304150455214259,
+        "median_decision_regret": 0.004632525408613031,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 165,
+            "mae": 8.086114883422852
+          },
+          "ESCALATE": {
+            "n": 133,
+            "mae": 6.7088799476623535
+          },
+          "EXPLORE": {
+            "n": 530,
+            "mae": 7.6336894035339355
+          },
+          "INSPECT": {
+            "n": 114,
+            "mae": 8.089849472045898
+          },
+          "PULL_ASIDE": {
+            "n": 53,
+            "mae": 8.859745025634766
+          },
+          "REROUTE": {
+            "n": 49,
+            "mae": 11.251288414001465
+          },
+          "REVISIT": {
+            "n": 3,
+            "mae": 12.0697021484375
+          },
+          "STOP": {
+            "n": 62,
+            "mae": 6.422985076904297
+          },
+          "WAIT": {
+            "n": 102,
+            "mae": 6.891489028930664
+          },
+          "YIELD": {
+            "n": 112,
+            "mae": 7.010037422180176
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 423,
+            "mae": 9.755755424499512
+          },
+          "industrial": {
+            "n": 423,
+            "mae": 6.094811916351318
+          },
+          "warehouse": {
+            "n": 477,
+            "mae": 7.197417259216309
+          }
+        },
+        "mean_member_disagreement": 0.7816357016563416
+      }
+    },
+    "first_last_calm": {
+      "score": -11.457708953111078,
+      "missions": 63,
+      "aggregate": {
+        "utility": 106.67120898149207,
+        "coverage_final": 0.7803040317460318,
+        "checkpoints_inspected": 13.507936507936508,
+        "distance_m": 456.82701344444445,
+        "yield_wait_min": 30.662301619047618,
+        "near_misses": 1.5238095238095237,
+        "collisions": 0.0,
+        "interventions": 3.0,
+        "unsafe_actions_rejected": 47.77777777777778,
+        "model_fallbacks": 2.3968253968253967,
+        "uncertainty_fallbacks": 2.3968253968253967,
+        "ood_fallbacks": 0.0,
+        "pruned_candidates": 88.14285714285714,
+        "learned_decisions": 120.04761904761905,
+        "pull_aside_events": 31.126984126984127,
+        "checkpoint_deferrals": 24.523809523809526,
+        "safety_stops": 4.095238095238095
+      },
+      "champion_aggregate": {
+        "utility": 128.4256319644762,
+        "coverage_final": 0.8025289682539682,
+        "checkpoints_inspected": 14.238095238095237,
+        "distance_m": 423.1092169206349,
+        "yield_wait_min": 28.142195793650796,
+        "near_misses": 1.6349206349206349,
+        "collisions": 0.0,
+        "interventions": 3.142857142857143,
+        "unsafe_actions_rejected": 73.44444444444444,
+        "model_fallbacks": 6.650793650793651,
+        "uncertainty_fallbacks": 0.0,
+        "ood_fallbacks": 0.0,
+        "pruned_candidates": 0.0,
+        "learned_decisions": 116.71428571428571,
+        "pull_aside_events": 30.476190476190474,
+        "checkpoint_deferrals": 8.428571428571429,
+        "safety_stops": 4.396825396825397
+      },
+      "checkpoint": "checkpoints/v5_3/first_last_calm.pt",
+      "validation_ranking": {
+        "mae": 7.662856578826904,
+        "rmse": 15.017316818237305,
+        "bias": 0.7361719012260437,
+        "correlation": 0.29805284071202537,
+        "decision_groups": 288,
+        "pairwise_ranking_accuracy": 0.6697674418604651,
+        "top_action_agreement": 0.46875,
+        "mean_decision_regret": 3.304150455214259,
+        "median_decision_regret": 0.004632525408613031,
+        "by_candidate_action_type": {
+          "DEFER": {
+            "n": 165,
+            "mae": 8.086114883422852
+          },
+          "ESCALATE": {
+            "n": 133,
+            "mae": 6.7088799476623535
+          },
+          "EXPLORE": {
+            "n": 530,
+            "mae": 7.6336894035339355
+          },
+          "INSPECT": {
+            "n": 114,
+            "mae": 8.089849472045898
+          },
+          "PULL_ASIDE": {
+            "n": 53,
+            "mae": 8.859745025634766
+          },
+          "REROUTE": {
+            "n": 49,
+            "mae": 11.251288414001465
+          },
+          "REVISIT": {
+            "n": 3,
+            "mae": 12.0697021484375
+          },
+          "STOP": {
+            "n": 62,
+            "mae": 6.422985076904297
+          },
+          "WAIT": {
+            "n": 102,
+            "mae": 6.891489028930664
+          },
+          "YIELD": {
+            "n": 112,
+            "mae": 7.010037422180176
+          }
+        },
+        "by_layout_family": {
+          "construction": {
+            "n": 423,
+            "mae": 9.755755424499512
+          },
+          "industrial": {
+            "n": 423,
+            "mae": 6.094811916351318
+          },
+          "warehouse": {
+            "n": 477,
+            "mae": 7.197417259216309
+          }
+        },
+        "mean_member_disagreement": 0.7816357016563416
+      }
+    }
+  },
+  "champion_aggregate": {
+    "utility": 128.4256319644762,
+    "coverage_final": 0.8025289682539682,
+    "checkpoints_inspected": 14.238095238095237,
+    "distance_m": 423.1092169206349,
+    "yield_wait_min": 28.142195793650796,
+    "near_misses": 1.6349206349206349,
+    "collisions": 0.0,
+    "interventions": 3.142857142857143,
+    "unsafe_actions_rejected": 73.44444444444444,
+    "model_fallbacks": 6.650793650793651,
+    "uncertainty_fallbacks": 0.0,
+    "ood_fallbacks": 0.0,
+    "pruned_candidates": 0.0,
+    "learned_decisions": 116.71428571428571,
+    "pull_aside_events": 30.476190476190474,
+    "checkpoint_deferrals": 8.428571428571429,
+    "safety_stops": 4.396825396825397
+  },
+  "selection_rule": "paired vs V5.1; -1000/collision, near-miss/coverage/inspection constraint penalties, then utility -3*wait -0.04*distance - shield/fallback penalties",
+  "validation_seeds": "procedural 1010000, stress 1011000, OOD 1012000; 63 missions/policy; disjoint from final suites"
+}

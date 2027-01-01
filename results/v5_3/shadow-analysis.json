@@ -1,0 +1,28 @@
+{
+  "decision_groups": 288,
+  "top_action_agreement_rate": 0.8784722222222222,
+  "champion_action_mix": {
+    "EXPLORE": 113,
+    "PULL_ASIDE": 29,
+    "INSPECT": 82,
+    "YIELD": 41,
+    "REROUTE": 12,
+    "DEFER": 9,
+    "STOP": 2
+  },
+  "challenger_action_mix": {
+    "EXPLORE": 112,
+    "PULL_ASIDE": 27,
+    "INSPECT": 83,
+    "YIELD": 43,
+    "DEFER": 8,
+    "WAIT": 1,
+    "REROUTE": 13,
+    "STOP": 1
+  },
+  "champion_mean_chosen_exposure": 0.8578961109721931,
+  "challenger_mean_chosen_exposure": 0.7548956214739769,
+  "mean_ensemble_disagreement": 0.7770684361457825,
+  "split": "test",
+  "note": "Identical candidate sets and states; shadow actions not executed."
+}

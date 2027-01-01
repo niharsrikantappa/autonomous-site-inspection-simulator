@@ -37,3 +37,13 @@ results/v5_2/validation-*.csv
 !results/v5_2/validation-lightprior-evaluation-missions.csv
 !results/v5_2/validation-select-distance_preserving-evaluation.json
 !results/v5_2/validation-select-distance_preserving-evaluation-missions.csv
+datasets/v5_3/shards/
+results/v5_3/*-evaluation-shards/
+checkpoints/v5_3/*.pt
+!checkpoints/v5_3/best_model.pt
+results/v5_3/*-failure-analysis.json
+!results/v5_3/final-failure-analysis.json
+results/v5_3/training-*.json
+results/v5_3/validation-*.json
+results/v5_3/validation-*.csv
+!results/v5_3/validation-selection.json

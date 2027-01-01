@@ -1,0 +1,42 @@
+dataset_v53:
+  missions_by_split:
+    train: 72
+    validation: 24
+    test: 24
+    ood: 18
+  mission:
+    mission_minutes: 90
+    horizon_s: 300
+    max_decisions: 12
+  workers: 3
+  shard_missions: 9
+  v51_checkpoint: checkpoints/v5_1/best_model.pt
+  v52_checkpoint: checkpoints/v5_2/best_model.pt
+training_v53:
+  method: ensemble_finetune_new_only
+  members: 3
+  epochs: 25
+  batch_size: 512
+  learning_rate: 0.0005
+  weight_decay: 0.0001
+  ranking_weight: 0.75
+  hidden: [256, 256, 128]
+  seed: 20270103
+  label_clip: [-40, 50]
+  clip_z: 6.0
+  selection: regret
+  controller:
+    wait_penalty: 0.75
+    prune_threshold: 1.15
+    exposure_penalty: 0.45
+    uncertainty_threshold: 2.25
+    fallback_z: 50.0
+evaluation_v53:
+  workers: 3
+  validation_procedural_per_family: 8
+  validation_ood_per_family: 3
+  validation_stress_per_family: 2
+  final_original_replications: 4
+  final_procedural_per_family: 6
+  final_ood_per_family: 4
+  final_stress_per_family: 2

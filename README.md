@@ -9,6 +9,45 @@ The question is how safely and efficiently it can build belief, discover
 inspection work, adapt, and transition from exploration to productive
 operation.
 
+## Simulation v5.5: wait/coverage-recovery experiment
+
+V5.5 spends part of V5.4's distance headroom to buy back wait and
+coverage without weakening safety: wait-aware relabeled training
+labels, an expected-wait score penalty, an elapsed-time coverage
+bonus, adaptive commitment that abandons congested targets sooner,
+and a congestion-aware deferral budget. The three-member ensemble
+starts from V5.4; safety shield, clearance, yield distance, TTC logic,
+and collision definitions are unchanged.
+
+Result: frontier moved, KPI gates not all met. Across 144 paired final
+missions per policy, learned V5.5 kept zero observed collisions in
+every suite, cut wait to 22.7 minutes (V5.4: 24.5), raised coverage to
+87.0% (V5.4: 85.8%) and inspections to 15.2, and reduced near misses
+to 0.93/mission, with distance 465 m inside the 470 m gate and
+deferrals 2.5/mission. Five of eight KPI gates pass; utility (148.0
+versus 148.4), wait (22.7 versus 22.5), and coverage (87.0% versus
+87.5%) miss narrowly. V5.4 remains the utility/distance champion;
+V5.5 is the balanced wait/coverage/safety challenger.
+
+![V5.5 policy comparison](media/v5_5/policy-comparison.png)
+
+![V5.5 distance wait frontier](media/v5_5/distance-wait-frontier.png)
+
+Run V5.5:
+
+```bash
+.venv/bin/python src/run_v55.py run --family warehouse --seed 1054000 --checkpoint checkpoints/v5_5/best_model.pt
+.venv/bin/python src/run_v55.py generate --config configs/v5_5.yaml
+.venv/bin/python src/run_v55.py select --config configs/v5_5.yaml
+.venv/bin/python src/run_v55.py evaluate --config configs/v5_5.yaml --checkpoint checkpoints/v5_5/best_model.pt
+```
+
+V5.5 outputs: [`docs/v5-5-experiment-report.md`](docs/v5-5-experiment-report.md),
+[`docs/v5-5-model-card.md`](docs/v5-5-model-card.md),
+[`dashboard_v5_5.html`](dashboard_v5_5.html),
+[`Autonomous_Site_Inspection_Deployment_Simulator_v5_5.pdf`](Autonomous_Site_Inspection_Deployment_Simulator_v5_5.pdf),
+`results/v5_5/`, `media/v5_5/`, and `checkpoints/v5_5/best_model.pt`.
+
 ## Simulation v5.4: distance-recovery experiment
 
 V5.4 diagnoses V5.3's distance regression (deferrals doubled; exposure

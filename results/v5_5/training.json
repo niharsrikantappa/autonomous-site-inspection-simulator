@@ -1,0 +1,322 @@
+{
+  "checkpoint": "/home/hatch/workspace/github/niharsrikantappa/autonomous-site-inspection-simulator/checkpoints/v5_5/guard_dist2.pt",
+  "parameters": 127489,
+  "input_dim": 109,
+  "hidden": [
+    256,
+    256,
+    128
+  ],
+  "best_epoch": 3,
+  "member_best_epochs": [
+    3,
+    7,
+    1
+  ],
+  "epochs_run": 11,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 8.083759697266096,
+      "validation_mse": 4.10986524083965,
+      "validation_regret": 3.39239538755339,
+      "validation_ranking": 0.6816067653276956
+    },
+    {
+      "epoch": 2,
+      "train_loss": 7.916747348150597,
+      "validation_mse": 4.07532107140907,
+      "validation_regret": 3.3613788738150423,
+      "validation_ranking": 0.6828752642706131
+    },
+    {
+      "epoch": 3,
+      "train_loss": 7.832925802876415,
+      "validation_mse": 4.073207723406773,
+      "validation_regret": 3.3564624718358753,
+      "validation_ranking": 0.681183932346723
+    },
+    {
+      "epoch": 4,
+      "train_loss": 7.756721733898521,
+      "validation_mse": 4.119080955261708,
+      "validation_regret": 3.40092929150569,
+      "validation_ranking": 0.680338266384778
+    },
+    {
+      "epoch": 5,
+      "train_loss": 7.69386860083848,
+      "validation_mse": 4.112240804179933,
+      "validation_regret": 3.396037425587246,
+      "validation_ranking": 0.681183932346723
+    },
+    {
+      "epoch": 6,
+      "train_loss": 7.623715000515053,
+      "validation_mse": 4.112075513347413,
+      "validation_regret": 3.396037425587246,
+      "validation_ranking": 0.681183932346723
+    },
+    {
+      "epoch": 7,
+      "train_loss": 7.565689128793443,
+      "validation_mse": 4.115979730253239,
+      "validation_regret": 3.3984155966333294,
+      "validation_ranking": 0.680338266384778
+    },
+    {
+      "epoch": 8,
+      "train_loss": 7.536393216039563,
+      "validation_mse": 4.119358395462902,
+      "validation_regret": 3.3977311131932404,
+      "validation_ranking": 0.6782241014799154
+    },
+    {
+      "epoch": 9,
+      "train_loss": 7.395638448492833,
+      "validation_mse": 4.119029273110457,
+      "validation_regret": 3.3966737937127744,
+      "validation_ranking": 0.677801268498943
+    },
+    {
+      "epoch": 10,
+      "train_loss": 7.403946144983716,
+      "validation_mse": 4.113215764454214,
+      "validation_regret": 3.3892739955902216,
+      "validation_ranking": 0.6769556025369979
+    },
+    {
+      "epoch": 11,
+      "train_loss": 7.385008775214385,
+      "validation_mse": 4.254251515650656,
+      "validation_regret": 3.5287330798942063,
+      "validation_ranking": 0.6761099365750528
+    }
+  ],
+  "training_seconds": 6.334899187088013,
+  "train_rows": 3894,
+  "metrics": {
+    "train": {
+      "mae": 7.882591247558594,
+      "rmse": 11.560065269470215,
+      "bias": 1.216447114944458,
+      "correlation": 0.5260165516208711,
+      "decision_groups": 853,
+      "pairwise_ranking_accuracy": 0.6727678571428571,
+      "top_action_agreement": 0.48182883939038684,
+      "mean_decision_regret": 3.506487523904316,
+      "median_decision_regret": 0.0,
+      "by_candidate_action_type": {
+        "DEFER": {
+          "n": 505,
+          "mae": 8.117424964904785
+        },
+        "ESCALATE": {
+          "n": 313,
+          "mae": 8.69699478149414
+        },
+        "EXPLORE": {
+          "n": 1537,
+          "mae": 7.508307933807373
+        },
+        "INSPECT": {
+          "n": 331,
+          "mae": 8.088471412658691
+        },
+        "PULL_ASIDE": {
+          "n": 155,
+          "mae": 8.368768692016602
+        },
+        "REROUTE": {
+          "n": 107,
+          "mae": 8.311699867248535
+        },
+        "REVISIT": {
+          "n": 52,
+          "mae": 7.593846321105957
+        },
+        "STOP": {
+          "n": 222,
+          "mae": 8.16982364654541
+        },
+        "WAIT": {
+          "n": 324,
+          "mae": 7.860754013061523
+        },
+        "YIELD": {
+          "n": 348,
+          "mae": 7.798333644866943
+        }
+      },
+      "by_layout_family": {
+        "construction": {
+          "n": 1313,
+          "mae": 7.850165843963623
+        },
+        "industrial": {
+          "n": 1247,
+          "mae": 7.622354030609131
+        },
+        "warehouse": {
+          "n": 1334,
+          "mae": 8.157770156860352
+        }
+      },
+      "mean_member_disagreement": 1.115346908569336
+    },
+    "validation": {
+      "mae": 7.9380035400390625,
+      "rmse": 15.080667495727539,
+      "bias": 1.6668800115585327,
+      "correlation": 0.33089831687871746,
+      "decision_groups": 288,
+      "pairwise_ranking_accuracy": 0.681183932346723,
+      "top_action_agreement": 0.4756944444444444,
+      "mean_decision_regret": 3.345555080487025,
+      "median_decision_regret": 0.0,
+      "by_candidate_action_type": {
+        "DEFER": {
+          "n": 165,
+          "mae": 8.502852439880371
+        },
+        "ESCALATE": {
+          "n": 133,
+          "mae": 7.151297569274902
+        },
+        "EXPLORE": {
+          "n": 530,
+          "mae": 7.903622627258301
+        },
+        "INSPECT": {
+          "n": 114,
+          "mae": 7.970210552215576
+        },
+        "PULL_ASIDE": {
+          "n": 53,
+          "mae": 9.151623725891113
+        },
+        "REROUTE": {
+          "n": 49,
+          "mae": 11.578131675720215
+        },
+        "REVISIT": {
+          "n": 3,
+          "mae": 10.998641967773438
+        },
+        "STOP": {
+          "n": 62,
+          "mae": 6.770890235900879
+        },
+        "WAIT": {
+          "n": 102,
+          "mae": 7.140079975128174
+        },
+        "YIELD": {
+          "n": 112,
+          "mae": 7.293914794921875
+        }
+      },
+      "by_layout_family": {
+        "construction": {
+          "n": 423,
+          "mae": 10.077130317687988
+        },
+        "industrial": {
+          "n": 423,
+          "mae": 6.249518871307373
+        },
+        "warehouse": {
+          "n": 477,
+          "mae": 7.538379669189453
+        }
+      },
+      "mean_member_disagreement": 1.0595672130584717
+    },
+    "test": {
+      "mae": 8.145193099975586,
+      "rmse": 14.52763557434082,
+      "bias": 0.8167341351509094,
+      "correlation": 0.2542632252077384,
+      "decision_groups": 288,
+      "pairwise_ranking_accuracy": 0.6757972199509403,
+      "top_action_agreement": 0.4722222222222222,
+      "mean_decision_regret": 4.290533971614759,
+      "median_decision_regret": 0.0,
+      "by_candidate_action_type": {
+        "DEFER": {
+          "n": 186,
+          "mae": 8.800058364868164
+        },
+        "ESCALATE": {
+          "n": 111,
+          "mae": 7.484577178955078
+        },
+        "EXPLORE": {
+          "n": 533,
+          "mae": 8.088496208190918
+        },
+        "INSPECT": {
+          "n": 152,
+          "mae": 8.818089485168457
+        },
+        "PULL_ASIDE": {
+          "n": 46,
+          "mae": 10.796320915222168
+        },
+        "REROUTE": {
+          "n": 35,
+          "mae": 6.649203300476074
+        },
+        "REVISIT": {
+          "n": 10,
+          "mae": 8.883585929870605
+        },
+        "STOP": {
+          "n": 65,
+          "mae": 7.146330833435059
+        },
+        "WAIT": {
+          "n": 104,
+          "mae": 7.504951000213623
+        },
+        "YIELD": {
+          "n": 106,
+          "mae": 7.522519588470459
+        }
+      },
+      "by_layout_family": {
+        "construction": {
+          "n": 441,
+          "mae": 9.737682342529297
+        },
+        "industrial": {
+          "n": 461,
+          "mae": 8.410320281982422
+        },
+        "warehouse": {
+          "n": 446,
+          "mae": 6.296512603759766
+        }
+      },
+      "mean_member_disagreement": 1.035452961921692
+    }
+  },
+  "ensemble_members": 3,
+  "initialization": "v5.4-ensemble",
+  "freeze": "first_last",
+  "learning_rate": 0.00025,
+  "ranking_weight": 0.75,
+  "label_deltas": {
+    "distance_m_extra": 0.03,
+    "deferral_extra": 1.25,
+    "wait_min_extra": 0.35,
+    "inspection_extra": 0.0,
+    "coverage_m2_extra": 0.0
+  },
+  "non_neural": {},
+  "training_mixture": {
+    "relabeled_train_rows": 3894,
+    "validation_source": "V5.5 targeted validation split, relabeled",
+    "test_source": "V5.5 targeted test split, relabeled"
+  }
+}

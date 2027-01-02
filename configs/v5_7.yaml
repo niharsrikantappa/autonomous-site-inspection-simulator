@@ -1,0 +1,57 @@
+dataset_v57:
+  missions_by_split:
+    train: 60
+    validation: 18
+    test: 18
+    ood: 12
+  mission:
+    mission_minutes: 90
+    horizon_s: 300
+    max_decisions: 10
+  workers: 3
+  shard_missions: 6
+  v54_checkpoint: checkpoints/v5_4/best_model.pt
+  v55_checkpoint: checkpoints/v5_5/best_model.pt
+training_v57:
+  method: ensemble_finetune_from_v55_closed_loop
+  freeze: first_last
+  members: 3
+  epochs: 25
+  batch_size: 512
+  learning_rate: 0.00018
+  weight_decay: 0.0001
+  ranking_weight: 0.85
+  hidden: [256, 256, 128]
+  seed: 20270109
+  label_clip: [-40, 50]
+  clip_z: 6.0
+  selection: regret
+  anchor_weight: 0.002
+  hard_weight: 1.35
+  replay_weight: 0.0
+  controller:
+    wait_penalty: 0.85
+    prune_threshold: 1.50
+    exposure_penalty: 0.22
+    uncertainty_threshold: 3.00
+    fallback_z: 50.0
+    distance_penalty: 0.034
+    defer_penalty: 1.00
+    deferral_budget: 10
+    far_detour_m: 14.0
+    hysteresis: 0.70
+    coverage_bonus: 0.15
+    info_bonus: 0.003
+    expected_wait_penalty: 1.00
+    adaptive_hysteresis: 1.0
+    congestion_budget_bonus: 4
+    late_budget_cap: 4
+evaluation_v57:
+  workers: 3
+  validation_procedural_per_family: 12
+  validation_ood_per_family: 3
+  validation_stress_per_family: 3
+  final_original_replications: 4
+  final_procedural_per_family: 6
+  final_ood_per_family: 4
+  final_stress_per_family: 2

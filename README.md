@@ -9,6 +9,48 @@ The question is how safely and efficiently it can build belief, discover
 inspection work, adapt, and transition from exploration to productive
 operation.
 
+## Simulation v5.7: closed-loop counterfactual experiment
+
+V5.7 replaces repeated V5.3 offline relabeling with closed-loop
+counterfactual data from states actually visited by V5.5, V5.4, and
+exploratory interventions from V5.5 states. The dataset has 4,978
+examples, 1,080 decision groups, and 9,956 rollouts from 108 behavior
+missions. Continuations use V5.5/V5.4, hard congestion/coverage/wait
+states are targeted, and the selected three-member ensemble fine-tunes
+last-layer only from V5.5. Safety shield, clearance, yield distance,
+TTC logic, and collision definitions are unchanged. Selection used
+90 disjoint validation missions/policy plus a 90-mission confirmation
+round for the top two variants.
+
+Result: negative KPI result with recovery from V5.6. Across 144 paired
+core missions per policy, learned V5.7 kept zero observed collisions
+in every suite, reached utility 146.7, coverage 86.4%, inspected
+15.1, distance 451 m, wait 23.2 minutes, near misses 0.90/mission,
+and deferrals 2.6/mission. Five of eight KPI gates pass; utility,
+wait, and coverage miss. Fresh57 utility was 136.1 versus V5.5 129.0
+and V5.4 114.8, but V5.4 remains the utility/distance champion and
+V5.5 remains the balanced wait/coverage/safety challenger.
+
+![V5.7 policy comparison](media/v5_7/policy-comparison.png)
+
+![V5.7 distance wait frontier](media/v5_7/distance-wait-frontier.png)
+
+Run V5.7:
+
+```bash
+.venv/bin/python src/run_v57.py run --family warehouse --seed 1078000 --checkpoint checkpoints/v5_7/best_model.pt
+.venv/bin/python src/run_v57.py generate --config configs/v5_7.yaml
+.venv/bin/python src/run_v57.py select --config configs/v5_7.yaml
+.venv/bin/python src/run_v57.py confirm --config configs/v5_7.yaml
+.venv/bin/python src/run_v57.py evaluate --config configs/v5_7.yaml --checkpoint checkpoints/v5_7/best_model.pt
+```
+
+V5.7 outputs: [`docs/v5-7-experiment-report.md`](docs/v5-7-experiment-report.md),
+[`docs/v5-7-model-card.md`](docs/v5-7-model-card.md),
+[`dashboard_v5_7.html`](dashboard_v5_7.html),
+[`Autonomous_Site_Inspection_Deployment_Simulator_v5_7.pdf`](Autonomous_Site_Inspection_Deployment_Simulator_v5_7.pdf),
+`results/v5_7/`, `media/v5_7/`, and `checkpoints/v5_7/best_model.pt`.
+
 ## Simulation v5.6: pace-aware KPI-recovery experiment
 
 V5.6 fine-tunes from V5.5 with completion/coverage-aware relabeled

@@ -1,0 +1,48 @@
+dataset_v56:
+  source: datasets/v5_3/shards
+  relabel_components: [distance_traveled_m, deferral_delta, waiting_time_min, priority_weighted_inspection_delta, coverage_delta_m2]
+training_v56:
+  method: ensemble_finetune_from_v55
+  freeze: first_last
+  members: 3
+  epochs: 25
+  batch_size: 512
+  learning_rate: 0.00025
+  weight_decay: 0.0001
+  ranking_weight: 0.75
+  hidden: [256, 256, 128]
+  seed: 20270108
+  label_clip: [-40, 50]
+  clip_z: 6.0
+  selection: regret
+  controller:
+    wait_penalty: 0.85
+    prune_threshold: 1.50
+    exposure_penalty: 0.22
+    uncertainty_threshold: 3.00
+    fallback_z: 50.0
+    distance_penalty: 0.034
+    defer_penalty: 1.00
+    deferral_budget: 10
+    far_detour_m: 14.0
+    hysteresis: 0.70
+    coverage_bonus: 0.15
+    info_bonus: 0.003
+    expected_wait_penalty: 1.00
+    adaptive_hysteresis: 1.0
+    congestion_budget_bonus: 4
+    late_budget_cap: 4
+    pace_wait_gain: 1.25
+    pace_distance_gain: 1.00
+    coverage_pace_bonus: 2.50
+    completion_bonus: 0.35
+    efficiency_bonus: 0.35
+evaluation_v56:
+  workers: 4
+  validation_procedural_per_family: 12
+  validation_ood_per_family: 3
+  validation_stress_per_family: 3
+  final_original_replications: 4
+  final_procedural_per_family: 6
+  final_ood_per_family: 4
+  final_stress_per_family: 2

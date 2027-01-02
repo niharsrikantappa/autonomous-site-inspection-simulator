@@ -9,6 +9,42 @@ The question is how safely and efficiently it can build belief, discover
 inspection work, adapt, and transition from exploration to productive
 operation.
 
+## Simulation v5.6: pace-aware KPI-recovery experiment
+
+V5.6 fine-tunes from V5.5 with completion/coverage-aware relabeled
+training labels and observable pace routing: score pressure adapts to
+accumulated wait, travelled distance, belief-known coverage deficit,
+late completion pressure, and route efficiency. Safety shield,
+clearance, yield distance, TTC logic, and collision definitions are
+unchanged. Selection used 90 disjoint validation missions/policy.
+
+Result: negative result. Across 144 paired core missions per policy,
+learned V5.6 kept zero observed collisions in every suite and cut
+distance to 437 m, but utility fell to 141.8, wait rose to 27.0
+minutes, coverage fell to 85.2%, inspections fell to 14.6, and near
+misses were 1.09/mission. Only 3 of 8 KPI gates pass, and fresh56
+suites were worse. V5.4 remains the utility/distance champion and
+V5.5 remains the balanced wait/coverage/safety challenger.
+
+![V5.6 policy comparison](media/v5_6/policy-comparison.png)
+
+![V5.6 distance wait frontier](media/v5_6/distance-wait-frontier.png)
+
+Run V5.6:
+
+```bash
+.venv/bin/python src/run_v56.py run --family warehouse --seed 1064000 --checkpoint checkpoints/v5_6/best_model.pt
+.venv/bin/python src/run_v56.py generate --config configs/v5_6.yaml
+.venv/bin/python src/run_v56.py select --config configs/v5_6.yaml
+.venv/bin/python src/run_v56.py evaluate --config configs/v5_6.yaml --checkpoint checkpoints/v5_6/best_model.pt
+```
+
+V5.6 outputs: [`docs/v5-6-experiment-report.md`](docs/v5-6-experiment-report.md),
+[`docs/v5-6-model-card.md`](docs/v5-6-model-card.md),
+[`dashboard_v5_6.html`](dashboard_v5_6.html),
+[`Autonomous_Site_Inspection_Deployment_Simulator_v5_6.pdf`](Autonomous_Site_Inspection_Deployment_Simulator_v5_6.pdf),
+`results/v5_6/`, `media/v5_6/`, and `checkpoints/v5_6/best_model.pt`.
+
 ## Simulation v5.5: wait/coverage-recovery experiment
 
 V5.5 spends part of V5.4's distance headroom to buy back wait and

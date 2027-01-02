@@ -65,3 +65,12 @@ results/v5_5/training-*.json
 results/v5_5/validation-*.json
 results/v5_5/validation-*.csv
 !results/v5_5/validation-selection.json
+results/v5_6/*-evaluation-shards/
+checkpoints/v5_6/*.pt
+!checkpoints/v5_6/best_model.pt
+results/v5_6/*-failure-analysis.json
+!results/v5_6/final-failure-analysis.json
+results/v5_6/training-*.json
+results/v5_6/validation-*.json
+results/v5_6/validation-*.csv
+!results/v5_6/validation-selection.json

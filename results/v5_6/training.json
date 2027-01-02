@@ -1,0 +1,315 @@
+{
+  "checkpoint": "/home/hatch/workspace/github/niharsrikantappa/autonomous-site-inspection-simulator/checkpoints/v5_6/pace_balanced.pt",
+  "parameters": 127489,
+  "input_dim": 109,
+  "hidden": [
+    256,
+    256,
+    128
+  ],
+  "best_epoch": 2,
+  "member_best_epochs": [
+    2,
+    4,
+    18
+  ],
+  "epochs_run": 10,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 8.448974396794284,
+      "validation_mse": 4.220941926436887,
+      "validation_regret": 3.4978285336614303,
+      "validation_ranking": 0.6807610993657506
+    },
+    {
+      "epoch": 2,
+      "train_loss": 8.361131368322622,
+      "validation_mse": 4.201784737252612,
+      "validation_regret": 3.479889906633558,
+      "validation_ranking": 0.681183932346723
+    },
+    {
+      "epoch": 3,
+      "train_loss": 8.237885147960723,
+      "validation_mse": 4.233787650482402,
+      "validation_regret": 3.507149482050662,
+      "validation_ranking": 0.678646934460888
+    },
+    {
+      "epoch": 4,
+      "train_loss": 8.168707924251626,
+      "validation_mse": 4.22350481230484,
+      "validation_regret": 3.4979213743186883,
+      "validation_ranking": 0.6790697674418604
+    },
+    {
+      "epoch": 5,
+      "train_loss": 8.128504809441784,
+      "validation_mse": 4.240654950617174,
+      "validation_regret": 3.5135914863254176,
+      "validation_ranking": 0.6782241014799154
+    },
+    {
+      "epoch": 6,
+      "train_loss": 8.021859644618962,
+      "validation_mse": 4.240979347485272,
+      "validation_regret": 3.5140936957698097,
+      "validation_ranking": 0.6782241014799154
+    },
+    {
+      "epoch": 7,
+      "train_loss": 8.013363526671988,
+      "validation_mse": 4.283353907440357,
+      "validation_regret": 3.5558252169449562,
+      "validation_ranking": 0.677801268498943
+    },
+    {
+      "epoch": 8,
+      "train_loss": 7.92736959163507,
+      "validation_mse": 4.264213464930505,
+      "validation_regret": 3.53856567773961,
+      "validation_ranking": 0.678646934460888
+    },
+    {
+      "epoch": 9,
+      "train_loss": 7.881332593387865,
+      "validation_mse": 4.328726457304965,
+      "validation_regret": 3.6015730948735305,
+      "validation_ranking": 0.677801268498943
+    },
+    {
+      "epoch": 10,
+      "train_loss": 7.86007427079407,
+      "validation_mse": 4.284232400950417,
+      "validation_regret": 3.556365485060088,
+      "validation_ranking": 0.6773784355179704
+    }
+  ],
+  "training_seconds": 9.082397699356079,
+  "train_rows": 3894,
+  "metrics": {
+    "train": {
+      "mae": 8.157880783081055,
+      "rmse": 11.811203002929688,
+      "bias": 0.4364566206932068,
+      "correlation": 0.5666017373589592,
+      "decision_groups": 853,
+      "pairwise_ranking_accuracy": 0.6714285714285714,
+      "top_action_agreement": 0.45955451348182885,
+      "mean_decision_regret": 3.8470229292977387,
+      "median_decision_regret": 0.0,
+      "by_candidate_action_type": {
+        "DEFER": {
+          "n": 505,
+          "mae": 8.492191314697266
+        },
+        "ESCALATE": {
+          "n": 313,
+          "mae": 8.726678848266602
+        },
+        "EXPLORE": {
+          "n": 1537,
+          "mae": 7.813899040222168
+        },
+        "INSPECT": {
+          "n": 331,
+          "mae": 8.577970504760742
+        },
+        "PULL_ASIDE": {
+          "n": 155,
+          "mae": 9.016365051269531
+        },
+        "REROUTE": {
+          "n": 107,
+          "mae": 8.616401672363281
+        },
+        "REVISIT": {
+          "n": 52,
+          "mae": 8.076318740844727
+        },
+        "STOP": {
+          "n": 222,
+          "mae": 8.111800193786621
+        },
+        "WAIT": {
+          "n": 324,
+          "mae": 8.001398086547852
+        },
+        "YIELD": {
+          "n": 348,
+          "mae": 7.944761276245117
+        }
+      },
+      "by_layout_family": {
+        "construction": {
+          "n": 1313,
+          "mae": 7.956601142883301
+        },
+        "industrial": {
+          "n": 1247,
+          "mae": 8.143231391906738
+        },
+        "warehouse": {
+          "n": 1334,
+          "mae": 8.369685173034668
+        }
+      },
+      "mean_member_disagreement": 0.9126545786857605
+    },
+    "validation": {
+      "mae": 8.360706329345703,
+      "rmse": 15.455225944519043,
+      "bias": 0.8857404589653015,
+      "correlation": 0.3544694915168361,
+      "decision_groups": 288,
+      "pairwise_ranking_accuracy": 0.677801268498943,
+      "top_action_agreement": 0.4756944444444444,
+      "mean_decision_regret": 3.349056855784937,
+      "median_decision_regret": 0.0,
+      "by_candidate_action_type": {
+        "DEFER": {
+          "n": 165,
+          "mae": 8.873027801513672
+        },
+        "ESCALATE": {
+          "n": 133,
+          "mae": 7.558955192565918
+        },
+        "EXPLORE": {
+          "n": 530,
+          "mae": 8.264832496643066
+        },
+        "INSPECT": {
+          "n": 114,
+          "mae": 8.65902042388916
+        },
+        "PULL_ASIDE": {
+          "n": 53,
+          "mae": 9.854769706726074
+        },
+        "REROUTE": {
+          "n": 49,
+          "mae": 11.949254035949707
+        },
+        "REVISIT": {
+          "n": 3,
+          "mae": 11.353375434875488
+        },
+        "STOP": {
+          "n": 62,
+          "mae": 7.055572032928467
+        },
+        "WAIT": {
+          "n": 102,
+          "mae": 7.627709865570068
+        },
+        "YIELD": {
+          "n": 112,
+          "mae": 7.74094295501709
+        }
+      },
+      "by_layout_family": {
+        "construction": {
+          "n": 423,
+          "mae": 10.463007926940918
+        },
+        "industrial": {
+          "n": 423,
+          "mae": 6.609041213989258
+        },
+        "warehouse": {
+          "n": 477,
+          "mae": 8.049763679504395
+        }
+      },
+      "mean_member_disagreement": 0.8491002321243286
+    },
+    "test": {
+      "mae": 8.739884376525879,
+      "rmse": 15.046110153198242,
+      "bias": 0.08132319897413254,
+      "correlation": 0.2746790392854213,
+      "decision_groups": 288,
+      "pairwise_ranking_accuracy": 0.6700735895339329,
+      "top_action_agreement": 0.4444444444444444,
+      "mean_decision_regret": 4.594791091208577,
+      "median_decision_regret": 0.0,
+      "by_candidate_action_type": {
+        "DEFER": {
+          "n": 186,
+          "mae": 9.286388397216797
+        },
+        "ESCALATE": {
+          "n": 111,
+          "mae": 7.986873149871826
+        },
+        "EXPLORE": {
+          "n": 533,
+          "mae": 8.567243576049805
+        },
+        "INSPECT": {
+          "n": 152,
+          "mae": 9.44561767578125
+        },
+        "PULL_ASIDE": {
+          "n": 46,
+          "mae": 11.762518882751465
+        },
+        "REROUTE": {
+          "n": 35,
+          "mae": 7.593606948852539
+        },
+        "REVISIT": {
+          "n": 10,
+          "mae": 10.484112739562988
+        },
+        "STOP": {
+          "n": 65,
+          "mae": 7.954192638397217
+        },
+        "WAIT": {
+          "n": 104,
+          "mae": 8.285538673400879
+        },
+        "YIELD": {
+          "n": 106,
+          "mae": 8.255341529846191
+        }
+      },
+      "by_layout_family": {
+        "construction": {
+          "n": 441,
+          "mae": 10.404810905456543
+        },
+        "industrial": {
+          "n": 461,
+          "mae": 9.134048461914062
+        },
+        "warehouse": {
+          "n": 446,
+          "mae": 6.686201572418213
+        }
+      },
+      "mean_member_disagreement": 0.8181460499763489
+    }
+  },
+  "ensemble_members": 3,
+  "initialization": "v5.5-ensemble",
+  "freeze": "first_last",
+  "learning_rate": 0.00025,
+  "ranking_weight": 0.75,
+  "label_deltas": {
+    "distance_m_extra": 0.028,
+    "deferral_extra": 1.1,
+    "wait_min_extra": 0.55,
+    "inspection_extra": 0.7,
+    "coverage_m2_extra": 0.0045
+  },
+  "non_neural": {},
+  "training_mixture": {
+    "relabeled_train_rows": 3894,
+    "validation_source": "V5.6 targeted validation split, relabeled",
+    "test_source": "V5.6 targeted test split, relabeled"
+  }
+}
